@@ -137,4 +137,4 @@ python analysis/analyse_graph_characteristics.py appendix/graph-metadata --outpu
 | `analysis` | Python scripts and requirements |
 | `src/test` | Solver and experiment tests from the graduation project |
 
-Run the Java tests with `mvn test`. Known failures in the imported suite include synthetic experiment fixtures, a graph-builder spacing test and a terrain-weight expectation.
+Run the Java tests with `mvn test`. Known failures in the imported suite include synthetic experiment fixtures, a graph-builder spacing test and a terrain-weight expectation. Note these tests are AI generated tests.
