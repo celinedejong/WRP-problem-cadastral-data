@@ -1,0 +1,6007 @@
+{
+  "version" : "experiment_terrain_v2",
+  "count" : 1000,
+  "seed" : 42,
+  "distribution" : "overlap-vertices-t1-t3-t5",
+  "pairs" : [ {
+    "sourceX" : 186351.111,
+    "sourceY" : 506587.6706,
+    "destinationX" : 184912.826,
+    "destinationY" : 506534.364,
+    "euclideanM" : 1439.2725019358118
+  }, {
+    "sourceX" : 186664.2571,
+    "sourceY" : 506480.8519,
+    "destinationX" : 186732.9611,
+    "destinationY" : 506187.349,
+    "euclideanM" : 301.436878839372
+  }, {
+    "sourceX" : 186178.874,
+    "sourceY" : 506483.07,
+    "destinationX" : 187485.283,
+    "destinationY" : 505833.315,
+    "euclideanM" : 1459.0702640058041
+  }, {
+    "sourceX" : 186488.9088,
+    "sourceY" : 506510.0964,
+    "destinationX" : 187950.961,
+    "destinationY" : 506469.081,
+    "euclideanM" : 1462.627395669182
+  }, {
+    "sourceX" : 186085.249,
+    "sourceY" : 506615.928,
+    "destinationX" : 186196.07,
+    "destinationY" : 506367.32,
+    "euclideanM" : 272.1896980140925
+  }, {
+    "sourceX" : 186125.249,
+    "sourceY" : 506625.455,
+    "destinationX" : 186653.8778,
+    "destinationY" : 506457.1706,
+    "euclideanM" : 554.7684629399699
+  }, {
+    "sourceX" : 186674.9335,
+    "sourceY" : 506057.6567,
+    "destinationX" : 188099.306,
+    "destinationY" : 506026.427,
+    "euclideanM" : 1424.7148181016196
+  }, {
+    "sourceX" : 186643.0838,
+    "sourceY" : 506438.0872,
+    "destinationX" : 186739.0517,
+    "destinationY" : 506025.0189,
+    "euclideanM" : 424.0698743076317
+  }, {
+    "sourceX" : 187986.453,
+    "sourceY" : 506017.643,
+    "destinationX" : 187336.7668,
+    "destinationY" : 506164.3163,
+    "euclideanM" : 666.0369474761385
+  }, {
+    "sourceX" : 185010.368,
+    "sourceY" : 506596.294,
+    "destinationX" : 186437.979,
+    "destinationY" : 506778.887,
+    "euclideanM" : 1439.2405535455184
+  }, {
+    "sourceX" : 187903.2809,
+    "sourceY" : 505801.0,
+    "destinationX" : 185907.1092,
+    "destinationY" : 506716.7719,
+    "euclideanM" : 2196.210287907447
+  }, {
+    "sourceX" : 185367.081,
+    "sourceY" : 506546.329,
+    "destinationX" : 186860.015,
+    "destinationY" : 506585.523,
+    "euclideanM" : 1493.4483914725752
+  }, {
+    "sourceX" : 186585.228,
+    "sourceY" : 506458.918,
+    "destinationX" : 188044.586,
+    "destinationY" : 506007.894,
+    "euclideanM" : 1527.4647035987616
+  }, {
+    "sourceX" : 186699.6117,
+    "sourceY" : 506454.3655,
+    "destinationX" : 185951.8473,
+    "destinationY" : 506648.5893,
+    "euclideanM" : 772.5765220311922
+  }, {
+    "sourceX" : 187487.989,
+    "sourceY" : 505824.837,
+    "destinationX" : 187290.8258,
+    "destinationY" : 506127.9953,
+    "euclideanM" : 361.63280035574763
+  }, {
+    "sourceX" : 186194.6949,
+    "sourceY" : 506365.7577,
+    "destinationX" : 186671.416,
+    "destinationY" : 506606.529,
+    "euclideanM" : 534.0728658983511
+  }, {
+    "sourceX" : 187370.0703,
+    "sourceY" : 506640.8114,
+    "destinationX" : 185938.3091,
+    "destinationY" : 506683.3471,
+    "euclideanM" : 1432.3928998706572
+  }, {
+    "sourceX" : 186082.538,
+    "sourceY" : 506430.81,
+    "destinationX" : 186692.156,
+    "destinationY" : 506326.7047,
+    "euclideanM" : 618.4432224643375
+  }, {
+    "sourceX" : 186650.9978,
+    "sourceY" : 506477.3618,
+    "destinationX" : 184926.1961,
+    "destinationY" : 506303.2287,
+    "euclideanM" : 1733.56950851085
+  }, {
+    "sourceX" : 184982.87,
+    "sourceY" : 506638.41,
+    "destinationX" : 187686.2067,
+    "destinationY" : 505862.2008,
+    "euclideanM" : 2812.566450011729
+  }, {
+    "sourceX" : 186675.1744,
+    "sourceY" : 506047.8156,
+    "destinationX" : 185182.4529,
+    "destinationY" : 506769.4141,
+    "euclideanM" : 1657.987295417093
+  }, {
+    "sourceX" : 187094.6991,
+    "sourceY" : 506186.8814,
+    "destinationX" : 186882.491,
+    "destinationY" : 506502.935,
+    "euclideanM" : 380.6864271005149
+  }, {
+    "sourceX" : 186592.0171,
+    "sourceY" : 506412.6242,
+    "destinationX" : 186738.743,
+    "destinationY" : 505864.892,
+    "euclideanM" : 567.0441364194479
+  }, {
+    "sourceX" : 185779.0148,
+    "sourceY" : 506503.5556,
+    "destinationX" : 186647.8986,
+    "destinationY" : 506605.6474,
+    "euclideanM" : 874.8610138357101
+  }, {
+    "sourceX" : 187862.179,
+    "sourceY" : 506458.284,
+    "destinationX" : 185741.263,
+    "destinationY" : 506507.597,
+    "euclideanM" : 2121.489205964761
+  }, {
+    "sourceX" : 187003.698,
+    "sourceY" : 506520.589,
+    "destinationX" : 187008.198,
+    "destinationY" : 506497.128,
+    "euclideanM" : 23.88866930152765
+  }, {
+    "sourceX" : 186638.4385,
+    "sourceY" : 506461.2039,
+    "destinationX" : 185312.44,
+    "destinationY" : 506415.4,
+    "euclideanM" : 1326.7893650679543
+  }, {
+    "sourceX" : 185357.8,
+    "sourceY" : 506545.053,
+    "destinationX" : 186887.896,
+    "destinationY" : 506424.925,
+    "euclideanM" : 1534.8043867542424
+  }, {
+    "sourceX" : 186448.3126,
+    "sourceY" : 506513.7047,
+    "destinationX" : 187143.1447,
+    "destinationY" : 506043.4644,
+    "euclideanM" : 838.9979659894916
+  }, {
+    "sourceX" : 186420.8843,
+    "sourceY" : 506513.3427,
+    "destinationX" : 187662.0054,
+    "destinationY" : 506077.2816,
+    "euclideanM" : 1315.4964339740288
+  }, {
+    "sourceX" : 186638.1841,
+    "sourceY" : 506461.0626,
+    "destinationX" : 187147.517,
+    "destinationY" : 506199.95,
+    "euclideanM" : 572.363339934648
+  }, {
+    "sourceX" : 187383.6198,
+    "sourceY" : 506545.9161,
+    "destinationX" : 186291.9629,
+    "destinationY" : 506374.2941,
+    "euclideanM" : 1105.065110390126
+  }, {
+    "sourceX" : 186304.1986,
+    "sourceY" : 506408.9193,
+    "destinationX" : 185130.416,
+    "destinationY" : 506374.931,
+    "euclideanM" : 1174.274583136187
+  }, {
+    "sourceX" : 186291.6368,
+    "sourceY" : 506410.8024,
+    "destinationX" : 186636.174,
+    "destinationY" : 506460.0967,
+    "euclideanM" : 348.04570130418944
+  }, {
+    "sourceX" : 186138.658,
+    "sourceY" : 506563.619,
+    "destinationX" : 188010.823,
+    "destinationY" : 505909.842,
+    "euclideanM" : 1983.0345818855587
+  }, {
+    "sourceX" : 184924.023,
+    "sourceY" : 506201.18,
+    "destinationX" : 184995.9744,
+    "destinationY" : 506525.4413,
+    "euclideanM" : 332.14815164269874
+  }, {
+    "sourceX" : 185790.2104,
+    "sourceY" : 506784.0,
+    "destinationX" : 186171.097,
+    "destinationY" : 506427.277,
+    "euclideanM" : 521.8485420009882
+  }, {
+    "sourceX" : 186696.4916,
+    "sourceY" : 506464.5008,
+    "destinationX" : 187288.4217,
+    "destinationY" : 505822.6474,
+    "euclideanM" : 873.1305918231938
+  }, {
+    "sourceX" : 186757.4136,
+    "sourceY" : 505942.2833,
+    "destinationX" : 186739.8313,
+    "destinationY" : 506088.692,
+    "euclideanM" : 147.46065478279888
+  }, {
+    "sourceX" : 186635.9167,
+    "sourceY" : 506582.4309,
+    "destinationX" : 185953.2126,
+    "destinationY" : 506651.7143,
+    "euclideanM" : 686.2106656649805
+  }, {
+    "sourceX" : 184998.51,
+    "sourceY" : 506620.77,
+    "destinationX" : 186634.7458,
+    "destinationY" : 506580.3383,
+    "euclideanM" : 1636.7352612950315
+  }, {
+    "sourceX" : 185971.246,
+    "sourceY" : 506450.853,
+    "destinationX" : 187217.9741,
+    "destinationY" : 506046.3259,
+    "euclideanM" : 1310.7147401185248
+  }, {
+    "sourceX" : 186365.961,
+    "sourceY" : 506717.996,
+    "destinationX" : 187866.903,
+    "destinationY" : 506459.707,
+    "euclideanM" : 1523.003642439813
+  }, {
+    "sourceX" : 188108.751,
+    "sourceY" : 506284.46,
+    "destinationX" : 187705.9863,
+    "destinationY" : 505801.0,
+    "euclideanM" : 629.2479441095617
+  }, {
+    "sourceX" : 187506.9182,
+    "sourceY" : 506414.1484,
+    "destinationX" : 187924.679,
+    "destinationY" : 505936.371,
+    "euclideanM" : 634.6615869638206
+  }, {
+    "sourceX" : 186653.4569,
+    "sourceY" : 506456.6109,
+    "destinationX" : 185208.761,
+    "destinationY" : 505801.0,
+    "euclideanM" : 1586.496736736522
+  }, {
+    "sourceX" : 187289.9299,
+    "sourceY" : 506127.514,
+    "destinationX" : 188329.0,
+    "destinationY" : 506582.6603,
+    "euclideanM" : 1134.3830160566101
+  }, {
+    "sourceX" : 186875.339,
+    "sourceY" : 506578.171,
+    "destinationX" : 187107.666,
+    "destinationY" : 506636.774,
+    "euclideanM" : 239.60414549417916
+  }, {
+    "sourceX" : 186360.512,
+    "sourceY" : 506425.1455,
+    "destinationX" : 187077.879,
+    "destinationY" : 505820.902,
+    "euclideanM" : 937.9368955218822
+  }, {
+    "sourceX" : 186925.121,
+    "sourceY" : 506543.28,
+    "destinationX" : 186279.543,
+    "destinationY" : 506645.268,
+    "euclideanM" : 653.5843528023003
+  }, {
+    "sourceX" : 186175.129,
+    "sourceY" : 506417.422,
+    "destinationX" : 188150.963,
+    "destinationY" : 506127.043,
+    "euclideanM" : 1997.0578257018547
+  }, {
+    "sourceX" : 187466.818,
+    "sourceY" : 505961.9624,
+    "destinationX" : 187104.698,
+    "destinationY" : 505836.879,
+    "euclideanM" : 383.11454077802557
+  }, {
+    "sourceX" : 187110.52,
+    "sourceY" : 505825.237,
+    "destinationX" : 187768.258,
+    "destinationY" : 506237.314,
+    "euclideanM" : 776.1615363911096
+  }, {
+    "sourceX" : 185651.462,
+    "sourceY" : 506519.853,
+    "destinationX" : 186904.651,
+    "destinationY" : 506649.961,
+    "euclideanM" : 1259.9249030736057
+  }, {
+    "sourceX" : 186744.1507,
+    "sourceY" : 506024.3239,
+    "destinationX" : 187211.4545,
+    "destinationY" : 506144.2105,
+    "euclideanM" : 482.4371859154175
+  }, {
+    "sourceX" : 184911.817,
+    "sourceY" : 506253.015,
+    "destinationX" : 187919.375,
+    "destinationY" : 506064.526,
+    "euclideanM" : 3013.4586817285117
+  }, {
+    "sourceX" : 186535.5107,
+    "sourceY" : 506446.9343,
+    "destinationX" : 185359.8449,
+    "destinationY" : 505801.0,
+    "euclideanM" : 1341.425060600181
+  }, {
+    "sourceX" : 186705.7656,
+    "sourceY" : 506286.4719,
+    "destinationX" : 186390.0436,
+    "destinationY" : 506433.0423,
+    "euclideanM" : 348.0851382063821
+  }, {
+    "sourceX" : 186652.628,
+    "sourceY" : 506432.5367,
+    "destinationX" : 186668.118,
+    "destinationY" : 506406.049,
+    "euclideanM" : 30.68449692091428
+  }, {
+    "sourceX" : 187454.198,
+    "sourceY" : 506731.472,
+    "destinationX" : 188298.128,
+    "destinationY" : 506677.689,
+    "euclideanM" : 845.6420377375925
+  }, {
+    "sourceX" : 185313.5024,
+    "sourceY" : 506413.4475,
+    "destinationX" : 185120.7548,
+    "destinationY" : 506579.8704,
+    "euclideanM" : 254.6531345775516
+  }, {
+    "sourceX" : 185218.836,
+    "sourceY" : 506567.881,
+    "destinationX" : 186663.6656,
+    "destinationY" : 506177.8286,
+    "euclideanM" : 1496.5538572941173
+  }, {
+    "sourceX" : 186643.3211,
+    "sourceY" : 506394.5521,
+    "destinationX" : 187782.9164,
+    "destinationY" : 505901.9842,
+    "euclideanM" : 1241.491274191017
+  }, {
+    "sourceX" : 186217.268,
+    "sourceY" : 506682.187,
+    "destinationX" : 186540.238,
+    "destinationY" : 506447.4467,
+    "euclideanM" : 399.26511160392295
+  }, {
+    "sourceX" : 187453.6589,
+    "sourceY" : 506237.9797,
+    "destinationX" : 187087.745,
+    "destinationY" : 506511.131,
+    "euclideanM" : 456.6230555993567
+  }, {
+    "sourceX" : 186421.9849,
+    "sourceY" : 506514.5386,
+    "destinationX" : 185216.926,
+    "destinationY" : 506560.842,
+    "euclideanM" : 1205.948156978888
+  }, {
+    "sourceX" : 186916.305,
+    "sourceY" : 506583.373,
+    "destinationX" : 184921.6984,
+    "destinationY" : 506195.5472,
+    "euclideanM" : 2031.9607131805562
+  }, {
+    "sourceX" : 186232.103,
+    "sourceY" : 506616.648,
+    "destinationX" : 186341.754,
+    "destinationY" : 506526.704,
+    "euclideanM" : 141.8212428974908
+  }, {
+    "sourceX" : 187010.936,
+    "sourceY" : 506215.034,
+    "destinationX" : 187029.253,
+    "destinationY" : 506141.433,
+    "euclideanM" : 75.84602619778681
+  }, {
+    "sourceX" : 186668.044,
+    "sourceY" : 506413.257,
+    "destinationX" : 187420.676,
+    "destinationY" : 506708.786,
+    "euclideanM" : 808.5742496920375
+  }, {
+    "sourceX" : 186178.9959,
+    "sourceY" : 506431.1481,
+    "destinationX" : 187387.642,
+    "destinationY" : 506675.975,
+    "euclideanM" : 1233.1932557424943
+  }, {
+    "sourceX" : 185374.5495,
+    "sourceY" : 505801.0,
+    "destinationX" : 186718.9129,
+    "destinationY" : 506284.9818,
+    "euclideanM" : 1428.8286580240522
+  }, {
+    "sourceX" : 186738.7832,
+    "sourceY" : 506010.4522,
+    "destinationX" : 187222.1487,
+    "destinationY" : 506172.658,
+    "euclideanM" : 509.8557915174393
+  }, {
+    "sourceX" : 187013.978,
+    "sourceY" : 506586.0324,
+    "destinationX" : 187368.7815,
+    "destinationY" : 506537.2497,
+    "euclideanM" : 358.1414182017354
+  }, {
+    "sourceX" : 187512.0871,
+    "sourceY" : 506115.0151,
+    "destinationX" : 187293.8753,
+    "destinationY" : 505855.9548,
+    "euclideanM" : 338.7161476743201
+  }, {
+    "sourceX" : 187338.1347,
+    "sourceY" : 506165.1313,
+    "destinationX" : 185967.8735,
+    "destinationY" : 506647.6353,
+    "euclideanM" : 1452.7304864431933
+  }, {
+    "sourceX" : 185357.4438,
+    "sourceY" : 506265.8435,
+    "destinationX" : 186667.7675,
+    "destinationY" : 506546.9427,
+    "euclideanM" : 1340.1361718207122
+  }, {
+    "sourceX" : 187125.456,
+    "sourceY" : 506212.575,
+    "destinationX" : 185105.843,
+    "destinationY" : 506573.672,
+    "euclideanM" : 2051.640249453606
+  }, {
+    "sourceX" : 187274.4375,
+    "sourceY" : 505833.5039,
+    "destinationX" : 186640.6423,
+    "destinationY" : 506581.4878,
+    "euclideanM" : 980.3959762270699
+  }, {
+    "sourceX" : 187931.472,
+    "sourceY" : 505979.922,
+    "destinationX" : 187156.4954,
+    "destinationY" : 506177.0565,
+    "euclideanM" : 799.6566398384971
+  }, {
+    "sourceX" : 186217.268,
+    "sourceY" : 506682.187,
+    "destinationX" : 186351.111,
+    "destinationY" : 506587.6706,
+    "euclideanM" : 163.85145259640348
+  }, {
+    "sourceX" : 186638.998,
+    "sourceY" : 506582.9719,
+    "destinationX" : 187919.375,
+    "destinationY" : 506064.526,
+    "euclideanM" : 1381.3585390317103
+  }, {
+    "sourceX" : 186666.3573,
+    "sourceY" : 506389.0285,
+    "destinationX" : 186733.1129,
+    "destinationY" : 506186.3965,
+    "euclideanM" : 213.34487937463447
+  }, {
+    "sourceX" : 186015.9868,
+    "sourceY" : 506670.0102,
+    "destinationX" : 187911.584,
+    "destinationY" : 506226.1786,
+    "euclideanM" : 1946.862921164813
+  }, {
+    "sourceX" : 186539.15,
+    "sourceY" : 506447.303,
+    "destinationX" : 187886.307,
+    "destinationY" : 506434.3263,
+    "euclideanM" : 1347.2194985940143
+  }, {
+    "sourceX" : 186636.4803,
+    "sourceY" : 506582.8231,
+    "destinationX" : 186633.5181,
+    "destinationY" : 506399.0687,
+    "euclideanM" : 183.77827441836342
+  }, {
+    "sourceX" : 186564.6478,
+    "sourceY" : 506419.4419,
+    "destinationX" : 186396.2097,
+    "destinationY" : 506451.5929,
+    "euclideanM" : 171.4790959056252
+  }, {
+    "sourceX" : 185078.5637,
+    "sourceY" : 506440.6702,
+    "destinationX" : 185781.6804,
+    "destinationY" : 506497.8769,
+    "euclideanM" : 705.4400756575972
+  }, {
+    "sourceX" : 184967.1879,
+    "sourceY" : 506627.5093,
+    "destinationX" : 186605.7015,
+    "destinationY" : 506435.6285,
+    "euclideanM" : 1649.7105984970858
+  }, {
+    "sourceX" : 186297.002,
+    "sourceY" : 506680.486,
+    "destinationX" : 186470.045,
+    "destinationY" : 506367.239,
+    "euclideanM" : 357.8652859079593
+  }, {
+    "sourceX" : 184980.1429,
+    "sourceY" : 506158.1964,
+    "destinationX" : 185773.5875,
+    "destinationY" : 506495.8194,
+    "euclideanM" : 862.2897560554202
+  }, {
+    "sourceX" : 185963.3254,
+    "sourceY" : 506644.7687,
+    "destinationX" : 186462.1326,
+    "destinationY" : 506452.9275,
+    "euclideanM" : 534.4264858605901
+  }, {
+    "sourceX" : 186864.1439,
+    "sourceY" : 506585.291,
+    "destinationX" : 186424.026,
+    "destinationY" : 506478.361,
+    "euclideanM" : 452.92139582979064
+  }, {
+    "sourceX" : 187218.2221,
+    "sourceY" : 506048.1539,
+    "destinationX" : 187212.9634,
+    "destinationY" : 506059.2678,
+    "euclideanM" : 12.295230737972599
+  }, {
+    "sourceX" : 187970.6936,
+    "sourceY" : 506337.6871,
+    "destinationX" : 186738.4968,
+    "destinationY" : 506070.0188,
+    "euclideanM" : 1260.9342856608832
+  }, {
+    "sourceX" : 186726.1762,
+    "sourceY" : 506152.0813,
+    "destinationX" : 184919.234,
+    "destinationY" : 506531.2794,
+    "euclideanM" : 1846.302064447852
+  }, {
+    "sourceX" : 186673.4168,
+    "sourceY" : 506439.2729,
+    "destinationX" : 187038.538,
+    "destinationY" : 506427.6834,
+    "euclideanM" : 365.3050878371197
+  }, {
+    "sourceX" : 186983.916,
+    "sourceY" : 506626.675,
+    "destinationX" : 186990.248,
+    "destinationY" : 506653.881,
+    "euclideanM" : 27.9331462603166
+  }, {
+    "sourceX" : 186607.976,
+    "sourceY" : 506587.075,
+    "destinationX" : 186949.7181,
+    "destinationY" : 506204.9821,
+    "euclideanM" : 512.6232994537154
+  }, {
+    "sourceX" : 186634.8222,
+    "sourceY" : 506580.6968,
+    "destinationX" : 186664.7942,
+    "destinationY" : 506459.4005,
+    "euclideanM" : 124.9444403632568
+  }, {
+    "sourceX" : 186450.1797,
+    "sourceY" : 506522.5755,
+    "destinationX" : 187377.8788,
+    "destinationY" : 506540.1688,
+    "euclideanM" : 927.8659086019362
+  }, {
+    "sourceX" : 186494.181,
+    "sourceY" : 506556.69,
+    "destinationX" : 187394.011,
+    "destinationY" : 506695.097,
+    "euclideanM" : 910.4122838302319
+  }, {
+    "sourceX" : 185313.5256,
+    "sourceY" : 506403.6487,
+    "destinationX" : 186435.895,
+    "destinationY" : 506636.734,
+    "euclideanM" : 1146.3166347621543
+  }, {
+    "sourceX" : 186472.2457,
+    "sourceY" : 506448.1717,
+    "destinationX" : 186009.387,
+    "destinationY" : 506562.859,
+    "euclideanM" : 476.85569404903674
+  }, {
+    "sourceX" : 187505.0855,
+    "sourceY" : 506417.1354,
+    "destinationX" : 186271.678,
+    "destinationY" : 506658.034,
+    "euclideanM" : 1256.7124557901543
+  }, {
+    "sourceX" : 186136.3264,
+    "sourceY" : 506403.95,
+    "destinationX" : 187370.3545,
+    "destinationY" : 506640.7568,
+    "euclideanM" : 1256.5439952965523
+  }, {
+    "sourceX" : 187286.738,
+    "sourceY" : 506089.465,
+    "destinationX" : 186605.821,
+    "destinationY" : 506434.9049,
+    "euclideanM" : 763.5290992496814
+  }, {
+    "sourceX" : 186308.029,
+    "sourceY" : 506523.54,
+    "destinationX" : 186958.478,
+    "destinationY" : 506207.758,
+    "euclideanM" : 723.0506020500884
+  }, {
+    "sourceX" : 184923.9558,
+    "sourceY" : 506182.8252,
+    "destinationX" : 186656.8294,
+    "destinationY" : 506460.026,
+    "euclideanM" : 1754.904896881186
+  }, {
+    "sourceX" : 186291.874,
+    "sourceY" : 506549.1678,
+    "destinationX" : 186637.7063,
+    "destinationY" : 506583.23,
+    "euclideanM" : 347.5057023879108
+  }, {
+    "sourceX" : 187279.7644,
+    "sourceY" : 505986.5925,
+    "destinationX" : 186313.3753,
+    "destinationY" : 506433.5581,
+    "euclideanM" : 1064.7469841150576
+  }, {
+    "sourceX" : 186529.4165,
+    "sourceY" : 506655.5059,
+    "destinationX" : 186616.686,
+    "destinationY" : 506553.53,
+    "euclideanM" : 134.22015426548728
+  }, {
+    "sourceX" : 186432.7,
+    "sourceY" : 506657.636,
+    "destinationX" : 185982.4992,
+    "destinationY" : 506649.3981,
+    "euclideanM" : 450.27616338983415
+  }, {
+    "sourceX" : 186490.701,
+    "sourceY" : 506706.505,
+    "destinationX" : 185575.0987,
+    "destinationY" : 506526.8689,
+    "euclideanM" : 933.0577153576828
+  }, {
+    "sourceX" : 187423.4194,
+    "sourceY" : 506570.9628,
+    "destinationX" : 186403.91,
+    "destinationY" : 506456.073,
+    "euclideanM" : 1025.962515315458
+  }, {
+    "sourceX" : 186654.1957,
+    "sourceY" : 506446.9635,
+    "destinationX" : 186664.22,
+    "destinationY" : 506470.724,
+    "euclideanM" : 25.7885236246398
+  }, {
+    "sourceX" : 185944.8259,
+    "sourceY" : 506657.225,
+    "destinationX" : 187027.086,
+    "destinationY" : 506012.622,
+    "euclideanM" : 1259.6824804930186
+  }, {
+    "sourceX" : 187245.4038,
+    "sourceY" : 506572.805,
+    "destinationX" : 186017.846,
+    "destinationY" : 506672.599,
+    "euclideanM" : 1231.6074840536096
+  }, {
+    "sourceX" : 186480.603,
+    "sourceY" : 506669.472,
+    "destinationX" : 186699.8915,
+    "destinationY" : 506454.1901,
+    "euclideanM" : 307.3007365755224
+  }, {
+    "sourceX" : 187449.369,
+    "sourceY" : 506232.6543,
+    "destinationX" : 186648.3232,
+    "destinationY" : 506434.0756,
+    "euclideanM" : 825.9811824680469
+  }, {
+    "sourceX" : 186228.938,
+    "sourceY" : 506716.249,
+    "destinationX" : 185166.4261,
+    "destinationY" : 506303.6997,
+    "euclideanM" : 1139.793166575443
+  }, {
+    "sourceX" : 187924.794,
+    "sourceY" : 505867.627,
+    "destinationX" : 186702.9717,
+    "destinationY" : 506445.4806,
+    "euclideanM" : 1351.5785274301622
+  }, {
+    "sourceX" : 186935.027,
+    "sourceY" : 506532.79,
+    "destinationX" : 186389.9036,
+    "destinationY" : 506451.4729,
+    "euclideanM" : 551.1551432944992
+  }, {
+    "sourceX" : 187085.469,
+    "sourceY" : 506148.911,
+    "destinationX" : 187119.303,
+    "destinationY" : 506520.14,
+    "euclideanM" : 372.7676353936783
+  }, {
+    "sourceX" : 186469.3908,
+    "sourceY" : 506642.1773,
+    "destinationX" : 186291.3848,
+    "destinationY" : 506380.3121,
+    "euclideanM" : 316.6378357161979
+  }, {
+    "sourceX" : 185101.094,
+    "sourceY" : 506580.826,
+    "destinationX" : 186644.663,
+    "destinationY" : 506444.9668,
+    "euclideanM" : 1549.5363758187823
+  }, {
+    "sourceX" : 186719.1895,
+    "sourceY" : 506298.6474,
+    "destinationX" : 187966.1132,
+    "destinationY" : 506345.4016,
+    "euclideanM" : 1247.7999314150043
+  }, {
+    "sourceX" : 186094.146,
+    "sourceY" : 506728.3,
+    "destinationX" : 186415.3856,
+    "destinationY" : 506506.9482,
+    "euclideanM" : 390.1172900185306
+  }, {
+    "sourceX" : 186185.55,
+    "sourceY" : 506405.046,
+    "destinationX" : 186651.3081,
+    "destinationY" : 506433.1904,
+    "euclideanM" : 466.60766706836125
+  }, {
+    "sourceX" : 186188.201,
+    "sourceY" : 506552.5117,
+    "destinationX" : 185353.5795,
+    "destinationY" : 506269.0233,
+    "euclideanM" : 881.4526199387059
+  }, {
+    "sourceX" : 186066.698,
+    "sourceY" : 506409.5303,
+    "destinationX" : 187013.991,
+    "destinationY" : 506586.0397,
+    "euclideanM" : 963.5972167546892
+  }, {
+    "sourceX" : 186639.532,
+    "sourceY" : 506412.163,
+    "destinationX" : 187050.724,
+    "destinationY" : 506718.971,
+    "euclideanM" : 513.0399689380897
+  }, {
+    "sourceX" : 187027.041,
+    "sourceY" : 506179.341,
+    "destinationX" : 186710.363,
+    "destinationY" : 506290.1854,
+    "euclideanM" : 335.51667126292114
+  }, {
+    "sourceX" : 185977.654,
+    "sourceY" : 506644.7102,
+    "destinationX" : 186555.2176,
+    "destinationY" : 506573.5511,
+    "euclideanM" : 581.9306913694805
+  }, {
+    "sourceX" : 187152.347,
+    "sourceY" : 506664.901,
+    "destinationX" : 186721.491,
+    "destinationY" : 506132.967,
+    "euclideanM" : 684.5368310704755
+  }, {
+    "sourceX" : 186738.9885,
+    "sourceY" : 506020.29,
+    "destinationX" : 187986.453,
+    "destinationY" : 506017.643,
+    "euclideanM" : 1247.4673083368777
+  }, {
+    "sourceX" : 187857.738,
+    "sourceY" : 506485.389,
+    "destinationX" : 186439.374,
+    "destinationY" : 506670.194,
+    "euclideanM" : 1430.3528671348904
+  }, {
+    "sourceX" : 187910.0708,
+    "sourceY" : 506103.8831,
+    "destinationX" : 186715.2347,
+    "destinationY" : 506291.169,
+    "euclideanM" : 1209.4251999201904
+  }, {
+    "sourceX" : 187037.087,
+    "sourceY" : 506673.826,
+    "destinationX" : 186680.5931,
+    "destinationY" : 506092.3331,
+    "euclideanM" : 682.0717656432018
+  }, {
+    "sourceX" : 186430.0309,
+    "sourceY" : 506476.8588,
+    "destinationX" : 186721.64,
+    "destinationY" : 505905.3,
+    "euclideanM" : 641.6504726564531
+  }, {
+    "sourceX" : 186593.91,
+    "sourceY" : 506244.912,
+    "destinationX" : 186169.259,
+    "destinationY" : 506718.814,
+    "euclideanM" : 636.3266279239086
+  }, {
+    "sourceX" : 186655.5434,
+    "sourceY" : 506442.4005,
+    "destinationX" : 187124.2124,
+    "destinationY" : 506282.0432,
+    "euclideanM" : 495.3434114069516
+  }, {
+    "sourceX" : 186476.941,
+    "sourceY" : 506625.791,
+    "destinationX" : 185210.4501,
+    "destinationY" : 506569.0407,
+    "euclideanM" : 1267.7617269553898
+  }, {
+    "sourceX" : 187237.8979,
+    "sourceY" : 506092.9929,
+    "destinationX" : 186526.8746,
+    "destinationY" : 506661.4565,
+    "euclideanM" : 910.3323556085462
+  }, {
+    "sourceX" : 187339.33,
+    "sourceY" : 506516.3228,
+    "destinationX" : 186236.902,
+    "destinationY" : 506550.502,
+    "euclideanM" : 1102.9577112911468
+  }, {
+    "sourceX" : 186706.5686,
+    "sourceY" : 506287.604,
+    "destinationX" : 186207.241,
+    "destinationY" : 506726.4,
+    "euclideanM" : 664.7330153811957
+  }, {
+    "sourceX" : 187352.8402,
+    "sourceY" : 506784.0,
+    "destinationX" : 185769.6256,
+    "destinationY" : 506496.7874,
+    "euclideanM" : 1609.0554829625848
+  }, {
+    "sourceX" : 187157.0396,
+    "sourceY" : 506176.5976,
+    "destinationX" : 185771.7176,
+    "destinationY" : 506496.0175,
+    "euclideanM" : 1421.670185450899
+  }, {
+    "sourceX" : 186210.5299,
+    "sourceY" : 506551.7745,
+    "destinationX" : 186286.357,
+    "destinationY" : 506770.952,
+    "euclideanM" : 231.92353395172117
+  }, {
+    "sourceX" : 186540.238,
+    "sourceY" : 506447.4467,
+    "destinationX" : 187365.3207,
+    "destinationY" : 506240.2899,
+    "euclideanM" : 850.6911317426127
+  }, {
+    "sourceX" : 186726.656,
+    "sourceY" : 506147.956,
+    "destinationX" : 187590.9491,
+    "destinationY" : 505915.143,
+    "euclideanM" : 895.1002489535115
+  }, {
+    "sourceX" : 186981.926,
+    "sourceY" : 506567.665,
+    "destinationX" : 187920.272,
+    "destinationY" : 505952.571,
+    "euclideanM" : 1121.9776488647003
+  }, {
+    "sourceX" : 186197.652,
+    "sourceY" : 506698.452,
+    "destinationX" : 185326.044,
+    "destinationY" : 506253.426,
+    "euclideanM" : 978.6463336364287
+  }, {
+    "sourceX" : 187271.2675,
+    "sourceY" : 506051.6622,
+    "destinationX" : 186217.4157,
+    "destinationY" : 506432.193,
+    "euclideanM" : 1120.449599987359
+  }, {
+    "sourceX" : 186324.756,
+    "sourceY" : 506575.6639,
+    "destinationX" : 186393.4034,
+    "destinationY" : 506463.319,
+    "euclideanM" : 131.65804982136444
+  }, {
+    "sourceX" : 186949.106,
+    "sourceY" : 506760.677,
+    "destinationX" : 188126.664,
+    "destinationY" : 506458.51,
+    "euclideanM" : 1215.7087394820298
+  }, {
+    "sourceX" : 187449.0114,
+    "sourceY" : 506232.3393,
+    "destinationX" : 186721.64,
+    "destinationY" : 505905.3,
+    "euclideanM" : 797.5110389721359
+  }, {
+    "sourceX" : 185777.9645,
+    "sourceY" : 506503.9371,
+    "destinationX" : 186719.7101,
+    "destinationY" : 506292.9408,
+    "euclideanM" : 965.0928523893645
+  }, {
+    "sourceX" : 186656.6466,
+    "sourceY" : 506549.0866,
+    "destinationX" : 186298.346,
+    "destinationY" : 506739.674,
+    "euclideanM" : 405.83602230351505
+  }, {
+    "sourceX" : 186861.6969,
+    "sourceY" : 506784.0,
+    "destinationX" : 186238.357,
+    "destinationY" : 506631.457,
+    "euclideanM" : 641.7335878548337
+  }, {
+    "sourceX" : 187963.9195,
+    "sourceY" : 506346.1993,
+    "destinationX" : 186744.1507,
+    "destinationY" : 506024.3239,
+    "euclideanM" : 1261.5227697424061
+  }, {
+    "sourceX" : 186457.56,
+    "sourceY" : 506424.506,
+    "destinationX" : 187515.928,
+    "destinationY" : 505855.674,
+    "euclideanM" : 1201.5459490373348
+  }, {
+    "sourceX" : 188329.0,
+    "sourceY" : 506784.0,
+    "destinationX" : 185757.016,
+    "destinationY" : 506505.259,
+    "euclideanM" : 2587.0443060251155
+  }, {
+    "sourceX" : 186888.972,
+    "sourceY" : 506508.819,
+    "destinationX" : 186078.077,
+    "destinationY" : 506509.9936,
+    "euclideanM" : 810.8958507170881
+  }, {
+    "sourceX" : 186417.2323,
+    "sourceY" : 506444.4672,
+    "destinationX" : 186674.6076,
+    "destinationY" : 506440.5112,
+    "euclideanM" : 257.4057011530289
+  }, {
+    "sourceX" : 186537.3886,
+    "sourceY" : 506520.4516,
+    "destinationX" : 187104.859,
+    "destinationY" : 506209.644,
+    "euclideanM" : 647.0116066145258
+  }, {
+    "sourceX" : 184966.4173,
+    "sourceY" : 506568.9699,
+    "destinationX" : 187979.5894,
+    "destinationY" : 506343.1413,
+    "euclideanM" : 3021.6228521766825
+  }, {
+    "sourceX" : 187851.695,
+    "sourceY" : 506495.669,
+    "destinationX" : 187072.6934,
+    "destinationY" : 506423.0695,
+    "euclideanM" : 782.3772620691627
+  }, {
+    "sourceX" : 187912.9083,
+    "sourceY" : 505801.0,
+    "destinationX" : 185304.24,
+    "destinationY" : 506250.7565,
+    "euclideanM" : 2647.1553049863273
+  }, {
+    "sourceX" : 187966.1556,
+    "sourceY" : 506330.2344,
+    "destinationX" : 185373.41,
+    "destinationY" : 506265.45,
+    "euclideanM" : 2593.5548509338864
+  }, {
+    "sourceX" : 186643.8386,
+    "sourceY" : 506590.6409,
+    "destinationX" : 185910.538,
+    "destinationY" : 506713.856,
+    "euclideanM" : 743.5803459131766
+  }, {
+    "sourceX" : 185932.311,
+    "sourceY" : 506455.7812,
+    "destinationX" : 186323.992,
+    "destinationY" : 506241.78,
+    "euclideanM" : 446.33005653042056
+  }, {
+    "sourceX" : 186897.3037,
+    "sourceY" : 506784.0,
+    "destinationX" : 186437.1003,
+    "destinationY" : 506500.3465,
+    "euclideanM" : 540.5982588150068
+  }, {
+    "sourceX" : 186634.8721,
+    "sourceY" : 506580.8656,
+    "destinationX" : 186404.213,
+    "destinationY" : 506473.1225,
+    "euclideanM" : 254.5823953270009
+  }, {
+    "sourceX" : 187734.856,
+    "sourceY" : 506352.327,
+    "destinationX" : 186662.659,
+    "destinationY" : 506436.7409,
+    "euclideanM" : 1075.5148131579483
+  }, {
+    "sourceX" : 185174.8005,
+    "sourceY" : 506784.0,
+    "destinationX" : 188329.0,
+    "destinationY" : 506355.4504,
+    "euclideanM" : 3183.1791098617678
+  }, {
+    "sourceX" : 186467.622,
+    "sourceY" : 506691.036,
+    "destinationX" : 186962.25,
+    "destinationY" : 506468.951,
+    "euclideanM" : 542.1979395101076
+  }, {
+    "sourceX" : 185905.9226,
+    "sourceY" : 506720.6232,
+    "destinationX" : 188142.44,
+    "destinationY" : 506477.743,
+    "euclideanM" : 2249.66683579032
+  }, {
+    "sourceX" : 187080.487,
+    "sourceY" : 506363.821,
+    "destinationX" : 186640.3371,
+    "destinationY" : 506641.1827,
+    "euclideanM" : 520.2513307017056
+  }, {
+    "sourceX" : 185481.6394,
+    "sourceY" : 506485.2874,
+    "destinationX" : 185524.1307,
+    "destinationY" : 506543.4263,
+    "euclideanM" : 72.01140374207615
+  }, {
+    "sourceX" : 186381.542,
+    "sourceY" : 506736.851,
+    "destinationX" : 187866.903,
+    "destinationY" : 506459.707,
+    "euclideanM" : 1510.9950685085075
+  }, {
+    "sourceX" : 186643.214,
+    "sourceY" : 506437.955,
+    "destinationX" : 187891.698,
+    "destinationY" : 506312.838,
+    "euclideanM" : 1254.7376466596509
+  }, {
+    "sourceX" : 187903.198,
+    "sourceY" : 506312.486,
+    "destinationX" : 187226.1193,
+    "destinationY" : 506100.399,
+    "euclideanM" : 709.5184716148742
+  }, {
+    "sourceX" : 186901.753,
+    "sourceY" : 506765.31,
+    "destinationX" : 186636.926,
+    "destinationY" : 506583.0314,
+    "euclideanM" : 321.49467794500424
+  }, {
+    "sourceX" : 185003.804,
+    "sourceY" : 506604.151,
+    "destinationX" : 186415.0466,
+    "destinationY" : 506402.7621,
+    "euclideanM" : 1425.539604885803
+  }, {
+    "sourceX" : 186139.546,
+    "sourceY" : 506626.402,
+    "destinationX" : 188225.228,
+    "destinationY" : 506092.949,
+    "euclideanM" : 2152.8217548912357
+  }, {
+    "sourceX" : 186630.4589,
+    "sourceY" : 506459.8844,
+    "destinationX" : 186271.9011,
+    "destinationY" : 506370.5295,
+    "euclideanM" : 369.52401017369993
+  }, {
+    "sourceX" : 187296.684,
+    "sourceY" : 505909.6108,
+    "destinationX" : 186086.333,
+    "destinationY" : 506734.097,
+    "euclideanM" : 1464.4886606564774
+  }, {
+    "sourceX" : 186431.1857,
+    "sourceY" : 506475.8528,
+    "destinationX" : 187205.892,
+    "destinationY" : 506206.726,
+    "euclideanM" : 820.1213847583167
+  }, {
+    "sourceX" : 186534.9823,
+    "sourceY" : 506566.3158,
+    "destinationX" : 185669.1467,
+    "destinationY" : 506469.3944,
+    "euclideanM" : 871.2433896479808
+  }, {
+    "sourceX" : 186228.1691,
+    "sourceY" : 506457.0616,
+    "destinationX" : 186651.3376,
+    "destinationY" : 506433.1772,
+    "euclideanM" : 423.84200352915906
+  }, {
+    "sourceX" : 186737.2648,
+    "sourceY" : 505801.0,
+    "destinationX" : 185982.485,
+    "destinationY" : 506649.393,
+    "euclideanM" : 1135.5453442892701
+  }, {
+    "sourceX" : 186949.565,
+    "sourceY" : 506230.104,
+    "destinationX" : 187058.907,
+    "destinationY" : 506535.417,
+    "euclideanM" : 324.30186698971596
+  }, {
+    "sourceX" : 186674.5301,
+    "sourceY" : 506414.4585,
+    "destinationX" : 186291.678,
+    "destinationY" : 506615.921,
+    "euclideanM" : 432.6232418405623
+  }, {
+    "sourceX" : 186605.7639,
+    "sourceY" : 506434.9501,
+    "destinationX" : 186497.53,
+    "destinationY" : 506631.91,
+    "euclideanM" : 224.739358629506
+  }, {
+    "sourceX" : 186989.7486,
+    "sourceY" : 506661.074,
+    "destinationX" : 187186.348,
+    "destinationY" : 506636.503,
+    "euclideanM" : 198.12889269705806
+  }, {
+    "sourceX" : 186006.8242,
+    "sourceY" : 506456.4819,
+    "destinationX" : 184911.0,
+    "destinationY" : 506573.8332,
+    "euclideanM" : 1102.0898352300194
+  }, {
+    "sourceX" : 184975.5222,
+    "sourceY" : 506172.8661,
+    "destinationX" : 187436.1509,
+    "destinationY" : 506372.2668,
+    "euclideanM" : 2468.694845140684
+  }, {
+    "sourceX" : 185005.2263,
+    "sourceY" : 506584.6981,
+    "destinationX" : 185344.7892,
+    "destinationY" : 506262.0419,
+    "euclideanM" : 468.41219716700675
+  }, {
+    "sourceX" : 186656.452,
+    "sourceY" : 506593.558,
+    "destinationX" : 186402.803,
+    "destinationY" : 506473.011,
+    "euclideanM" : 280.83695342670393
+  }, {
+    "sourceX" : 185191.4034,
+    "sourceY" : 506784.0,
+    "destinationX" : 185105.8394,
+    "destinationY" : 506573.6732,
+    "euclideanM" : 227.06510276622015
+  }, {
+    "sourceX" : 187976.0118,
+    "sourceY" : 506348.3924,
+    "destinationX" : 186675.6298,
+    "destinationY" : 506673.5865,
+    "euclideanM" : 1340.4270023387394
+  }, {
+    "sourceX" : 186293.834,
+    "sourceY" : 506452.0545,
+    "destinationX" : 186550.9671,
+    "destinationY" : 506492.1785,
+    "euclideanM" : 260.2448202973682
+  }, {
+    "sourceX" : 186659.6806,
+    "sourceY" : 506461.667,
+    "destinationX" : 186461.584,
+    "destinationY" : 506404.477,
+    "euclideanM" : 206.18670915351515
+  }, {
+    "sourceX" : 187104.943,
+    "sourceY" : 506644.049,
+    "destinationX" : 186491.3476,
+    "destinationY" : 506541.5542,
+    "euclideanM" : 622.0968565490314
+  }, {
+    "sourceX" : 185007.1425,
+    "sourceY" : 506599.2041,
+    "destinationX" : 185771.8903,
+    "destinationY" : 506504.0012,
+    "euclideanM" : 770.6508870904279
+  }, {
+    "sourceX" : 186066.6644,
+    "sourceY" : 506443.9943,
+    "destinationX" : 186638.864,
+    "destinationY" : 506637.349,
+    "euclideanM" : 603.9854487090139
+  }, {
+    "sourceX" : 186429.8071,
+    "sourceY" : 506480.2058,
+    "destinationX" : 186463.43,
+    "destinationY" : 506616.537,
+    "euclideanM" : 140.41615112889713
+  }, {
+    "sourceX" : 187423.1391,
+    "sourceY" : 506570.8019,
+    "destinationX" : 187572.0559,
+    "destinationY" : 505801.0,
+    "euclideanM" : 784.0734522771979
+  }, {
+    "sourceX" : 186879.141,
+    "sourceY" : 506463.697,
+    "destinationX" : 186546.2367,
+    "destinationY" : 506500.0634,
+    "euclideanM" : 334.88473839135514
+  }, {
+    "sourceX" : 186630.3898,
+    "sourceY" : 506459.8766,
+    "destinationX" : 186443.6865,
+    "destinationY" : 506508.6681,
+    "euclideanM" : 192.97339895212733
+  }, {
+    "sourceX" : 187879.2034,
+    "sourceY" : 506784.0,
+    "destinationX" : 186637.3299,
+    "destinationY" : 506431.0636,
+    "euclideanM" : 1291.0514677762392
+  }, {
+    "sourceX" : 186532.3038,
+    "sourceY" : 506543.2227,
+    "destinationX" : 185312.1212,
+    "destinationY" : 506415.8942,
+    "euclideanM" : 1226.8081040875998
+  }, {
+    "sourceX" : 188135.543,
+    "sourceY" : 505974.193,
+    "destinationX" : 187272.699,
+    "destinationY" : 506091.649,
+    "euclideanM" : 870.8017456757929
+  }, {
+    "sourceX" : 186672.668,
+    "sourceY" : 506457.109,
+    "destinationX" : 187683.0596,
+    "destinationY" : 506086.0872,
+    "euclideanM" : 1076.358844171309
+  }, {
+    "sourceX" : 186656.7813,
+    "sourceY" : 506435.7761,
+    "destinationX" : 185941.3935,
+    "destinationY" : 506677.7029,
+    "euclideanM" : 755.1875799740452
+  }, {
+    "sourceX" : 186633.708,
+    "sourceY" : 506444.65,
+    "destinationX" : 186597.4244,
+    "destinationY" : 506460.3356,
+    "euclideanM" : 39.52894732118171
+  }, {
+    "sourceX" : 186758.604,
+    "sourceY" : 506355.433,
+    "destinationX" : 186851.5418,
+    "destinationY" : 506512.0682,
+    "euclideanM" : 182.1318768032392
+  }, {
+    "sourceX" : 186672.9481,
+    "sourceY" : 506168.7544,
+    "destinationX" : 185155.5865,
+    "destinationY" : 506317.8357,
+    "euclideanM" : 1524.667655315173
+  }, {
+    "sourceX" : 186735.271,
+    "sourceY" : 506143.285,
+    "destinationX" : 185295.1867,
+    "destinationY" : 506429.1313,
+    "euclideanM" : 1468.179450316019
+  }, {
+    "sourceX" : 187170.9126,
+    "sourceY" : 506167.5601,
+    "destinationX" : 186680.595,
+    "destinationY" : 506092.297,
+    "euclideanM" : 496.0603623465359
+  }, {
+    "sourceX" : 186647.813,
+    "sourceY" : 506605.053,
+    "destinationX" : 187274.2392,
+    "destinationY" : 505833.4433,
+    "euclideanM" : 993.876910477649
+  }, {
+    "sourceX" : 187068.116,
+    "sourceY" : 506121.629,
+    "destinationX" : 187095.538,
+    "destinationY" : 506181.702,
+    "euclideanM" : 66.03583430983898
+  }, {
+    "sourceX" : 188013.9812,
+    "sourceY" : 506784.0,
+    "destinationX" : 187910.666,
+    "destinationY" : 506226.574,
+    "euclideanM" : 566.9195498719528
+  }, {
+    "sourceX" : 187688.7176,
+    "sourceY" : 505857.1829,
+    "destinationX" : 186331.75,
+    "destinationY" : 506395.691,
+    "euclideanM" : 1459.9150801383466
+  }, {
+    "sourceX" : 185138.2361,
+    "sourceY" : 506379.8745,
+    "destinationX" : 186551.2451,
+    "destinationY" : 506578.7579,
+    "euclideanM" : 1426.9369435530618
+  }, {
+    "sourceX" : 187151.8781,
+    "sourceY" : 506182.5566,
+    "destinationX" : 187163.1409,
+    "destinationY" : 506173.4722,
+    "euclideanM" : 14.469864795491027
+  }, {
+    "sourceX" : 186312.006,
+    "sourceY" : 506436.312,
+    "destinationX" : 186673.3611,
+    "destinationY" : 506456.5466,
+    "euclideanM" : 361.9211893951251
+  }, {
+    "sourceX" : 186658.8626,
+    "sourceY" : 506438.5796,
+    "destinationX" : 185705.5444,
+    "destinationY" : 506512.0071,
+    "euclideanM" : 956.1418243165864
+  }, {
+    "sourceX" : 188250.6988,
+    "sourceY" : 506055.9092,
+    "destinationX" : 186385.4489,
+    "destinationY" : 506456.6953,
+    "euclideanM" : 1907.822498924712
+  }, {
+    "sourceX" : 186663.8444,
+    "sourceY" : 506425.1469,
+    "destinationX" : 187147.7804,
+    "destinationY" : 506342.398,
+    "euclideanM" : 490.95970562480824
+  }, {
+    "sourceX" : 187840.169,
+    "sourceY" : 506784.0,
+    "destinationX" : 186749.93,
+    "destinationY" : 505904.01,
+    "euclideanM" : 1401.072259814242
+  }, {
+    "sourceX" : 185135.8719,
+    "sourceY" : 506374.5816,
+    "destinationX" : 186290.951,
+    "destinationY" : 506378.461,
+    "euclideanM" : 1155.0856145763294
+  }, {
+    "sourceX" : 186429.6946,
+    "sourceY" : 506479.9661,
+    "destinationX" : 187891.698,
+    "destinationY" : 506312.838,
+    "euclideanM" : 1471.5249720685094
+  }, {
+    "sourceX" : 185953.256,
+    "sourceY" : 506651.6929,
+    "destinationX" : 186595.3932,
+    "destinationY" : 506460.2139,
+    "euclideanM" : 670.0778992511661
+  }, {
+    "sourceX" : 186268.67,
+    "sourceY" : 506657.511,
+    "destinationX" : 186463.2229,
+    "destinationY" : 506403.0089,
+    "euclideanM" : 320.34692101345996
+  }, {
+    "sourceX" : 186114.7555,
+    "sourceY" : 506534.1932,
+    "destinationX" : 186732.9431,
+    "destinationY" : 506030.6336,
+    "euclideanM" : 797.3256420973205
+  }, {
+    "sourceX" : 186689.8805,
+    "sourceY" : 506453.0948,
+    "destinationX" : 186659.5736,
+    "destinationY" : 506388.1812,
+    "euclideanM" : 71.63995849086957
+  }, {
+    "sourceX" : 186457.2834,
+    "sourceY" : 506452.7855,
+    "destinationX" : 186196.164,
+    "destinationY" : 506413.284,
+    "euclideanM" : 264.0903435542635
+  }, {
+    "sourceX" : 186636.283,
+    "sourceY" : 506582.7044,
+    "destinationX" : 186442.2306,
+    "destinationY" : 506273.5333,
+    "euclideanM" : 365.02479781646446
+  }, {
+    "sourceX" : 187663.1395,
+    "sourceY" : 506075.434,
+    "destinationX" : 187934.767,
+    "destinationY" : 506321.568,
+    "euclideanM" : 366.55619584486783
+  }, {
+    "sourceX" : 186747.293,
+    "sourceY" : 506462.523,
+    "destinationX" : 186099.7456,
+    "destinationY" : 506441.2326,
+    "euclideanM" : 647.8973038830562
+  }, {
+    "sourceX" : 187281.3861,
+    "sourceY" : 506126.9561,
+    "destinationX" : 185733.792,
+    "destinationY" : 506506.319,
+    "euclideanM" : 1593.412598246693
+  }, {
+    "sourceX" : 187280.2602,
+    "sourceY" : 505834.722,
+    "destinationX" : 186099.4869,
+    "destinationY" : 506436.7723,
+    "euclideanM" : 1325.4018823447418
+  }, {
+    "sourceX" : 186180.122,
+    "sourceY" : 506431.1153,
+    "destinationX" : 187907.125,
+    "destinationY" : 506494.271,
+    "euclideanM" : 1728.1574015266897
+  }, {
+    "sourceX" : 186332.7978,
+    "sourceY" : 506393.8554,
+    "destinationX" : 187921.086,
+    "destinationY" : 505912.006,
+    "euclideanM" : 1659.7705415326657
+  }, {
+    "sourceX" : 186850.8664,
+    "sourceY" : 506489.8859,
+    "destinationX" : 187917.082,
+    "destinationY" : 506064.337,
+    "euclideanM" : 1148.0015557369932
+  }, {
+    "sourceX" : 187627.5068,
+    "sourceY" : 506784.0,
+    "destinationX" : 188133.914,
+    "destinationY" : 505965.98,
+    "euclideanM" : 962.0836619607762
+  }, {
+    "sourceX" : 187562.958,
+    "sourceY" : 505917.88,
+    "destinationX" : 186389.2892,
+    "destinationY" : 506448.0751,
+    "euclideanM" : 1287.868508877166
+  }, {
+    "sourceX" : 187401.961,
+    "sourceY" : 505841.391,
+    "destinationX" : 187164.1742,
+    "destinationY" : 506171.8149,
+    "euclideanM" : 407.0903044110079
+  }, {
+    "sourceX" : 186654.2328,
+    "sourceY" : 506449.1856,
+    "destinationX" : 187065.0261,
+    "destinationY" : 506468.4043,
+    "euclideanM" : 411.2426215199134
+  }, {
+    "sourceX" : 186038.3229,
+    "sourceY" : 506456.5972,
+    "destinationX" : 187478.214,
+    "destinationY" : 506094.449,
+    "euclideanM" : 1484.7348916969893
+  }, {
+    "sourceX" : 186654.2158,
+    "sourceY" : 506446.7533,
+    "destinationX" : 185663.561,
+    "destinationY" : 506517.785,
+    "euclideanM" : 993.1980845571368
+  }, {
+    "sourceX" : 187956.978,
+    "sourceY" : 505929.78,
+    "destinationX" : 187507.9041,
+    "destinationY" : 506418.8926,
+    "euclideanM" : 664.0018848918676
+  }, {
+    "sourceX" : 187001.039,
+    "sourceY" : 506305.073,
+    "destinationX" : 186549.2993,
+    "destinationY" : 506494.805,
+    "euclideanM" : 489.96631351560853
+  }, {
+    "sourceX" : 187029.902,
+    "sourceY" : 506561.26,
+    "destinationX" : 186676.687,
+    "destinationY" : 506444.269,
+    "euclideanM" : 372.08564915353355
+  }, {
+    "sourceX" : 186256.844,
+    "sourceY" : 506531.708,
+    "destinationX" : 187897.063,
+    "destinationY" : 505957.868,
+    "euclideanM" : 1737.702711501857
+  }, {
+    "sourceX" : 186349.8182,
+    "sourceY" : 506686.589,
+    "destinationX" : 186139.137,
+    "destinationY" : 506733.673,
+    "euclideanM" : 215.878371055212
+  }, {
+    "sourceX" : 186997.34,
+    "sourceY" : 506748.242,
+    "destinationX" : 186721.8391,
+    "destinationY" : 506301.9905,
+    "euclideanM" : 524.4436548887431
+  }, {
+    "sourceX" : 186631.2137,
+    "sourceY" : 506442.6005,
+    "destinationX" : 186674.4729,
+    "destinationY" : 506606.1736,
+    "euclideanM" : 169.1966826750553
+  }, {
+    "sourceX" : 186095.1369,
+    "sourceY" : 506564.2807,
+    "destinationX" : 186701.1421,
+    "destinationY" : 506461.0787,
+    "euclideanM" : 614.729985628666
+  }, {
+    "sourceX" : 187027.972,
+    "sourceY" : 506141.4519,
+    "destinationX" : 186190.39,
+    "destinationY" : 506375.31,
+    "euclideanM" : 869.6167073254786
+  }, {
+    "sourceX" : 186442.2673,
+    "sourceY" : 506446.4489,
+    "destinationX" : 185947.19,
+    "destinationY" : 506696.02,
+    "euclideanM" : 554.4251680168433
+  }, {
+    "sourceX" : 186686.3425,
+    "sourceY" : 506480.7529,
+    "destinationX" : 186332.71,
+    "destinationY" : 506478.701,
+    "euclideanM" : 353.6384528722308
+  }, {
+    "sourceX" : 186984.8584,
+    "sourceY" : 506535.0461,
+    "destinationX" : 186437.0439,
+    "destinationY" : 506268.7017,
+    "euclideanM" : 609.1305819129584
+  }, {
+    "sourceX" : 186942.8001,
+    "sourceY" : 506310.7934,
+    "destinationX" : 187151.3828,
+    "destinationY" : 506183.3458,
+    "euclideanM" : 244.4373815214301
+  }, {
+    "sourceX" : 186701.1421,
+    "sourceY" : 506461.0787,
+    "destinationX" : 186933.5733,
+    "destinationY" : 506533.4067,
+    "euclideanM" : 243.42473645345336
+  }, {
+    "sourceX" : 185459.78,
+    "sourceY" : 506541.648,
+    "destinationX" : 187092.154,
+    "destinationY" : 505963.542,
+    "euclideanM" : 1731.719210239351
+  }, {
+    "sourceX" : 186958.126,
+    "sourceY" : 506554.399,
+    "destinationX" : 186649.409,
+    "destinationY" : 506474.827,
+    "euclideanM" : 318.80697808075394
+  }, {
+    "sourceX" : 187978.2258,
+    "sourceY" : 506325.9469,
+    "destinationX" : 186933.4044,
+    "destinationY" : 506533.7103,
+    "euclideanM" : 1065.2780802576806
+  }, {
+    "sourceX" : 186113.306,
+    "sourceY" : 506710.054,
+    "destinationX" : 186664.0656,
+    "destinationY" : 506482.9423,
+    "euclideanM" : 595.7481525519347
+  }, {
+    "sourceX" : 186758.2919,
+    "sourceY" : 506508.0423,
+    "destinationX" : 187091.088,
+    "destinationY" : 506212.711,
+    "euclideanM" : 444.94249171647175
+  }, {
+    "sourceX" : 184980.29,
+    "sourceY" : 506636.8953,
+    "destinationX" : 187161.658,
+    "destinationY" : 505967.873,
+    "euclideanM" : 2281.656676478995
+  }, {
+    "sourceX" : 187239.9454,
+    "sourceY" : 506179.3696,
+    "destinationX" : 185161.7786,
+    "destinationY" : 506308.9598,
+    "euclideanM" : 2082.2033686838363
+  }, {
+    "sourceX" : 186737.54,
+    "sourceY" : 506216.326,
+    "destinationX" : 186700.3336,
+    "destinationY" : 506452.4568,
+    "euclideanM" : 239.04407733636137
+  }, {
+    "sourceX" : 187290.8258,
+    "sourceY" : 506127.9953,
+    "destinationX" : 186726.3723,
+    "destinationY" : 506039.6517,
+    "euclideanM" : 571.3250785001632
+  }, {
+    "sourceX" : 186664.959,
+    "sourceY" : 506459.4121,
+    "destinationX" : 187194.4135,
+    "destinationY" : 506135.7598,
+    "euclideanM" : 620.5424069840373
+  }, {
+    "sourceX" : 186080.288,
+    "sourceY" : 506637.213,
+    "destinationX" : 186645.2498,
+    "destinationY" : 506591.6124,
+    "euclideanM" : 566.7991268338275
+  }, {
+    "sourceX" : 187427.1269,
+    "sourceY" : 506199.1062,
+    "destinationX" : 186569.9619,
+    "destinationY" : 506492.2219,
+    "euclideanM" : 905.896600507761
+  }, {
+    "sourceX" : 187172.069,
+    "sourceY" : 506180.904,
+    "destinationX" : 184929.67,
+    "destinationY" : 506546.089,
+    "euclideanM" : 2271.9404392338038
+  }, {
+    "sourceX" : 187239.1201,
+    "sourceY" : 506093.5021,
+    "destinationX" : 187239.0438,
+    "destinationY" : 506105.7706,
+    "euclideanM" : 12.268737259397765
+  }, {
+    "sourceX" : 187042.917,
+    "sourceY" : 506554.95,
+    "destinationX" : 186314.456,
+    "destinationY" : 506684.872,
+    "euclideanM" : 739.9561842467178
+  }, {
+    "sourceX" : 185504.974,
+    "sourceY" : 506495.45,
+    "destinationX" : 186261.718,
+    "destinationY" : 506313.316,
+    "euclideanM" : 778.3535671480003
+  }, {
+    "sourceX" : 186312.7342,
+    "sourceY" : 506413.5826,
+    "destinationX" : 186585.1782,
+    "destinationY" : 506458.9091,
+    "euclideanM" : 276.1887483918212
+  }, {
+    "sourceX" : 186385.273,
+    "sourceY" : 506458.532,
+    "destinationX" : 185238.1243,
+    "destinationY" : 506249.2981,
+    "euclideanM" : 1166.0741678044649
+  }, {
+    "sourceX" : 186435.3397,
+    "sourceY" : 506661.8493,
+    "destinationX" : 186286.3984,
+    "destinationY" : 506380.4071,
+    "euclideanM" : 318.42302490009473
+  }, {
+    "sourceX" : 186725.5794,
+    "sourceY" : 506156.9769,
+    "destinationX" : 187702.4479,
+    "destinationY" : 505870.0481,
+    "euclideanM" : 1018.1356503736174
+  }, {
+    "sourceX" : 187237.0782,
+    "sourceY" : 506180.0759,
+    "destinationX" : 185630.475,
+    "destinationY" : 506521.7378,
+    "euclideanM" : 1642.5305769335926
+  }, {
+    "sourceX" : 185706.283,
+    "sourceY" : 506511.87,
+    "destinationX" : 187066.881,
+    "destinationY" : 506593.383,
+    "euclideanM" : 1363.0375221441966
+  }, {
+    "sourceX" : 186594.805,
+    "sourceY" : 506418.006,
+    "destinationX" : 187284.489,
+    "destinationY" : 506059.911,
+    "euclideanM" : 777.1074886275331
+  }, {
+    "sourceX" : 186726.366,
+    "sourceY" : 506029.6834,
+    "destinationX" : 186908.941,
+    "destinationY" : 506550.122,
+    "euclideanM" : 551.5341938583205
+  }, {
+    "sourceX" : 186743.455,
+    "sourceY" : 505981.678,
+    "destinationX" : 185304.209,
+    "destinationY" : 506250.755,
+    "euclideanM" : 1464.182871244214
+  }, {
+    "sourceX" : 187976.2133,
+    "sourceY" : 506324.0316,
+    "destinationX" : 186484.4151,
+    "destinationY" : 506490.2126,
+    "euclideanM" : 1501.0256474438484
+  }, {
+    "sourceX" : 185135.7508,
+    "sourceY" : 506373.8889,
+    "destinationX" : 186573.0613,
+    "destinationY" : 506456.0261,
+    "euclideanM" : 1439.6555119312632
+  }, {
+    "sourceX" : 184939.6487,
+    "sourceY" : 506164.1582,
+    "destinationX" : 186017.0897,
+    "destinationY" : 506456.6947,
+    "euclideanM" : 1116.448257785952
+  }, {
+    "sourceX" : 186085.745,
+    "sourceY" : 506648.67,
+    "destinationX" : 186166.3091,
+    "destinationY" : 506431.5883,
+    "euclideanM" : 231.54921438798806
+  }, {
+    "sourceX" : 186641.5513,
+    "sourceY" : 506463.3454,
+    "destinationX" : 186530.6595,
+    "destinationY" : 506662.167,
+    "euclideanM" : 227.65548518277808
+  }, {
+    "sourceX" : 187672.8355,
+    "sourceY" : 505963.5371,
+    "destinationX" : 185969.047,
+    "destinationY" : 506449.59,
+    "euclideanM" : 1771.7625897198113
+  }, {
+    "sourceX" : 186453.3249,
+    "sourceY" : 506442.2747,
+    "destinationX" : 188168.5609,
+    "destinationY" : 506067.9552,
+    "euclideanM" : 1755.6052015690352
+  }, {
+    "sourceX" : 185965.8272,
+    "sourceY" : 506446.8789,
+    "destinationX" : 185555.5,
+    "destinationY" : 506489.69,
+    "euclideanM" : 412.55448287838186
+  }, {
+    "sourceX" : 184911.0,
+    "sourceY" : 506530.1278,
+    "destinationX" : 187110.52,
+    "destinationY" : 505825.237,
+    "euclideanM" : 2309.7097805405306
+  }, {
+    "sourceX" : 187067.0189,
+    "sourceY" : 506286.2133,
+    "destinationX" : 187844.274,
+    "destinationY" : 506065.584,
+    "euclideanM" : 807.9621145168427
+  }, {
+    "sourceX" : 186249.9,
+    "sourceY" : 506647.587,
+    "destinationX" : 186640.869,
+    "destinationY" : 506412.345,
+    "euclideanM" : 456.2845137904882
+  }, {
+    "sourceX" : 186545.1313,
+    "sourceY" : 506579.0429,
+    "destinationX" : 184939.55,
+    "destinationY" : 506302.16,
+    "euclideanM" : 1629.2806545289175
+  }, {
+    "sourceX" : 184923.61,
+    "sourceY" : 506191.49,
+    "destinationX" : 187830.443,
+    "destinationY" : 506104.704,
+    "euclideanM" : 2908.1282467740434
+  }, {
+    "sourceX" : 186323.992,
+    "sourceY" : 506241.78,
+    "destinationX" : 187954.482,
+    "destinationY" : 506252.819,
+    "euclideanM" : 1630.5273685593165
+  }, {
+    "sourceX" : 186674.5281,
+    "sourceY" : 506414.4579,
+    "destinationX" : 186654.4733,
+    "destinationY" : 506450.5567,
+    "euclideanM" : 41.29550053555408
+  }, {
+    "sourceX" : 186687.4712,
+    "sourceY" : 506452.702,
+    "destinationX" : 187924.2902,
+    "destinationY" : 505971.6622,
+    "euclideanM" : 1327.0721638045848
+  }, {
+    "sourceX" : 187382.904,
+    "sourceY" : 506739.931,
+    "destinationX" : 185786.11,
+    "destinationY" : 506491.75,
+    "euclideanM" : 1615.9656206729976
+  }, {
+    "sourceX" : 187486.0887,
+    "sourceY" : 505970.1255,
+    "destinationX" : 185170.9951,
+    "destinationY" : 506401.4464,
+    "euclideanM" : 2354.9301678686206
+  }, {
+    "sourceX" : 187370.1218,
+    "sourceY" : 506640.8029,
+    "destinationX" : 187056.107,
+    "destinationY" : 506039.644,
+    "euclideanM" : 678.231020868479
+  }, {
+    "sourceX" : 186699.27,
+    "sourceY" : 506454.4811,
+    "destinationX" : 187322.2521,
+    "destinationY" : 506609.2704,
+    "euclideanM" : 641.9240019775938
+  }, {
+    "sourceX" : 186916.2768,
+    "sourceY" : 506582.5351,
+    "destinationX" : 187175.5954,
+    "destinationY" : 505801.0,
+    "euclideanM" : 823.4338156998027
+  }, {
+    "sourceX" : 185741.2533,
+    "sourceY" : 506507.597,
+    "destinationX" : 186656.7704,
+    "destinationY" : 506435.7841,
+    "euclideanM" : 918.3292726461559
+  }, {
+    "sourceX" : 185612.494,
+    "sourceY" : 506516.204,
+    "destinationX" : 187671.353,
+    "destinationY" : 506083.8462,
+    "euclideanM" : 2103.766538640118
+  }, {
+    "sourceX" : 186486.9366,
+    "sourceY" : 506275.9247,
+    "destinationX" : 185161.8568,
+    "destinationY" : 506303.5364,
+    "euclideanM" : 1325.367451820389
+  }, {
+    "sourceX" : 184917.3474,
+    "sourceY" : 506196.1055,
+    "destinationX" : 186328.4292,
+    "destinationY" : 506400.2715,
+    "euclideanM" : 1425.7754387866512
+  }, {
+    "sourceX" : 187851.695,
+    "sourceY" : 506495.669,
+    "destinationX" : 185011.5739,
+    "destinationY" : 506584.5282,
+    "euclideanM" : 2841.510834061689
+  }, {
+    "sourceX" : 187630.128,
+    "sourceY" : 506772.894,
+    "destinationX" : 187271.891,
+    "destinationY" : 506602.18,
+    "euclideanM" : 396.83374096085635
+  }, {
+    "sourceX" : 186453.129,
+    "sourceY" : 506447.7809,
+    "destinationX" : 187369.1518,
+    "destinationY" : 506640.8629,
+    "euclideanM" : 936.1508579517775
+  }, {
+    "sourceX" : 186550.921,
+    "sourceY" : 506784.0,
+    "destinationX" : 186284.858,
+    "destinationY" : 506634.159,
+    "euclideanM" : 305.3552770953887
+  }, {
+    "sourceX" : 186677.039,
+    "sourceY" : 506445.597,
+    "destinationX" : 187961.8519,
+    "destinationY" : 506346.3883,
+    "euclideanM" : 1288.6374797289393
+  }, {
+    "sourceX" : 187295.2829,
+    "sourceY" : 506130.1571,
+    "destinationX" : 186457.592,
+    "destinationY" : 506510.7266,
+    "euclideanM" : 920.0865112982721
+  }, {
+    "sourceX" : 185274.658,
+    "sourceY" : 506429.3289,
+    "destinationX" : 187963.3722,
+    "destinationY" : 506363.1837,
+    "euclideanM" : 2689.5276977128856
+  }, {
+    "sourceX" : 186077.9045,
+    "sourceY" : 506408.607,
+    "destinationX" : 185905.3193,
+    "destinationY" : 506720.2812,
+    "euclideanM" : 356.2673970554783
+  }, {
+    "sourceX" : 186464.3563,
+    "sourceY" : 506402.2263,
+    "destinationX" : 186946.071,
+    "destinationY" : 506229.286,
+    "euclideanM" : 511.8177405680156
+  }, {
+    "sourceX" : 187301.0909,
+    "sourceY" : 506132.607,
+    "destinationX" : 186544.117,
+    "destinationY" : 506578.5542,
+    "euclideanM" : 878.566099089342
+  }, {
+    "sourceX" : 186722.0179,
+    "sourceY" : 506182.291,
+    "destinationX" : 187918.386,
+    "destinationY" : 506034.188,
+    "euclideanM" : 1205.500364706122
+  }, {
+    "sourceX" : 185505.713,
+    "sourceY" : 506502.121,
+    "destinationX" : 186913.565,
+    "destinationY" : 506480.7248,
+    "euclideanM" : 1408.0145777933112
+  }, {
+    "sourceX" : 186459.179,
+    "sourceY" : 506496.68,
+    "destinationX" : 187305.6869,
+    "destinationY" : 506022.2228,
+    "euclideanM" : 970.4046884646884
+  }, {
+    "sourceX" : 187136.62,
+    "sourceY" : 506078.016,
+    "destinationX" : 187976.6036,
+    "destinationY" : 506347.5653,
+    "euclideanM" : 882.1730405081922
+  }, {
+    "sourceX" : 187045.1148,
+    "sourceY" : 506377.9829,
+    "destinationX" : 185979.6454,
+    "destinationY" : 506645.1037,
+    "euclideanM" : 1098.443700937372
+  }, {
+    "sourceX" : 186944.454,
+    "sourceY" : 506210.992,
+    "destinationX" : 186671.525,
+    "destinationY" : 506094.207,
+    "euclideanM" : 296.86524765625506
+  }, {
+    "sourceX" : 187333.5228,
+    "sourceY" : 506160.3555,
+    "destinationX" : 186550.1547,
+    "destinationY" : 506521.7424,
+    "euclideanM" : 862.7085670081153
+  }, {
+    "sourceX" : 186446.834,
+    "sourceY" : 506650.0107,
+    "destinationX" : 186631.9449,
+    "destinationY" : 506441.7336,
+    "euclideanM" : 278.6492341335656
+  }, {
+    "sourceX" : 186572.0181,
+    "sourceY" : 506418.9649,
+    "destinationX" : 185139.8165,
+    "destinationY" : 506381.6406,
+    "euclideanM" : 1432.6878677552393
+  }, {
+    "sourceX" : 186429.4608,
+    "sourceY" : 506479.0645,
+    "destinationX" : 187323.8632,
+    "destinationY" : 506638.2431,
+    "euclideanM" : 908.4566471900125
+  }, {
+    "sourceX" : 186634.9585,
+    "sourceY" : 506581.1023,
+    "destinationX" : 187388.4953,
+    "destinationY" : 506544.664,
+    "euclideanM" : 754.4172974297019
+  }, {
+    "sourceX" : 185943.71,
+    "sourceY" : 505947.72,
+    "destinationX" : 186645.229,
+    "destinationY" : 506428.927,
+    "euclideanM" : 850.6991737447801
+  }, {
+    "sourceX" : 186645.8212,
+    "sourceY" : 506434.2715,
+    "destinationX" : 186661.272,
+    "destinationY" : 506437.217,
+    "euclideanM" : 15.729055626130778
+  }, {
+    "sourceX" : 188160.307,
+    "sourceY" : 505912.378,
+    "destinationX" : 186665.1311,
+    "destinationY" : 506389.0104,
+    "euclideanM" : 1569.308579174465
+  }, {
+    "sourceX" : 185303.6161,
+    "sourceY" : 506424.8055,
+    "destinationX" : 187677.8512,
+    "destinationY" : 505850.4169,
+    "euclideanM" : 2442.7268725508247
+  }, {
+    "sourceX" : 187223.0786,
+    "sourceY" : 506173.2006,
+    "destinationX" : 188125.861,
+    "destinationY" : 506454.676,
+    "euclideanM" : 945.6449981652264
+  }, {
+    "sourceX" : 186850.8664,
+    "sourceY" : 506489.8859,
+    "destinationX" : 185326.0185,
+    "destinationY" : 506253.4206,
+    "euclideanM" : 1543.0738660992452
+  }, {
+    "sourceX" : 187353.189,
+    "sourceY" : 506663.613,
+    "destinationX" : 186443.285,
+    "destinationY" : 506509.3096,
+    "euclideanM" : 922.8948089937378
+  }, {
+    "sourceX" : 186741.1703,
+    "sourceY" : 506050.9528,
+    "destinationX" : 185220.743,
+    "destinationY" : 506258.243,
+    "euclideanM" : 1534.4928809223445
+  }, {
+    "sourceX" : 186664.6426,
+    "sourceY" : 506468.8783,
+    "destinationX" : 186651.2392,
+    "destinationY" : 506725.507,
+    "euclideanM" : 256.97848313672114
+  }, {
+    "sourceX" : 185651.4891,
+    "sourceY" : 506519.8525,
+    "destinationX" : 187271.703,
+    "destinationY" : 505851.655,
+    "euclideanM" : 1752.5926454140456
+  }, {
+    "sourceX" : 185970.533,
+    "sourceY" : 506446.979,
+    "destinationX" : 187766.9955,
+    "destinationY" : 506573.283,
+    "euclideanM" : 1800.8970582246586
+  }, {
+    "sourceX" : 187412.6767,
+    "sourceY" : 506779.7093,
+    "destinationX" : 186924.9949,
+    "destinationY" : 506533.7922,
+    "euclideanM" : 546.1764899038143
+  }, {
+    "sourceX" : 187152.7119,
+    "sourceY" : 506181.3209,
+    "destinationX" : 187087.175,
+    "destinationY" : 505984.361,
+    "euclideanM" : 207.5771843667488
+  }, {
+    "sourceX" : 187333.9753,
+    "sourceY" : 506161.2426,
+    "destinationX" : 187091.302,
+    "destinationY" : 506173.706,
+    "euclideanM" : 242.99314161607057
+  }, {
+    "sourceX" : 187882.257,
+    "sourceY" : 506117.856,
+    "destinationX" : 187810.736,
+    "destinationY" : 506686.651,
+    "euclideanM" : 573.2739357985697
+  }, {
+    "sourceX" : 185995.78,
+    "sourceY" : 506469.39,
+    "destinationX" : 186663.981,
+    "destinationY" : 506601.188,
+    "euclideanM" : 681.0750980655539
+  }, {
+    "sourceX" : 186385.5001,
+    "sourceY" : 506456.9384,
+    "destinationX" : 186403.4764,
+    "destinationY" : 506472.7651,
+    "euclideanM" : 23.950611570091866
+  }, {
+    "sourceX" : 186395.1595,
+    "sourceY" : 506232.2986,
+    "destinationX" : 186661.4329,
+    "destinationY" : 506462.3068,
+    "euclideanM" : 351.8597669737497
+  }, {
+    "sourceX" : 186296.1957,
+    "sourceY" : 506413.1796,
+    "destinationX" : 186160.938,
+    "destinationY" : 506764.157,
+    "euclideanM" : 376.13798095921834
+  }, {
+    "sourceX" : 186589.925,
+    "sourceY" : 506477.042,
+    "destinationX" : 186458.3395,
+    "destinationY" : 506511.6319,
+    "euclideanM" : 136.05588922297287
+  }, {
+    "sourceX" : 186622.31,
+    "sourceY" : 506548.129,
+    "destinationX" : 187066.0713,
+    "destinationY" : 506449.3831,
+    "euclideanM" : 454.6150505037409
+  }, {
+    "sourceX" : 186715.5845,
+    "sourceY" : 506296.015,
+    "destinationX" : 188202.526,
+    "destinationY" : 506622.878,
+    "euclideanM" : 1522.4435770140396
+  }, {
+    "sourceX" : 185057.2,
+    "sourceY" : 506446.15,
+    "destinationX" : 186926.457,
+    "destinationY" : 506530.171,
+    "euclideanM" : 1871.1443718991673
+  }, {
+    "sourceX" : 187165.6372,
+    "sourceY" : 506170.2018,
+    "destinationX" : 186659.525,
+    "destinationY" : 506417.973,
+    "euclideanM" : 563.5069888992433
+  }, {
+    "sourceX" : 186353.369,
+    "sourceY" : 506658.863,
+    "destinationX" : 186721.4202,
+    "destinationY" : 506301.3259,
+    "euclideanM" : 513.1222697348576
+  }, {
+    "sourceX" : 185165.2822,
+    "sourceY" : 506304.9248,
+    "destinationX" : 186435.131,
+    "destinationY" : 506515.624,
+    "euclideanM" : 1287.2102111706972
+  }, {
+    "sourceX" : 188286.284,
+    "sourceY" : 506005.2906,
+    "destinationX" : 186715.1552,
+    "destinationY" : 506295.7928,
+    "euclideanM" : 1597.7600678431952
+  }, {
+    "sourceX" : 187072.6934,
+    "sourceY" : 506423.0695,
+    "destinationX" : 185172.7395,
+    "destinationY" : 506406.4461,
+    "euclideanM" : 1900.026620748442
+  }, {
+    "sourceX" : 186724.7479,
+    "sourceY" : 506091.7378,
+    "destinationX" : 186677.6377,
+    "destinationY" : 505801.0,
+    "euclideanM" : 294.52986146209537
+  }, {
+    "sourceX" : 187720.201,
+    "sourceY" : 506742.478,
+    "destinationX" : 186314.1545,
+    "destinationY" : 506434.3409,
+    "euclideanM" : 1439.4148924332576
+  }, {
+    "sourceX" : 186678.3898,
+    "sourceY" : 506463.3473,
+    "destinationX" : 186250.825,
+    "destinationY" : 506456.5851,
+    "euclideanM" : 427.6182708302743
+  }, {
+    "sourceX" : 186675.2947,
+    "sourceY" : 506152.2934,
+    "destinationX" : 186095.1369,
+    "destinationY" : 506564.2807,
+    "euclideanM" : 711.5592795137287
+  }, {
+    "sourceX" : 187923.012,
+    "sourceY" : 506248.483,
+    "destinationX" : 187928.394,
+    "destinationY" : 505978.0675,
+    "euclideanM" : 270.4690528771298
+  }, {
+    "sourceX" : 187402.8714,
+    "sourceY" : 506761.7623,
+    "destinationX" : 186589.0183,
+    "destinationY" : 506479.3773,
+    "euclideanM" : 861.4511922358848
+  }, {
+    "sourceX" : 186534.9823,
+    "sourceY" : 506566.3158,
+    "destinationX" : 184911.585,
+    "destinationY" : 506547.222,
+    "euclideanM" : 1623.509583231884
+  }, {
+    "sourceX" : 186460.686,
+    "sourceY" : 506442.58,
+    "destinationX" : 186913.4759,
+    "destinationY" : 506479.6276,
+    "euclideanM" : 454.3030026400578
+  }, {
+    "sourceX" : 186659.973,
+    "sourceY" : 506624.63,
+    "destinationX" : 186833.092,
+    "destinationY" : 506579.9207,
+    "euclideanM" : 178.7990762489868
+  }, {
+    "sourceX" : 186283.0237,
+    "sourceY" : 506368.3599,
+    "destinationX" : 185677.6047,
+    "destinationY" : 506509.6542,
+    "euclideanM" : 621.6882215174144
+  }, {
+    "sourceX" : 187284.7028,
+    "sourceY" : 506099.1825,
+    "destinationX" : 186482.812,
+    "destinationY" : 506775.459,
+    "euclideanM" : 1048.9893991727706
+  }, {
+    "sourceX" : 186035.8808,
+    "sourceY" : 506466.6282,
+    "destinationX" : 186590.926,
+    "destinationY" : 506413.1451,
+    "euclideanM" : 557.6160112735622
+  }, {
+    "sourceX" : 186550.715,
+    "sourceY" : 506579.0,
+    "destinationX" : 187914.193,
+    "destinationY" : 506139.537,
+    "euclideanM" : 1432.5501683546715
+  }, {
+    "sourceX" : 186717.8133,
+    "sourceY" : 506297.4579,
+    "destinationX" : 186654.5479,
+    "destinationY" : 506444.9116,
+    "euclideanM" : 160.45281076021774
+  }, {
+    "sourceX" : 186459.5386,
+    "sourceY" : 506452.8743,
+    "destinationX" : 186744.1171,
+    "destinationY" : 506021.7432,
+    "euclideanM" : 516.583921594024
+  }, {
+    "sourceX" : 186235.4116,
+    "sourceY" : 506423.3558,
+    "destinationX" : 188078.093,
+    "destinationY" : 506545.946,
+    "euclideanM" : 1846.7547479408302
+  }, {
+    "sourceX" : 186203.0209,
+    "sourceY" : 506426.4574,
+    "destinationX" : 187920.272,
+    "destinationY" : 505952.571,
+    "euclideanM" : 1781.4375264252649
+  }, {
+    "sourceX" : 186373.808,
+    "sourceY" : 506225.633,
+    "destinationX" : 186457.704,
+    "destinationY" : 506747.054,
+    "euclideanM" : 528.1272555521385
+  }, {
+    "sourceX" : 186638.1841,
+    "sourceY" : 506461.0626,
+    "destinationX" : 187290.6008,
+    "destinationY" : 506127.876,
+    "euclideanM" : 732.571403249147
+  }, {
+    "sourceX" : 187081.478,
+    "sourceY" : 505864.404,
+    "destinationX" : 186914.942,
+    "destinationY" : 506550.9241,
+    "euclideanM" : 706.4305252464957
+  }, {
+    "sourceX" : 186692.2972,
+    "sourceY" : 506325.8005,
+    "destinationX" : 186482.818,
+    "destinationY" : 506451.492,
+    "euclideanM" : 244.29467535109012
+  }, {
+    "sourceX" : 186510.208,
+    "sourceY" : 506402.694,
+    "destinationX" : 187286.598,
+    "destinationY" : 505873.574,
+    "euclideanM" : 939.5474477108495
+  }, {
+    "sourceX" : 186575.5691,
+    "sourceY" : 506288.0348,
+    "destinationX" : 188050.432,
+    "destinationY" : 506742.097,
+    "euclideanM" : 1543.1762878120112
+  }, {
+    "sourceX" : 186169.917,
+    "sourceY" : 506424.84,
+    "destinationX" : 186706.7112,
+    "destinationY" : 506287.7692,
+    "euclideanM" : 554.0184269194451
+  }, {
+    "sourceX" : 185189.248,
+    "sourceY" : 506570.9647,
+    "destinationX" : 186148.544,
+    "destinationY" : 506434.155,
+    "euclideanM" : 969.0024301466377
+  }, {
+    "sourceX" : 186475.625,
+    "sourceY" : 506529.5016,
+    "destinationX" : 186632.2984,
+    "destinationY" : 506460.1322,
+    "euclideanM" : 171.3437128228619
+  }, {
+    "sourceX" : 187334.6793,
+    "sourceY" : 505885.1855,
+    "destinationX" : 187445.599,
+    "destinationY" : 506727.758,
+    "euclideanM" : 849.8421015719669
+  }, {
+    "sourceX" : 186651.5456,
+    "sourceY" : 506358.0294,
+    "destinationX" : 185005.2263,
+    "destinationY" : 506584.6981,
+    "euclideanM" : 1661.850154831109
+  }, {
+    "sourceX" : 186287.6557,
+    "sourceY" : 506549.3072,
+    "destinationX" : 187795.2647,
+    "destinationY" : 505915.8921,
+    "euclideanM" : 1635.2674355557197
+  }, {
+    "sourceX" : 187386.2782,
+    "sourceY" : 506191.7463,
+    "destinationX" : 185942.467,
+    "destinationY" : 506688.5685,
+    "euclideanM" : 1526.8998263338249
+  }, {
+    "sourceX" : 186683.6994,
+    "sourceY" : 506470.4195,
+    "destinationX" : 184914.8644,
+    "destinationY" : 506240.0951,
+    "euclideanM" : 1783.7675259014143
+  }, {
+    "sourceX" : 186216.658,
+    "sourceY" : 506703.405,
+    "destinationX" : 186692.1322,
+    "destinationY" : 506326.8553,
+    "euclideanM" : 606.5190775530077
+  }, {
+    "sourceX" : 187325.0061,
+    "sourceY" : 506636.7267,
+    "destinationX" : 186419.3183,
+    "destinationY" : 506478.3996,
+    "euclideanM" : 919.4225696942736
+  }, {
+    "sourceX" : 186207.493,
+    "sourceY" : 506542.919,
+    "destinationX" : 185135.7325,
+    "destinationY" : 506373.7601,
+    "euclideanM" : 1085.0277889572228
+  }, {
+    "sourceX" : 187324.684,
+    "sourceY" : 506604.249,
+    "destinationX" : 186593.3675,
+    "destinationY" : 506642.8018,
+    "euclideanM" : 732.3319886227235
+  }, {
+    "sourceX" : 186639.8427,
+    "sourceY" : 506582.4296,
+    "destinationX" : 186144.271,
+    "destinationY" : 506526.127,
+    "euclideanM" : 498.7597543984979
+  }, {
+    "sourceX" : 184915.5112,
+    "sourceY" : 506549.8063,
+    "destinationX" : 186714.831,
+    "destinationY" : 506295.635,
+    "euclideanM" : 1817.1832027662247
+  }, {
+    "sourceX" : 186725.286,
+    "sourceY" : 506276.817,
+    "destinationX" : 186629.794,
+    "destinationY" : 506548.0049,
+    "euclideanM" : 287.50930275457176
+  }, {
+    "sourceX" : 185144.3513,
+    "sourceY" : 506388.6609,
+    "destinationX" : 184918.4918,
+    "destinationY" : 506227.6503,
+    "euclideanM" : 277.375065664943
+  }, {
+    "sourceX" : 187336.807,
+    "sourceY" : 505889.507,
+    "destinationX" : 187047.232,
+    "destinationY" : 506352.033,
+    "euclideanM" : 545.6958688692982
+  }, {
+    "sourceX" : 187052.7638,
+    "sourceY" : 505979.7891,
+    "destinationX" : 186932.177,
+    "destinationY" : 506373.548,
+    "euclideanM" : 411.80972264318825
+  }, {
+    "sourceX" : 186046.799,
+    "sourceY" : 506469.3957,
+    "destinationX" : 187086.6769,
+    "destinationY" : 506203.8602,
+    "euclideanM" : 1073.2451484486865
+  }, {
+    "sourceX" : 187929.43,
+    "sourceY" : 506090.071,
+    "destinationX" : 186632.1311,
+    "destinationY" : 506784.0,
+    "euclideanM" : 1471.2314206073088
+  }, {
+    "sourceX" : 187014.9675,
+    "sourceY" : 506784.0,
+    "destinationX" : 187377.046,
+    "destinationY" : 506098.886,
+    "euclideanM" : 774.9077578384761
+  }, {
+    "sourceX" : 187170.32,
+    "sourceY" : 506167.6802,
+    "destinationX" : 187203.5399,
+    "destinationY" : 506140.8984,
+    "euclideanM" : 42.67114443332405
+  }, {
+    "sourceX" : 186403.1489,
+    "sourceY" : 506472.7743,
+    "destinationX" : 186475.9858,
+    "destinationY" : 506517.5024,
+    "euclideanM" : 85.47407168972305
+  }, {
+    "sourceX" : 186671.3269,
+    "sourceY" : 506178.7847,
+    "destinationX" : 187074.7218,
+    "destinationY" : 506176.7909,
+    "euclideanM" : 403.3998271993447
+  }, {
+    "sourceX" : 186221.3742,
+    "sourceY" : 506457.2779,
+    "destinationX" : 186297.002,
+    "destinationY" : 506680.486,
+    "euclideanM" : 235.6722725278635
+  }, {
+    "sourceX" : 187630.128,
+    "sourceY" : 506772.894,
+    "destinationX" : 186897.8883,
+    "destinationY" : 506564.7337,
+    "euclideanM" : 761.2527101772337
+  }, {
+    "sourceX" : 186569.2204,
+    "sourceY" : 506489.2672,
+    "destinationX" : 186706.9786,
+    "destinationY" : 506288.0569,
+    "euclideanM" : 243.85017222328102
+  }, {
+    "sourceX" : 185556.968,
+    "sourceY" : 506523.583,
+    "destinationX" : 186689.416,
+    "destinationY" : 506466.2512,
+    "euclideanM" : 1133.898323481981
+  }, {
+    "sourceX" : 187446.1763,
+    "sourceY" : 506091.8935,
+    "destinationX" : 186308.029,
+    "destinationY" : 506523.54,
+    "euclideanM" : 1217.2501704495576
+  }, {
+    "sourceX" : 186327.7923,
+    "sourceY" : 506297.8604,
+    "destinationX" : 187976.0129,
+    "destinationY" : 506323.8773,
+    "euclideanM" : 1648.425923525219
+  }, {
+    "sourceX" : 187001.538,
+    "sourceY" : 506315.347,
+    "destinationX" : 187239.4108,
+    "destinationY" : 506093.6141,
+    "euclideanM" : 325.19063320190645
+  }, {
+    "sourceX" : 186438.72,
+    "sourceY" : 506494.65,
+    "destinationX" : 186068.0641,
+    "destinationY" : 506403.7734,
+    "euclideanM" : 381.6337938814938
+  }, {
+    "sourceX" : 186718.8256,
+    "sourceY" : 506298.3061,
+    "destinationX" : 185941.9179,
+    "destinationY" : 506689.5903,
+    "euclideanM" : 869.8786694067985
+  }, {
+    "sourceX" : 185982.4992,
+    "sourceY" : 506649.3981,
+    "destinationX" : 186653.4709,
+    "destinationY" : 506431.9847,
+    "euclideanM" : 705.3166726375119
+  }, {
+    "sourceX" : 186999.276,
+    "sourceY" : 506583.027,
+    "destinationX" : 187920.128,
+    "destinationY" : 505993.693,
+    "euclideanM" : 1093.289975011177
+  }, {
+    "sourceX" : 185151.1964,
+    "sourceY" : 506318.6781,
+    "destinationX" : 186302.168,
+    "destinationY" : 506779.431,
+    "euclideanM" : 1239.7696797651488
+  }, {
+    "sourceX" : 186822.089,
+    "sourceY" : 506454.369,
+    "destinationX" : 186692.2033,
+    "destinationY" : 506326.4033,
+    "euclideanM" : 182.3335280220938
+  }, {
+    "sourceX" : 186639.7868,
+    "sourceY" : 506582.476,
+    "destinationX" : 187813.956,
+    "destinationY" : 506047.772,
+    "euclideanM" : 1290.1866833310123
+  }, {
+    "sourceX" : 187590.9491,
+    "sourceY" : 505915.143,
+    "destinationX" : 186312.006,
+    "destinationY" : 506436.312,
+    "euclideanM" : 1381.0548792856187
+  }, {
+    "sourceX" : 187302.7003,
+    "sourceY" : 505925.2019,
+    "destinationX" : 186429.6823,
+    "destinationY" : 506477.4949,
+    "euclideanM" : 1033.0479108797545
+  }, {
+    "sourceX" : 186595.7274,
+    "sourceY" : 506642.2082,
+    "destinationX" : 187092.5212,
+    "destinationY" : 506278.624,
+    "euclideanM" : 615.6277691982815
+  }, {
+    "sourceX" : 186656.9878,
+    "sourceY" : 506545.0423,
+    "destinationX" : 187333.7835,
+    "destinationY" : 506160.8933,
+    "euclideanM" : 778.2177547058759
+  }, {
+    "sourceX" : 186387.133,
+    "sourceY" : 506682.868,
+    "destinationX" : 186642.0695,
+    "destinationY" : 506430.3657,
+    "euclideanM" : 358.8175449132077
+  }, {
+    "sourceX" : 186424.0266,
+    "sourceY" : 506478.3653,
+    "destinationX" : 186538.5466,
+    "destinationY" : 506517.0891,
+    "euclideanM" : 120.8898800000889
+  }, {
+    "sourceX" : 186732.6935,
+    "sourceY" : 506051.9438,
+    "destinationX" : 187113.305,
+    "destinationY" : 505839.144,
+    "euclideanM" : 436.06062515699017
+  }, {
+    "sourceX" : 187315.838,
+    "sourceY" : 505972.0026,
+    "destinationX" : 186190.566,
+    "destinationY" : 506648.209,
+    "euclideanM" : 1312.8184068578976
+  }, {
+    "sourceX" : 186267.442,
+    "sourceY" : 506746.963,
+    "destinationX" : 186189.4669,
+    "destinationY" : 506369.7586,
+    "euclideanM" : 385.1795368388129
+  }, {
+    "sourceX" : 184929.6582,
+    "sourceY" : 506545.92,
+    "destinationX" : 187386.0,
+    "destinationY" : 506190.5814,
+    "euclideanM" : 2481.9106670219103
+  }, {
+    "sourceX" : 186429.7656,
+    "sourceY" : 506480.1234,
+    "destinationX" : 186135.4827,
+    "destinationY" : 506431.7769,
+    "euclideanM" : 298.2277808901619
+  }, {
+    "sourceX" : 186975.487,
+    "sourceY" : 506617.912,
+    "destinationX" : 187074.4594,
+    "destinationY" : 506429.8581,
+    "euclideanM" : 212.508365169396
+  }, {
+    "sourceX" : 186587.1918,
+    "sourceY" : 506459.2585,
+    "destinationX" : 186193.6524,
+    "destinationY" : 506403.535,
+    "euclideanM" : 397.4649265087667
+  }, {
+    "sourceX" : 187523.4767,
+    "sourceY" : 506053.1179,
+    "destinationX" : 186668.9611,
+    "destinationY" : 506388.6876,
+    "euclideanM" : 918.0435361144198
+  }, {
+    "sourceX" : 188179.023,
+    "sourceY" : 506380.987,
+    "destinationX" : 187995.553,
+    "destinationY" : 505932.472,
+    "euclideanM" : 484.58946142585717
+  }, {
+    "sourceX" : 187993.8624,
+    "sourceY" : 506274.4924,
+    "destinationX" : 186902.941,
+    "destinationY" : 506668.528,
+    "euclideanM" : 1159.9023903093607
+  }, {
+    "sourceX" : 186727.48,
+    "sourceY" : 506186.51,
+    "destinationX" : 186706.1165,
+    "destinationY" : 506287.016,
+    "euclideanM" : 102.75142416652469
+  }, {
+    "sourceX" : 187238.6158,
+    "sourceY" : 506093.2996,
+    "destinationX" : 185964.6192,
+    "destinationY" : 506449.9621,
+    "euclideanM" : 1322.9797714696272
+  }, {
+    "sourceX" : 187975.2622,
+    "sourceY" : 506349.419,
+    "destinationX" : 186072.5375,
+    "destinationY" : 506466.8921,
+    "euclideanM" : 1906.3476108028328
+  }, {
+    "sourceX" : 187145.5184,
+    "sourceY" : 506358.3521,
+    "destinationX" : 186436.109,
+    "destinationY" : 506782.058,
+    "euclideanM" : 826.3101031109184
+  }, {
+    "sourceX" : 186238.427,
+    "sourceY" : 506548.634,
+    "destinationX" : 187004.3967,
+    "destinationY" : 506513.4269,
+    "euclideanM" : 766.7784042397938
+  }, {
+    "sourceX" : 187916.802,
+    "sourceY" : 506129.435,
+    "destinationX" : 186367.7475,
+    "destinationY" : 506433.6512,
+    "euclideanM" : 1578.644146194037
+  }, {
+    "sourceX" : 187868.546,
+    "sourceY" : 506422.464,
+    "destinationX" : 186642.187,
+    "destinationY" : 506438.209,
+    "euclideanM" : 1226.4600694298986
+  }, {
+    "sourceX" : 186153.3828,
+    "sourceY" : 506784.0,
+    "destinationX" : 184954.9078,
+    "destinationY" : 506569.8496,
+    "euclideanM" : 1217.457481575914
+  }, {
+    "sourceX" : 185299.2955,
+    "sourceY" : 506250.6951,
+    "destinationX" : 186533.2629,
+    "destinationY" : 506446.7918,
+    "euclideanM" : 1249.4516637363902
+  }, {
+    "sourceX" : 185178.997,
+    "sourceY" : 506405.5232,
+    "destinationX" : 186645.8616,
+    "destinationY" : 506591.7851,
+    "euclideanM" : 1478.6430435114373
+  }, {
+    "sourceX" : 185023.2307,
+    "sourceY" : 506594.0581,
+    "destinationX" : 187710.6029,
+    "destinationY" : 506103.6564,
+    "euclideanM" : 2731.7509346014403
+  }, {
+    "sourceX" : 186118.316,
+    "sourceY" : 506617.218,
+    "destinationX" : 185774.3569,
+    "destinationY" : 506504.3971,
+    "euclideanM" : 361.9895274032152
+  }, {
+    "sourceX" : 187000.333,
+    "sourceY" : 506528.078,
+    "destinationX" : 187843.333,
+    "destinationY" : 506603.07,
+    "euclideanM" : 846.3290140743162
+  }, {
+    "sourceX" : 187282.399,
+    "sourceY" : 505874.444,
+    "destinationX" : 185979.1127,
+    "destinationY" : 506448.1936,
+    "euclideanM" : 1423.9886879002397
+  }, {
+    "sourceX" : 187907.218,
+    "sourceY" : 506308.225,
+    "destinationX" : 186403.9917,
+    "destinationY" : 506473.0097,
+    "euclideanM" : 1512.2312344234022
+  }, {
+    "sourceX" : 185278.539,
+    "sourceY" : 506430.0104,
+    "destinationX" : 186712.9584,
+    "destinationY" : 506197.8694,
+    "euclideanM" : 1453.0823992387354
+  }, {
+    "sourceX" : 187714.4501,
+    "sourceY" : 505801.0,
+    "destinationX" : 188010.823,
+    "destinationY" : 505909.842,
+    "euclideanM" : 315.726902272234
+  }, {
+    "sourceX" : 187368.7662,
+    "sourceY" : 506640.8287,
+    "destinationX" : 185313.5256,
+    "destinationY" : 506403.6487,
+    "euclideanM" : 2068.8809236610105
+  }, {
+    "sourceX" : 187156.078,
+    "sourceY" : 505970.576,
+    "destinationX" : 186656.8399,
+    "destinationY" : 506460.0334,
+    "euclideanM" : 699.1475001073811
+  }, {
+    "sourceX" : 186469.9139,
+    "sourceY" : 506452.7765,
+    "destinationX" : 185145.78,
+    "destinationY" : 506341.35,
+    "euclideanM" : 1328.8139260376151
+  }, {
+    "sourceX" : 187096.076,
+    "sourceY" : 506606.631,
+    "destinationX" : 184994.861,
+    "destinationY" : 506149.093,
+    "euclideanM" : 2150.452393723001
+  }, {
+    "sourceX" : 187244.4866,
+    "sourceY" : 506572.334,
+    "destinationX" : 186654.5662,
+    "destinationY" : 506444.8457,
+    "euclideanM" : 603.5390169434327
+  }, {
+    "sourceX" : 187326.619,
+    "sourceY" : 506653.681,
+    "destinationX" : 186472.3669,
+    "destinationY" : 506451.1615,
+    "euclideanM" : 877.9298367379247
+  }, {
+    "sourceX" : 186729.53,
+    "sourceY" : 506186.71,
+    "destinationX" : 186646.6113,
+    "destinationY" : 506403.0739,
+    "euclideanM" : 231.70854113066287
+  }, {
+    "sourceX" : 186256.5414,
+    "sourceY" : 506456.5244,
+    "destinationX" : 184911.2008,
+    "destinationY" : 506210.2187,
+    "euclideanM" : 1367.7016589376585
+  }, {
+    "sourceX" : 187111.003,
+    "sourceY" : 506129.827,
+    "destinationX" : 187458.9743,
+    "destinationY" : 505953.8597,
+    "euclideanM" : 389.9339896610576
+  }, {
+    "sourceX" : 186322.004,
+    "sourceY" : 506691.566,
+    "destinationX" : 185991.4087,
+    "destinationY" : 506649.5893,
+    "euclideanM" : 333.2495997371503
+  }, {
+    "sourceX" : 184913.8862,
+    "sourceY" : 506547.0562,
+    "destinationX" : 186463.0626,
+    "destinationY" : 506524.326,
+    "euclideanM" : 1549.3431447903945
+  }, {
+    "sourceX" : 187337.2636,
+    "sourceY" : 506164.6477,
+    "destinationX" : 186449.115,
+    "destinationY" : 506522.299,
+    "euclideanM" : 957.4562068698996
+  }, {
+    "sourceX" : 186649.3646,
+    "sourceY" : 506590.6362,
+    "destinationX" : 186723.1441,
+    "destinationY" : 506295.6463,
+    "euclideanM" : 304.07639783819513
+  }, {
+    "sourceX" : 184916.96,
+    "sourceY" : 506405.24,
+    "destinationX" : 187076.634,
+    "destinationY" : 506078.743,
+    "euclideanM" : 2184.214292894582
+  }, {
+    "sourceX" : 187387.0808,
+    "sourceY" : 506193.2434,
+    "destinationX" : 186431.3494,
+    "destinationY" : 506500.4366,
+    "euclideanM" : 1003.88752909487
+  }, {
+    "sourceX" : 186654.1944,
+    "sourceY" : 506446.9818,
+    "destinationX" : 184945.709,
+    "destinationY" : 506170.116,
+    "euclideanM" : 1730.773536088079
+  }, {
+    "sourceX" : 186203.58,
+    "sourceY" : 506736.696,
+    "destinationX" : 186646.8618,
+    "destinationY" : 506434.2473,
+    "euclideanM" : 536.6320623508793
+  }, {
+    "sourceX" : 184912.751,
+    "sourceY" : 506248.72,
+    "destinationX" : 186185.029,
+    "destinationY" : 506405.472,
+    "euclideanM" : 1281.8980063905487
+  }, {
+    "sourceX" : 187727.4906,
+    "sourceY" : 505882.9017,
+    "destinationX" : 187206.918,
+    "destinationY" : 505950.445,
+    "euclideanM" : 524.9361192046485
+  }, {
+    "sourceX" : 186933.7737,
+    "sourceY" : 506535.4912,
+    "destinationX" : 186991.716,
+    "destinationY" : 506174.665,
+    "euclideanM" : 365.44884284361467
+  }, {
+    "sourceX" : 187319.4688,
+    "sourceY" : 505965.5443,
+    "destinationX" : 187387.9933,
+    "destinationY" : 506194.2015,
+    "euclideanM" : 238.70425679509208
+  }, {
+    "sourceX" : 186654.3835,
+    "sourceY" : 506450.1517,
+    "destinationX" : 186006.6741,
+    "destinationY" : 506659.6678,
+    "euclideanM" : 680.7528648544666
+  }, {
+    "sourceX" : 185155.598,
+    "sourceY" : 506317.814,
+    "destinationX" : 187366.6073,
+    "destinationY" : 506639.935,
+    "euclideanM" : 2234.350926628918
+  }, {
+    "sourceX" : 185179.5762,
+    "sourceY" : 506405.7816,
+    "destinationX" : 187221.429,
+    "destinationY" : 506172.2726,
+    "euclideanM" : 2055.1616262349767
+  }, {
+    "sourceX" : 187482.419,
+    "sourceY" : 506604.23,
+    "destinationX" : 187281.2831,
+    "destinationY" : 505834.7809,
+    "euclideanM" : 795.3034438247892
+  }, {
+    "sourceX" : 187978.5505,
+    "sourceY" : 506326.3348,
+    "destinationX" : 186654.3273,
+    "destinationY" : 506445.922,
+    "euclideanM" : 1329.61204184608
+  }, {
+    "sourceX" : 186394.4833,
+    "sourceY" : 506437.1565,
+    "destinationX" : 186235.3551,
+    "destinationY" : 506430.3071,
+    "euclideanM" : 159.27554211366586
+  }, {
+    "sourceX" : 187918.386,
+    "sourceY" : 506034.188,
+    "destinationX" : 186632.6689,
+    "destinationY" : 506441.5653,
+    "euclideanM" : 1348.7122472149933
+  }, {
+    "sourceX" : 186664.771,
+    "sourceY" : 506462.8945,
+    "destinationX" : 186875.612,
+    "destinationY" : 506576.017,
+    "euclideanM" : 239.2710331135875
+  }, {
+    "sourceX" : 186479.0602,
+    "sourceY" : 506510.6827,
+    "destinationX" : 187731.4935,
+    "destinationY" : 505876.7999,
+    "euclideanM" : 1403.7081516771098
+  }, {
+    "sourceX" : 184917.424,
+    "sourceY" : 506530.0953,
+    "destinationX" : 186105.247,
+    "destinationY" : 506710.765,
+    "euclideanM" : 1201.4845066945763
+  }, {
+    "sourceX" : 185246.038,
+    "sourceY" : 506558.252,
+    "destinationX" : 185633.423,
+    "destinationY" : 506442.526,
+    "euclideanM" : 404.30142876447934
+  }, {
+    "sourceX" : 184951.8051,
+    "sourceY" : 506212.0687,
+    "destinationX" : 187506.5878,
+    "destinationY" : 506414.6872,
+    "euclideanM" : 2562.8048893276264
+  }, {
+    "sourceX" : 186165.88,
+    "sourceY" : 506641.718,
+    "destinationX" : 186179.77,
+    "destinationY" : 506426.9998,
+    "euclideanM" : 215.16699912217223
+  }, {
+    "sourceX" : 186648.35,
+    "sourceY" : 505813.94,
+    "destinationX" : 186409.672,
+    "destinationY" : 506748.921,
+    "euclideanM" : 964.9645890108881
+  }, {
+    "sourceX" : 186432.653,
+    "sourceY" : 506485.843,
+    "destinationX" : 184935.6748,
+    "destinationY" : 506266.3084,
+    "euclideanM" : 1512.9901426884298
+  }, {
+    "sourceX" : 186224.409,
+    "sourceY" : 506588.651,
+    "destinationX" : 187059.5652,
+    "destinationY" : 505956.1204,
+    "euclideanM" : 1047.6549233095761
+  }, {
+    "sourceX" : 186647.98,
+    "sourceY" : 506606.533,
+    "destinationX" : 187002.11,
+    "destinationY" : 506658.83,
+    "euclideanM" : 357.9707154349149
+  }, {
+    "sourceX" : 186041.4678,
+    "sourceY" : 506452.8028,
+    "destinationX" : 186411.528,
+    "destinationY" : 506475.613,
+    "euclideanM" : 370.76253431012157
+  }, {
+    "sourceX" : 187294.668,
+    "sourceY" : 505828.686,
+    "destinationX" : 186605.6174,
+    "destinationY" : 506435.4577,
+    "euclideanM" : 918.1299609975285
+  }, {
+    "sourceX" : 186360.0295,
+    "sourceY" : 506431.6203,
+    "destinationX" : 186700.258,
+    "destinationY" : 506444.015,
+    "euclideanM" : 340.4541978010234
+  }, {
+    "sourceX" : 186385.391,
+    "sourceY" : 506456.502,
+    "destinationX" : 187338.638,
+    "destinationY" : 506515.838,
+    "euclideanM" : 955.0919347921471
+  }, {
+    "sourceX" : 187196.9353,
+    "sourceY" : 505983.4453,
+    "destinationX" : 186662.4532,
+    "destinationY" : 506436.7994,
+    "euclideanM" : 700.8573715152332
+  }, {
+    "sourceX" : 185810.8218,
+    "sourceY" : 506784.0,
+    "destinationX" : 187995.1111,
+    "destinationY" : 506273.1168,
+    "euclideanM" : 2243.2390399011715
+  }, {
+    "sourceX" : 186077.263,
+    "sourceY" : 506481.272,
+    "destinationX" : 187170.4042,
+    "destinationY" : 506167.6608,
+    "euclideanM" : 1137.2377358770834
+  }, {
+    "sourceX" : 187386.1155,
+    "sourceY" : 506191.202,
+    "destinationX" : 186646.681,
+    "destinationY" : 506394.848,
+    "euclideanM" : 766.9648447655588
+  }, {
+    "sourceX" : 185929.8517,
+    "sourceY" : 506642.0329,
+    "destinationX" : 186643.0792,
+    "destinationY" : 506438.0903,
+    "euclideanM" : 741.8126790848385
+  }, {
+    "sourceX" : 187857.226,
+    "sourceY" : 506505.463,
+    "destinationX" : 187191.549,
+    "destinationY" : 506123.281,
+    "euclideanM" : 767.5864442868783
+  }, {
+    "sourceX" : 187321.5729,
+    "sourceY" : 505801.0,
+    "destinationX" : 186451.226,
+    "destinationY" : 506761.955,
+    "euclideanM" : 1296.5100224698028
+  }, {
+    "sourceX" : 186066.698,
+    "sourceY" : 506409.5303,
+    "destinationX" : 186693.048,
+    "destinationY" : 506597.981,
+    "euclideanM" : 654.0856127683243
+  }, {
+    "sourceX" : 188301.0795,
+    "sourceY" : 506678.9387,
+    "destinationX" : 187259.91,
+    "destinationY" : 506205.637,
+    "euclideanM" : 1143.6994478240897
+  }, {
+    "sourceX" : 185765.864,
+    "sourceY" : 506500.151,
+    "destinationX" : 184977.08,
+    "destinationY" : 506636.73,
+    "euclideanM" : 800.5210939738027
+  }, {
+    "sourceX" : 187842.911,
+    "sourceY" : 506618.167,
+    "destinationX" : 186368.7023,
+    "destinationY" : 506429.6904,
+    "euclideanM" : 1486.208168428371
+  }, {
+    "sourceX" : 186940.6034,
+    "sourceY" : 506265.1682,
+    "destinationX" : 187348.888,
+    "destinationY" : 505846.458,
+    "euclideanM" : 584.8200972788441
+  }, {
+    "sourceX" : 186934.8817,
+    "sourceY" : 506532.7756,
+    "destinationX" : 186335.801,
+    "destinationY" : 506202.122,
+    "euclideanM" : 684.2729633015268
+  }, {
+    "sourceX" : 187087.342,
+    "sourceY" : 506677.063,
+    "destinationX" : 186569.9472,
+    "destinationY" : 506492.2491,
+    "euclideanM" : 549.4120099708983
+  }, {
+    "sourceX" : 186072.77,
+    "sourceY" : 506665.461,
+    "destinationX" : 186699.9896,
+    "destinationY" : 506451.9599,
+    "euclideanM" : 662.5610510174754
+  }, {
+    "sourceX" : 187077.879,
+    "sourceY" : 505820.902,
+    "destinationX" : 186650.3975,
+    "destinationY" : 506589.7199,
+    "euclideanM" : 879.671186411543
+  }, {
+    "sourceX" : 185133.9,
+    "sourceY" : 506351.86,
+    "destinationX" : 187011.526,
+    "destinationY" : 506193.991,
+    "euclideanM" : 1884.2510493660527
+  }, {
+    "sourceX" : 186500.794,
+    "sourceY" : 506443.3997,
+    "destinationX" : 185214.775,
+    "destinationY" : 506567.797,
+    "euclideanM" : 1292.0215000565174
+  }, {
+    "sourceX" : 186198.6856,
+    "sourceY" : 506426.5378,
+    "destinationX" : 186651.8835,
+    "destinationY" : 506387.881,
+    "euclideanM" : 454.84358272998537
+  }, {
+    "sourceX" : 186596.5023,
+    "sourceY" : 506291.2528,
+    "destinationX" : 185004.5055,
+    "destinationY" : 506616.3809,
+    "euclideanM" : 1624.8575607171883
+  }, {
+    "sourceX" : 185301.4081,
+    "sourceY" : 506250.6994,
+    "destinationX" : 186429.4528,
+    "destinationY" : 506478.4503,
+    "euclideanM" : 1150.8063771325376
+  }, {
+    "sourceX" : 186609.661,
+    "sourceY" : 506581.2299,
+    "destinationX" : 186660.1985,
+    "destinationY" : 506458.0368,
+    "euclideanM" : 133.15621950871997
+  }, {
+    "sourceX" : 187722.6088,
+    "sourceY" : 505873.668,
+    "destinationX" : 186435.5146,
+    "destinationY" : 506505.8521,
+    "euclideanM" : 1433.969391572375
+  }, {
+    "sourceX" : 186417.3709,
+    "sourceY" : 506443.3815,
+    "destinationX" : 187960.283,
+    "destinationY" : 506346.1953,
+    "euclideanM" : 1545.9698916204056
+  }, {
+    "sourceX" : 185930.5051,
+    "sourceY" : 506640.4348,
+    "destinationX" : 186635.8146,
+    "destinationY" : 506459.9504,
+    "euclideanM" : 728.0357885664826
+  }, {
+    "sourceX" : 185789.5193,
+    "sourceY" : 506784.0,
+    "destinationX" : 186645.9284,
+    "destinationY" : 506591.7971,
+    "euclideanM" : 877.712083391355
+  }, {
+    "sourceX" : 184944.9158,
+    "sourceY" : 506228.5178,
+    "destinationX" : 186738.8892,
+    "destinationY" : 506014.9364,
+    "euclideanM" : 1806.642624963102
+  }, {
+    "sourceX" : 186975.209,
+    "sourceY" : 506614.175,
+    "destinationX" : 186941.875,
+    "destinationY" : 506281.424,
+    "euclideanM" : 334.41648218500393
+  }, {
+    "sourceX" : 187201.0114,
+    "sourceY" : 506566.843,
+    "destinationX" : 184970.14,
+    "destinationY" : 506568.7,
+    "euclideanM" : 2230.872172892666
+  }, {
+    "sourceX" : 184987.6817,
+    "sourceY" : 506526.1596,
+    "destinationX" : 187092.4484,
+    "destinationY" : 506784.0,
+    "euclideanM" : 2120.5010099740753
+  }, {
+    "sourceX" : 186656.2145,
+    "sourceY" : 506441.3078,
+    "destinationX" : 186735.5836,
+    "destinationY" : 506140.4357,
+    "euclideanM" : 311.1647065353716
+  }, {
+    "sourceX" : 186431.1857,
+    "sourceY" : 506475.8528,
+    "destinationX" : 186200.096,
+    "destinationY" : 506516.255,
+    "euclideanM" : 234.59494285030138
+  }, {
+    "sourceX" : 185570.3375,
+    "sourceY" : 506527.4572,
+    "destinationX" : 185906.7838,
+    "destinationY" : 506720.9622,
+    "euclideanM" : 388.1240752758052
+  }, {
+    "sourceX" : 184911.0,
+    "sourceY" : 506615.8979,
+    "destinationX" : 185930.9613,
+    "destinationY" : 506639.105,
+    "euclideanM" : 1020.2252805082271
+  }, {
+    "sourceX" : 186381.2979,
+    "sourceY" : 506415.2203,
+    "destinationX" : 187143.166,
+    "destinationY" : 506024.184,
+    "euclideanM" : 856.3599650353063
+  }, {
+    "sourceX" : 186667.2206,
+    "sourceY" : 506432.9316,
+    "destinationX" : 186656.501,
+    "destinationY" : 506395.139,
+    "euclideanM" : 39.28346266457672
+  }, {
+    "sourceX" : 186891.0095,
+    "sourceY" : 506467.4814,
+    "destinationX" : 186729.8651,
+    "destinationY" : 505955.4195,
+    "euclideanM" : 536.8192499183851
+  }, {
+    "sourceX" : 186537.7772,
+    "sourceY" : 506447.1437,
+    "destinationX" : 186009.264,
+    "destinationY" : 506650.8853,
+    "euclideanM" : 566.424612940522
+  }, {
+    "sourceX" : 187057.6153,
+    "sourceY" : 506207.2802,
+    "destinationX" : 187930.102,
+    "destinationY" : 505871.398,
+    "euclideanM" : 934.9063557136299
+  }, {
+    "sourceX" : 186368.245,
+    "sourceY" : 506603.649,
+    "destinationX" : 187001.538,
+    "destinationY" : 506315.347,
+    "euclideanM" : 695.8290501646129
+  }, {
+    "sourceX" : 187959.2332,
+    "sourceY" : 505995.3353,
+    "destinationX" : 187827.891,
+    "destinationY" : 506606.794,
+    "euclideanM" : 625.4058804540833
+  }, {
+    "sourceX" : 186532.9411,
+    "sourceY" : 506557.9902,
+    "destinationX" : 186673.7682,
+    "destinationY" : 506414.4386,
+    "euclideanM" : 201.09533549282128
+  }, {
+    "sourceX" : 186662.582,
+    "sourceY" : 506482.359,
+    "destinationX" : 187204.2509,
+    "destinationY" : 506141.2486,
+    "euclideanM" : 640.1261611709006
+  }, {
+    "sourceX" : 185937.9964,
+    "sourceY" : 506684.5905,
+    "destinationX" : 186186.3745,
+    "destinationY" : 506369.5256,
+    "euclideanM" : 401.1951791480293
+  }, {
+    "sourceX" : 186651.9108,
+    "sourceY" : 506387.8797,
+    "destinationX" : 186093.693,
+    "destinationY" : 506431.737,
+    "euclideanM" : 559.9380099619488
+  }, {
+    "sourceX" : 187912.142,
+    "sourceY" : 506239.412,
+    "destinationX" : 187151.4802,
+    "destinationY" : 506183.1869,
+    "euclideanM" : 762.7369375146696
+  }, {
+    "sourceX" : 186443.7188,
+    "sourceY" : 506508.821,
+    "destinationX" : 185253.119,
+    "destinationY" : 506551.403,
+    "euclideanM" : 1191.361032804091
+  }, {
+    "sourceX" : 187465.268,
+    "sourceY" : 505815.34,
+    "destinationX" : 186662.391,
+    "destinationY" : 506424.413,
+    "euclideanM" : 1007.7605848900728
+  }, {
+    "sourceX" : 187891.459,
+    "sourceY" : 506375.065,
+    "destinationX" : 185929.94,
+    "destinationY" : 506645.99,
+    "euclideanM" : 1980.1406876749932
+  }, {
+    "sourceX" : 185785.8756,
+    "sourceY" : 506784.0,
+    "destinationX" : 186462.916,
+    "destinationY" : 506633.802,
+    "euclideanM" : 693.500643428793
+  }, {
+    "sourceX" : 187101.912,
+    "sourceY" : 505822.972,
+    "destinationX" : 184975.4611,
+    "destinationY" : 506635.221,
+    "euclideanM" : 2276.3000391231235
+  }, {
+    "sourceX" : 186740.3483,
+    "sourceY" : 506078.3629,
+    "destinationX" : 187861.765,
+    "destinationY" : 506496.006,
+    "euclideanM" : 1196.6625146700687
+  }, {
+    "sourceX" : 186938.241,
+    "sourceY" : 506377.899,
+    "destinationX" : 187453.974,
+    "destinationY" : 506386.336,
+    "euclideanM" : 515.802006837874
+  }, {
+    "sourceX" : 185931.5951,
+    "sourceY" : 506453.5883,
+    "destinationX" : 187350.248,
+    "destinationY" : 506259.07,
+    "euclideanM" : 1431.9264714758435
+  }, {
+    "sourceX" : 186538.7569,
+    "sourceY" : 506516.5111,
+    "destinationX" : 186744.0609,
+    "destinationY" : 506054.622,
+    "euclideanM" : 505.4614457254269
+  }, {
+    "sourceX" : 186189.94,
+    "sourceY" : 506767.919,
+    "destinationX" : 187237.171,
+    "destinationY" : 506180.057,
+    "euclideanM" : 1200.9473337349255
+  }, {
+    "sourceX" : 186694.4962,
+    "sourceY" : 506464.6677,
+    "destinationX" : 184967.1852,
+    "destinationY" : 506627.5119,
+    "euclideanM" : 1734.9701796268985
+  }, {
+    "sourceX" : 187154.643,
+    "sourceY" : 506538.141,
+    "destinationX" : 186875.3363,
+    "destinationY" : 506578.175,
+    "euclideanM" : 282.16121955523494
+  }, {
+    "sourceX" : 186689.9722,
+    "sourceY" : 506339.0903,
+    "destinationX" : 186719.7825,
+    "destinationY" : 506299.2515,
+    "euclideanM" : 49.75725044180204
+  }, {
+    "sourceX" : 188329.0,
+    "sourceY" : 505912.8261,
+    "destinationX" : 187191.4277,
+    "destinationY" : 506132.3642,
+    "euclideanM" : 1158.5627799471645
+  }, {
+    "sourceX" : 186686.7548,
+    "sourceY" : 506452.132,
+    "destinationX" : 186448.0243,
+    "destinationY" : 506743.5223,
+    "euclideanM" : 376.6969054350711
+  }, {
+    "sourceX" : 187283.493,
+    "sourceY" : 505857.056,
+    "destinationX" : 187270.136,
+    "destinationY" : 506079.406,
+    "euclideanM" : 222.75082928917513
+  }, {
+    "sourceX" : 184984.4814,
+    "sourceY" : 506532.0931,
+    "destinationX" : 186700.4193,
+    "destinationY" : 506397.5008,
+    "euclideanM" : 1721.2082860234464
+  }, {
+    "sourceX" : 184919.6419,
+    "sourceY" : 506550.8894,
+    "destinationX" : 187304.7024,
+    "destinationY" : 506029.8327,
+    "euclideanM" : 2441.3139235410094
+  }, {
+    "sourceX" : 187394.92,
+    "sourceY" : 506704.945,
+    "destinationX" : 186676.5704,
+    "destinationY" : 506451.8303,
+    "euclideanM" : 761.6384963854508
+  }, {
+    "sourceX" : 186328.518,
+    "sourceY" : 506685.685,
+    "destinationX" : 186453.4227,
+    "destinationY" : 506506.3378,
+    "euclideanM" : 218.5557188223011
+  }, {
+    "sourceX" : 186564.0307,
+    "sourceY" : 506487.8129,
+    "destinationX" : 186721.8627,
+    "destinationY" : 506302.0298,
+    "euclideanM" : 243.7751022348439
+  }, {
+    "sourceX" : 187958.144,
+    "sourceY" : 506268.472,
+    "destinationX" : 185984.9025,
+    "destinationY" : 506646.6251,
+    "euclideanM" : 2009.14951767206
+  }, {
+    "sourceX" : 185336.232,
+    "sourceY" : 506555.657,
+    "destinationX" : 186674.153,
+    "destinationY" : 506414.399,
+    "euclideanM" : 1345.3573595164276
+  }, {
+    "sourceX" : 186191.877,
+    "sourceY" : 506435.178,
+    "destinationX" : 187219.6946,
+    "destinationY" : 506171.4581,
+    "euclideanM" : 1061.111306379186
+  }, {
+    "sourceX" : 186233.4716,
+    "sourceY" : 506423.3501,
+    "destinationX" : 187906.403,
+    "destinationY" : 506174.122,
+    "euclideanM" : 1691.3941335287818
+  }, {
+    "sourceX" : 186381.478,
+    "sourceY" : 506725.16,
+    "destinationX" : 187385.0366,
+    "destinationY" : 506187.7732,
+    "euclideanM" : 1138.3823770808099
+  }, {
+    "sourceX" : 188185.661,
+    "sourceY" : 506730.226,
+    "destinationX" : 184912.832,
+    "destinationY" : 506534.3721,
+    "euclideanM" : 3278.683945333282
+  }, {
+    "sourceX" : 186743.455,
+    "sourceY" : 505981.678,
+    "destinationX" : 187841.697,
+    "destinationY" : 506061.384,
+    "euclideanM" : 1101.1305721847873
+  }, {
+    "sourceX" : 187830.514,
+    "sourceY" : 506403.343,
+    "destinationX" : 186193.4061,
+    "destinationY" : 506398.9554,
+    "euclideanM" : 1637.113779575561
+  }, {
+    "sourceX" : 187388.1913,
+    "sourceY" : 506194.3583,
+    "destinationX" : 186332.2858,
+    "destinationY" : 506397.1518,
+    "euclideanM" : 1075.2030638779236
+  }, {
+    "sourceX" : 186724.698,
+    "sourceY" : 506286.0159,
+    "destinationX" : 186852.4907,
+    "destinationY" : 506408.2282,
+    "euclideanM" : 176.82426429814726
+  }, {
+    "sourceX" : 186430.1496,
+    "sourceY" : 506471.4622,
+    "destinationX" : 186589.7614,
+    "destinationY" : 506413.6767,
+    "euclideanM" : 169.75008309124547
+  }, {
+    "sourceX" : 185005.2263,
+    "sourceY" : 506584.6981,
+    "destinationX" : 185738.2367,
+    "destinationY" : 506507.8559,
+    "euclideanM" : 737.0271163322229
+  }, {
+    "sourceX" : 186715.0578,
+    "sourceY" : 506295.7444,
+    "destinationX" : 187145.473,
+    "destinationY" : 506332.08,
+    "euclideanM" : 431.94620060649856
+  }, {
+    "sourceX" : 186285.8854,
+    "sourceY" : 506378.6431,
+    "destinationX" : 186009.6643,
+    "destinationY" : 506650.0988,
+    "euclideanM" : 387.28063874623615
+  }, {
+    "sourceX" : 186463.056,
+    "sourceY" : 506589.263,
+    "destinationX" : 187368.0207,
+    "destinationY" : 506640.6653,
+    "euclideanM" : 906.4233584210799
+  }, {
+    "sourceX" : 185689.301,
+    "sourceY" : 506524.415,
+    "destinationX" : 186477.1582,
+    "destinationY" : 506452.2153,
+    "euclideanM" : 791.1584950387169
+  }, {
+    "sourceX" : 186232.103,
+    "sourceY" : 506616.648,
+    "destinationX" : 187631.3927,
+    "destinationY" : 506059.3312,
+    "euclideanM" : 1506.1917806469007
+  }, {
+    "sourceX" : 186651.43,
+    "sourceY" : 506477.809,
+    "destinationX" : 186385.4707,
+    "destinationY" : 506456.7859,
+    "euclideanM" : 266.7889052979773
+  }, {
+    "sourceX" : 186591.197,
+    "sourceY" : 506444.543,
+    "destinationX" : 186693.0422,
+    "destinationY" : 506403.6911,
+    "euclideanM" : 109.73295993753602
+  }, {
+    "sourceX" : 185875.6038,
+    "sourceY" : 506445.7876,
+    "destinationX" : 186635.4983,
+    "destinationY" : 506430.9606,
+    "euclideanM" : 760.0391378470204
+  }, {
+    "sourceX" : 186250.896,
+    "sourceY" : 506784.0,
+    "destinationX" : 187238.8336,
+    "destinationY" : 506179.6661,
+    "euclideanM" : 1158.1192357365505
+  }, {
+    "sourceX" : 184914.3186,
+    "sourceY" : 506213.2838,
+    "destinationX" : 186192.752,
+    "destinationY" : 506750.822,
+    "euclideanM" : 1386.8450795582157
+  }, {
+    "sourceX" : 186537.3325,
+    "sourceY" : 506447.0974,
+    "destinationX" : 184979.131,
+    "destinationY" : 506635.699,
+    "euclideanM" : 1569.5739798189807
+  }, {
+    "sourceX" : 187976.6036,
+    "sourceY" : 506347.5653,
+    "destinationX" : 185725.557,
+    "destinationY" : 506503.328,
+    "euclideanM" : 2256.429217609727
+  }, {
+    "sourceX" : 187817.208,
+    "sourceY" : 506769.596,
+    "destinationX" : 185652.2332,
+    "destinationY" : 506518.2658,
+    "euclideanM" : 2179.514339036842
+  }, {
+    "sourceX" : 186726.3645,
+    "sourceY" : 506029.3122,
+    "destinationX" : 186438.0538,
+    "destinationY" : 506439.7029,
+    "euclideanM" : 501.541211049473
+  }, {
+    "sourceX" : 186686.5393,
+    "sourceY" : 506451.6201,
+    "destinationX" : 186399.8028,
+    "destinationY" : 506432.3033,
+    "euclideanM" : 287.38642834081145
+  }, {
+    "sourceX" : 186693.6923,
+    "sourceY" : 506464.8166,
+    "destinationX" : 184912.6206,
+    "destinationY" : 506234.8343,
+    "euclideanM" : 1795.85864111132
+  }, {
+    "sourceX" : 185776.034,
+    "sourceY" : 506504.3382,
+    "destinationX" : 185942.4842,
+    "destinationY" : 506679.4298,
+    "euclideanM" : 241.5838104480351
+  }, {
+    "sourceX" : 186304.9462,
+    "sourceY" : 506430.9566,
+    "destinationX" : 185140.71,
+    "destinationY" : 506382.404,
+    "euclideanM" : 1165.248164279709
+  }, {
+    "sourceX" : 184911.0,
+    "sourceY" : 506222.8069,
+    "destinationX" : 187269.338,
+    "destinationY" : 505976.032,
+    "euclideanM" : 2371.2140294612727
+  }, {
+    "sourceX" : 186734.7608,
+    "sourceY" : 506175.5247,
+    "destinationX" : 186643.618,
+    "destinationY" : 506395.328,
+    "euclideanM" : 237.95062656508657
+  }, {
+    "sourceX" : 186542.8576,
+    "sourceY" : 506447.8567,
+    "destinationX" : 185702.4311,
+    "destinationY" : 506512.0206,
+    "euclideanM" : 842.8722963566073
+  }, {
+    "sourceX" : 186349.318,
+    "sourceY" : 506593.938,
+    "destinationX" : 186686.987,
+    "destinationY" : 506467.63,
+    "euclideanM" : 360.51915958101455
+  }, {
+    "sourceX" : 186544.4622,
+    "sourceY" : 506578.741,
+    "destinationX" : 187227.4653,
+    "destinationY" : 506175.4435,
+    "euclideanM" : 793.1847881268595
+  }, {
+    "sourceX" : 185909.4622,
+    "sourceY" : 506716.0732,
+    "destinationX" : 187963.2887,
+    "destinationY" : 506363.2831,
+    "euclideanM" : 2083.905983186437
+  }, {
+    "sourceX" : 186643.296,
+    "sourceY" : 506437.711,
+    "destinationX" : 187973.2617,
+    "destinationY" : 506352.0498,
+    "euclideanM" : 1332.7215029262254
+  }, {
+    "sourceX" : 186423.8544,
+    "sourceY" : 506446.7435,
+    "destinationX" : 187651.7655,
+    "destinationY" : 506704.7896,
+    "euclideanM" : 1254.73242535149
+  }, {
+    "sourceX" : 188226.378,
+    "sourceY" : 505864.206,
+    "destinationX" : 187239.9798,
+    "destinationY" : 506105.5092,
+    "euclideanM" : 1015.4844377406557
+  }, {
+    "sourceX" : 186453.717,
+    "sourceY" : 506532.0345,
+    "destinationX" : 186000.0,
+    "destinationY" : 505947.53,
+    "euclideanM" : 739.9355557136253
+  }, {
+    "sourceX" : 186721.576,
+    "sourceY" : 506421.176,
+    "destinationX" : 186616.175,
+    "destinationY" : 506552.936,
+    "euclideanM" : 168.73075712805033
+  }, {
+    "sourceX" : 186660.0892,
+    "sourceY" : 506437.7909,
+    "destinationX" : 186526.875,
+    "destinationY" : 506661.456,
+    "euclideanM" : 260.3307512370359
+  }, {
+    "sourceX" : 186637.8546,
+    "sourceY" : 506583.2466,
+    "destinationX" : 186132.423,
+    "destinationY" : 506724.221,
+    "euclideanM" : 524.7236260488976
+  }, {
+    "sourceX" : 186880.051,
+    "sourceY" : 506574.321,
+    "destinationX" : 186634.436,
+    "destinationY" : 506456.308,
+    "euclideanM" : 272.49549793346006
+  }, {
+    "sourceX" : 187234.0159,
+    "sourceY" : 506150.432,
+    "destinationX" : 186384.284,
+    "destinationY" : 506455.096,
+    "euclideanM" : 902.6984295841067
+  }, {
+    "sourceX" : 187195.0709,
+    "sourceY" : 506136.1724,
+    "destinationX" : 186096.205,
+    "destinationY" : 506464.288,
+    "euclideanM" : 1146.80692060442
+  }, {
+    "sourceX" : 184917.08,
+    "sourceY" : 506430.54,
+    "destinationX" : 186310.407,
+    "destinationY" : 506653.549,
+    "euclideanM" : 1411.0609990393975
+  }, {
+    "sourceX" : 186645.9592,
+    "sourceY" : 506591.8022,
+    "destinationX" : 186276.2079,
+    "destinationY" : 506371.2251,
+    "euclideanM" : 430.54649098105585
+  }, {
+    "sourceX" : 187905.732,
+    "sourceY" : 506307.775,
+    "destinationX" : 187426.2313,
+    "destinationY" : 506784.0,
+    "euclideanM" : 675.8040928593463
+  }, {
+    "sourceX" : 186333.251,
+    "sourceY" : 506397.7933,
+    "destinationX" : 186431.6436,
+    "destinationY" : 506450.4982,
+    "euclideanM" : 111.61948852583595
+  }, {
+    "sourceX" : 186643.137,
+    "sourceY" : 506437.3194,
+    "destinationX" : 185906.212,
+    "destinationY" : 506720.7551,
+    "euclideanM" : 789.5531974854451
+  }, {
+    "sourceX" : 186651.3927,
+    "sourceY" : 506452.4946,
+    "destinationX" : 186721.5623,
+    "destinationY" : 506301.5428,
+    "euclideanM" : 166.46386601119568
+  }, {
+    "sourceX" : 186465.997,
+    "sourceY" : 506741.077,
+    "destinationX" : 187569.193,
+    "destinationY" : 506010.367,
+    "euclideanM" : 1323.2454490818918
+  }, {
+    "sourceX" : 187399.6697,
+    "sourceY" : 506352.5208,
+    "destinationX" : 185210.4837,
+    "destinationY" : 506569.0335,
+    "euclideanM" : 2199.866607741761
+  }, {
+    "sourceX" : 186654.1605,
+    "sourceY" : 506447.9968,
+    "destinationX" : 186467.7184,
+    "destinationY" : 506452.8659,
+    "euclideanM" : 186.50566958463807
+  }, {
+    "sourceX" : 187386.9697,
+    "sourceY" : 506193.0899,
+    "destinationX" : 186631.5461,
+    "destinationY" : 506442.036,
+    "euclideanM" : 795.3860547822927
+  }, {
+    "sourceX" : 186659.6806,
+    "sourceY" : 506461.667,
+    "destinationX" : 185909.459,
+    "destinationY" : 506383.856,
+    "euclideanM" : 754.2459816449424
+  }, {
+    "sourceX" : 186454.0901,
+    "sourceY" : 506469.1234,
+    "destinationX" : 187007.597,
+    "destinationY" : 506141.753,
+    "euclideanM" : 643.0717433877419
+  }, {
+    "sourceX" : 184911.5343,
+    "sourceY" : 506221.1398,
+    "destinationX" : 186288.228,
+    "destinationY" : 506694.715,
+    "euclideanM" : 1455.8705346543557
+  }, {
+    "sourceX" : 187877.873,
+    "sourceY" : 506203.787,
+    "destinationX" : 186419.1688,
+    "destinationY" : 506478.913,
+    "euclideanM" : 1484.4232075030257
+  }, {
+    "sourceX" : 187237.6083,
+    "sourceY" : 506179.9598,
+    "destinationX" : 186652.928,
+    "destinationY" : 506439.951,
+    "euclideanM" : 639.8800491385076
+  }, {
+    "sourceX" : 187981.4662,
+    "sourceY" : 506338.4707,
+    "destinationX" : 187234.0159,
+    "destinationY" : 506150.432,
+    "euclideanM" : 770.7402309908234
+  }, {
+    "sourceX" : 187029.253,
+    "sourceY" : 506141.433,
+    "destinationX" : 186999.276,
+    "destinationY" : 506583.027,
+    "euclideanM" : 442.6103041784995
+  }, {
+    "sourceX" : 185374.5495,
+    "sourceY" : 505801.0,
+    "destinationX" : 186636.6253,
+    "destinationY" : 506582.8994,
+    "euclideanM" : 1484.6555144766894
+  }, {
+    "sourceX" : 186645.99,
+    "sourceY" : 506591.807,
+    "destinationX" : 186632.432,
+    "destinationY" : 506441.579,
+    "euclideanM" : 150.83856054730526
+  }, {
+    "sourceX" : 187170.4042,
+    "sourceY" : 506167.6608,
+    "destinationX" : 186098.328,
+    "destinationY" : 506562.5166,
+    "euclideanM" : 1142.4790945133348
+  }, {
+    "sourceX" : 185162.7245,
+    "sourceY" : 506307.8258,
+    "destinationX" : 185935.4758,
+    "destinationY" : 506676.3146,
+    "euclideanM" : 856.1124735553644
+  }, {
+    "sourceX" : 187337.2636,
+    "sourceY" : 506164.6477,
+    "destinationX" : 187037.114,
+    "destinationY" : 506524.267,
+    "euclideanM" : 468.41842759723613
+  }, {
+    "sourceX" : 186688.9098,
+    "sourceY" : 506344.3177,
+    "destinationX" : 187155.2517,
+    "destinationY" : 506178.2286,
+    "euclideanM" : 495.03571268589616
+  }, {
+    "sourceX" : 187208.9171,
+    "sourceY" : 506090.6912,
+    "destinationX" : 186282.5211,
+    "destinationY" : 506368.0859,
+    "euclideanM" : 967.0353501315519
+  }, {
+    "sourceX" : 187196.1394,
+    "sourceY" : 506136.822,
+    "destinationX" : 186380.618,
+    "destinationY" : 506638.939,
+    "euclideanM" : 957.7038349860483
+  }, {
+    "sourceX" : 186095.9407,
+    "sourceY" : 506563.6611,
+    "destinationX" : 186246.597,
+    "destinationY" : 506570.236,
+    "euclideanM" : 150.79970172284837
+  }, {
+    "sourceX" : 186222.325,
+    "sourceY" : 506432.035,
+    "destinationX" : 186608.8499,
+    "destinationY" : 506434.759,
+    "euclideanM" : 386.5344984551858
+  }, {
+    "sourceX" : 186651.9108,
+    "sourceY" : 506387.8797,
+    "destinationX" : 185684.0105,
+    "destinationY" : 506514.7814,
+    "euclideanM" : 976.1839131039771
+  }, {
+    "sourceX" : 186643.611,
+    "sourceY" : 506434.073,
+    "destinationX" : 186743.971,
+    "destinationY" : 506059.199,
+    "euclideanM" : 388.0755667082915
+  }, {
+    "sourceX" : 186432.6782,
+    "sourceY" : 506485.8859,
+    "destinationX" : 186099.294,
+    "destinationY" : 506416.692,
+    "euclideanM" : 340.4890902904997
+  }, {
+    "sourceX" : 185012.4794,
+    "sourceY" : 506584.0564,
+    "destinationX" : 186392.8835,
+    "destinationY" : 506461.9205,
+    "euclideanM" : 1385.7967590399314
+  }, {
+    "sourceX" : 187572.1224,
+    "sourceY" : 506028.9045,
+    "destinationX" : 186650.686,
+    "destinationY" : 506431.86,
+    "euclideanM" : 1005.6928826561349
+  }, {
+    "sourceX" : 186649.6306,
+    "sourceY" : 506388.0536,
+    "destinationX" : 186650.2461,
+    "destinationY" : 506410.0256,
+    "euclideanM" : 21.98061928723508
+  }, {
+    "sourceX" : 186545.0659,
+    "sourceY" : 506579.0169,
+    "destinationX" : 187328.0371,
+    "destinationY" : 505930.8458,
+    "euclideanM" : 1016.4495437082064
+  }, {
+    "sourceX" : 186674.1855,
+    "sourceY" : 506455.7384,
+    "destinationX" : 187699.4778,
+    "destinationY" : 506100.4384,
+    "euclideanM" : 1085.109391001333
+  }, {
+    "sourceX" : 185709.329,
+    "sourceY" : 506512.109,
+    "destinationX" : 186331.651,
+    "destinationY" : 506433.09,
+    "euclideanM" : 627.3186383689024
+  }, {
+    "sourceX" : 186396.2097,
+    "sourceY" : 506451.5929,
+    "destinationX" : 187282.2622,
+    "destinationY" : 505834.6622,
+    "euclideanM" : 1079.6724139102027
+  }, {
+    "sourceX" : 186428.0665,
+    "sourceY" : 506448.0135,
+    "destinationX" : 186692.2972,
+    "destinationY" : 506325.8005,
+    "euclideanM" : 291.1251967650602
+  }, {
+    "sourceX" : 186933.2485,
+    "sourceY" : 506557.7673,
+    "destinationX" : 185135.8021,
+    "destinationY" : 506374.2102,
+    "euclideanM" : 1806.7946119670971
+  }, {
+    "sourceX" : 186098.967,
+    "sourceY" : 506562.348,
+    "destinationX" : 185651.303,
+    "destinationY" : 506519.156,
+    "euclideanM" : 449.7428217992914
+  }, {
+    "sourceX" : 186833.9199,
+    "sourceY" : 506596.1744,
+    "destinationX" : 186335.801,
+    "destinationY" : 506197.828,
+    "euclideanM" : 637.8105462676217
+  }, {
+    "sourceX" : 186542.8082,
+    "sourceY" : 506447.8481,
+    "destinationX" : 186452.4848,
+    "destinationY" : 506784.0,
+    "euclideanM" : 348.0753028601239
+  }, {
+    "sourceX" : 185218.836,
+    "sourceY" : 506567.881,
+    "destinationX" : 185208.1125,
+    "destinationY" : 506265.6199,
+    "euclideanM" : 302.45126223155773
+  }, {
+    "sourceX" : 185405.7954,
+    "sourceY" : 506547.8478,
+    "destinationX" : 187371.857,
+    "destinationY" : 505967.7735,
+    "euclideanM" : 2049.84985023659
+  }, {
+    "sourceX" : 186630.8882,
+    "sourceY" : 506459.9351,
+    "destinationX" : 187057.342,
+    "destinationY" : 505950.783,
+    "euclideanM" : 664.1526213671611
+  }, {
+    "sourceX" : 185172.5926,
+    "sourceY" : 506402.34,
+    "destinationX" : 185928.148,
+    "destinationY" : 506675.124,
+    "euclideanM" : 803.2901550032379
+  }, {
+    "sourceX" : 187367.8775,
+    "sourceY" : 506640.6184,
+    "destinationX" : 187382.8988,
+    "destinationY" : 506547.0911,
+    "euclideanM" : 94.72589560923622
+  }, {
+    "sourceX" : 186006.8496,
+    "sourceY" : 506662.0397,
+    "destinationX" : 187160.971,
+    "destinationY" : 505849.566,
+    "euclideanM" : 1411.4211700019628
+  }, {
+    "sourceX" : 186665.7612,
+    "sourceY" : 506163.3199,
+    "destinationX" : 187350.248,
+    "destinationY" : 506259.07,
+    "euclideanM" : 691.1514023889623
+  }, {
+    "sourceX" : 187088.651,
+    "sourceY" : 506375.68,
+    "destinationX" : 187285.3246,
+    "destinationY" : 505811.772,
+    "euclideanM" : 597.220844747525
+  }, {
+    "sourceX" : 186607.5165,
+    "sourceY" : 506640.1976,
+    "destinationX" : 186674.58,
+    "destinationY" : 506067.33,
+    "euclideanM" : 576.7796807811507
+  }, {
+    "sourceX" : 186997.34,
+    "sourceY" : 506748.242,
+    "destinationX" : 186285.8241,
+    "destinationY" : 506426.6438,
+    "euclideanM" : 780.8202598524533
+  }, {
+    "sourceX" : 186188.7279,
+    "sourceY" : 506370.3863,
+    "destinationX" : 185184.5574,
+    "destinationY" : 506572.1362,
+    "euclideanM" : 1024.2369917261692
+  }, {
+    "sourceX" : 186193.0661,
+    "sourceY" : 506365.9931,
+    "destinationX" : 187513.8219,
+    "destinationY" : 506422.5391,
+    "euclideanM" : 1321.9657080838645
+  }, {
+    "sourceX" : 186085.068,
+    "sourceY" : 506615.947,
+    "destinationX" : 186443.218,
+    "destinationY" : 506509.31,
+    "euclideanM" : 373.68820193978996
+  }, {
+    "sourceX" : 185685.5085,
+    "sourceY" : 506462.1122,
+    "destinationX" : 187368.305,
+    "destinationY" : 506640.7433,
+    "euclideanM" : 1692.2509064259498
+  }, {
+    "sourceX" : 187281.1597,
+    "sourceY" : 505834.7834,
+    "destinationX" : 186689.6737,
+    "destinationY" : 506340.6014,
+    "euclideanM" : 778.2721486215092
+  }, {
+    "sourceX" : 187803.374,
+    "sourceY" : 506736.873,
+    "destinationX" : 185001.4442,
+    "destinationY" : 506618.3011,
+    "euclideanM" : 2804.437537118224
+  }, {
+    "sourceX" : 187290.1895,
+    "sourceY" : 505898.4223,
+    "destinationX" : 187562.5481,
+    "destinationY" : 506784.0,
+    "euclideanM" : 926.513394253583
+  }, {
+    "sourceX" : 186380.101,
+    "sourceY" : 506711.256,
+    "destinationX" : 187105.476,
+    "destinationY" : 505843.86,
+    "euclideanM" : 1130.7275142318833
+  }, {
+    "sourceX" : 186682.674,
+    "sourceY" : 506611.637,
+    "destinationX" : 187239.7486,
+    "destinationY" : 506179.4259,
+    "euclideanM" : 705.0805237193655
+  }, {
+    "sourceX" : 187036.942,
+    "sourceY" : 506778.188,
+    "destinationX" : 188225.941,
+    "destinationY" : 506634.117,
+    "euclideanM" : 1197.6957355864447
+  }, {
+    "sourceX" : 188329.0,
+    "sourceY" : 506355.4504,
+    "destinationX" : 185681.5392,
+    "destinationY" : 506514.3257,
+    "euclideanM" : 2652.2236045414306
+  }, {
+    "sourceX" : 187384.0489,
+    "sourceY" : 506546.1743,
+    "destinationX" : 186569.8029,
+    "destinationY" : 506492.4876,
+    "euclideanM" : 816.0139767631846
+  }, {
+    "sourceX" : 186664.6381,
+    "sourceY" : 506482.6976,
+    "destinationX" : 187164.8929,
+    "destinationY" : 506170.946,
+    "euclideanM" : 589.4437420361728
+  }, {
+    "sourceX" : 186258.461,
+    "sourceY" : 506538.635,
+    "destinationX" : 186732.8782,
+    "destinationY" : 506014.6498,
+    "euclideanM" : 706.8466378747738
+  }, {
+    "sourceX" : 186692.2972,
+    "sourceY" : 506325.8005,
+    "destinationX" : 187420.179,
+    "destinationY" : 506707.848,
+    "euclideanM" : 822.0536521587162
+  }, {
+    "sourceX" : 187147.4426,
+    "sourceY" : 506191.3626,
+    "destinationX" : 186657.2312,
+    "destinationY" : 506440.0379,
+    "euclideanM" : 549.6786529601195
+  }, {
+    "sourceX" : 186237.956,
+    "sourceY" : 506549.401,
+    "destinationX" : 186631.8011,
+    "destinationY" : 506400.0446,
+    "euclideanM" : 421.2140750437615
+  }, {
+    "sourceX" : 186713.1456,
+    "sourceY" : 506196.7233,
+    "destinationX" : 186212.3144,
+    "destinationY" : 506452.3354,
+    "euclideanM" : 562.2894597623366
+  }, {
+    "sourceX" : 186636.4803,
+    "sourceY" : 506582.8231,
+    "destinationX" : 187361.308,
+    "destinationY" : 506330.831,
+    "euclideanM" : 767.3820516207549
+  }, {
+    "sourceX" : 186049.627,
+    "sourceY" : 506469.096,
+    "destinationX" : 186234.376,
+    "destinationY" : 506334.258,
+    "euclideanM" : 228.72140093355034
+  }, {
+    "sourceX" : 187734.6882,
+    "sourceY" : 505801.0,
+    "destinationX" : 187479.4313,
+    "destinationY" : 506784.0,
+    "euclideanM" : 1015.600849250144
+  }, {
+    "sourceX" : 186758.2919,
+    "sourceY" : 506508.0423,
+    "destinationX" : 187826.144,
+    "destinationY" : 506600.452,
+    "euclideanM" : 1071.8431135798187
+  }, {
+    "sourceX" : 187891.526,
+    "sourceY" : 506314.2,
+    "destinationX" : 186569.208,
+    "destinationY" : 506489.261,
+    "euclideanM" : 1333.8557818763593
+  }, {
+    "sourceX" : 186698.701,
+    "sourceY" : 506454.487,
+    "destinationX" : 187350.0983,
+    "destinationY" : 506505.5054,
+    "euclideanM" : 653.3921637009928
+  }, {
+    "sourceX" : 186700.4394,
+    "sourceY" : 506452.8537,
+    "destinationX" : 186667.6787,
+    "destinationY" : 506436.4998,
+    "euclideanM" : 36.61575493828398
+  }, {
+    "sourceX" : 186536.7105,
+    "sourceY" : 506447.0368,
+    "destinationX" : 186952.496,
+    "destinationY" : 506237.384,
+    "euclideanM" : 465.65210034757166
+  }, {
+    "sourceX" : 185095.33,
+    "sourceY" : 506040.72,
+    "destinationX" : 187394.7371,
+    "destinationY" : 506126.4512,
+    "euclideanM" : 2301.0047479707446
+  }, {
+    "sourceX" : 187056.364,
+    "sourceY" : 506353.301,
+    "destinationX" : 187159.218,
+    "destinationY" : 505834.721,
+    "euclideanM" : 528.6815314685722
+  }, {
+    "sourceX" : 187777.3702,
+    "sourceY" : 506142.5742,
+    "destinationX" : 184920.847,
+    "destinationY" : 506531.276,
+    "euclideanM" : 2882.848223799076
+  }, {
+    "sourceX" : 187969.7265,
+    "sourceY" : 506341.7686,
+    "destinationX" : 186627.8639,
+    "destinationY" : 506459.6685,
+    "euclideanM" : 1347.0321539216336
+  }, {
+    "sourceX" : 186550.921,
+    "sourceY" : 506784.0,
+    "destinationX" : 186672.499,
+    "destinationY" : 506438.532,
+    "euclideanM" : 366.2367391565155
+  }, {
+    "sourceX" : 187882.257,
+    "sourceY" : 506117.856,
+    "destinationX" : 186970.924,
+    "destinationY" : 506724.079,
+    "euclideanM" : 1094.5474693306005
+  }, {
+    "sourceX" : 187013.9746,
+    "sourceY" : 506586.0306,
+    "destinationX" : 186547.5237,
+    "destinationY" : 506579.5523,
+    "euclideanM" : 466.4958847425094
+  }, {
+    "sourceX" : 186489.434,
+    "sourceY" : 506695.988,
+    "destinationX" : 186483.934,
+    "destinationY" : 506710.879,
+    "euclideanM" : 15.874252139867789
+  }, {
+    "sourceX" : 185960.2832,
+    "sourceY" : 506645.4362,
+    "destinationX" : 187383.6199,
+    "destinationY" : 506545.9162,
+    "euclideanM" : 1426.811687633253
+  }, {
+    "sourceX" : 185061.99,
+    "sourceY" : 506580.58,
+    "destinationX" : 187165.9799,
+    "destinationY" : 506169.9013,
+    "euclideanM" : 2143.6955226747464
+  }, {
+    "sourceX" : 186285.5699,
+    "sourceY" : 506377.9034,
+    "destinationX" : 186650.6898,
+    "destinationY" : 506476.9997,
+    "euclideanM" : 378.3287169244337
+  }, {
+    "sourceX" : 185700.4367,
+    "sourceY" : 506511.9205,
+    "destinationX" : 186388.513,
+    "destinationY" : 506440.189,
+    "euclideanM" : 691.8051768481934
+  }, {
+    "sourceX" : 185910.006,
+    "sourceY" : 506715.618,
+    "destinationX" : 186699.175,
+    "destinationY" : 506451.568,
+    "euclideanM" : 832.1719251819212
+  }, {
+    "sourceX" : 186938.032,
+    "sourceY" : 506572.668,
+    "destinationX" : 186676.086,
+    "destinationY" : 506442.795,
+    "euclideanM" : 292.37425167925375
+  }, {
+    "sourceX" : 187282.1412,
+    "sourceY" : 505834.6865,
+    "destinationX" : 186725.343,
+    "destinationY" : 506080.601,
+    "euclideanM" : 608.6856141174343
+  }, {
+    "sourceX" : 186700.348,
+    "sourceY" : 506440.284,
+    "destinationX" : 186916.287,
+    "destinationY" : 506581.6783,
+    "euclideanM" : 258.1123782260509
+  }, {
+    "sourceX" : 188228.0926,
+    "sourceY" : 506093.6776,
+    "destinationX" : 187830.5159,
+    "destinationY" : 506663.2463,
+    "euclideanM" : 694.604733933327
+  }, {
+    "sourceX" : 187547.722,
+    "sourceY" : 505861.636,
+    "destinationX" : 186685.9463,
+    "destinationY" : 506468.3792,
+    "euclideanM" : 1053.942440485608
+  }, {
+    "sourceX" : 186138.773,
+    "sourceY" : 506562.614,
+    "destinationX" : 186687.8838,
+    "destinationY" : 506490.4219,
+    "euclideanM" : 553.8360497286849
+  }, {
+    "sourceX" : 186934.4374,
+    "sourceY" : 506532.8192,
+    "destinationX" : 185198.274,
+    "destinationY" : 506784.0,
+    "euclideanM" : 1754.2391928662844
+  }, {
+    "sourceX" : 186100.665,
+    "sourceY" : 506661.99,
+    "destinationX" : 185993.665,
+    "destinationY" : 506655.168,
+    "euclideanM" : 107.21725460017993
+  }, {
+    "sourceX" : 185614.7557,
+    "sourceY" : 506522.5418,
+    "destinationX" : 187352.1111,
+    "destinationY" : 506525.241,
+    "euclideanM" : 1737.35749677198
+  }, {
+    "sourceX" : 187289.392,
+    "sourceY" : 506024.174,
+    "destinationX" : 186723.994,
+    "destinationY" : 506103.431,
+    "euclideanM" : 570.9260639110655
+  }, {
+    "sourceX" : 187018.0631,
+    "sourceY" : 506489.3316,
+    "destinationX" : 186290.898,
+    "destinationY" : 506645.131,
+    "euclideanM" : 743.6682968221749
+  }, {
+    "sourceX" : 184911.0,
+    "sourceY" : 506710.4745,
+    "destinationX" : 186649.927,
+    "destinationY" : 506394.6371,
+    "euclideanM" : 1767.3766928891412
+  }, {
+    "sourceX" : 186949.1287,
+    "sourceY" : 506227.4539,
+    "destinationX" : 186746.371,
+    "destinationY" : 506011.967,
+    "euclideanM" : 295.88053160169676
+  }, {
+    "sourceX" : 185205.6473,
+    "sourceY" : 506562.983,
+    "destinationX" : 187009.142,
+    "destinationY" : 506526.908,
+    "euclideanM" : 1803.8554649841053
+  }, {
+    "sourceX" : 186163.5947,
+    "sourceY" : 506431.7992,
+    "destinationX" : 186659.3931,
+    "destinationY" : 506457.5543,
+    "euclideanM" : 496.4668957932343
+  }, {
+    "sourceX" : 185943.2731,
+    "sourceY" : 506681.5569,
+    "destinationX" : 186642.8733,
+    "destinationY" : 506634.9176,
+    "euclideanM" : 701.1530960814158
+  }, {
+    "sourceX" : 187068.862,
+    "sourceY" : 506144.882,
+    "destinationX" : 186659.7821,
+    "destinationY" : 506437.9682,
+    "euclideanM" : 503.2354172894106
+  }, {
+    "sourceX" : 187723.525,
+    "sourceY" : 506746.69,
+    "destinationX" : 187135.6576,
+    "destinationY" : 506538.7539,
+    "euclideanM" : 623.5587395474084
+  }, {
+    "sourceX" : 185996.2671,
+    "sourceY" : 506652.7515,
+    "destinationX" : 186718.3198,
+    "destinationY" : 506161.0043,
+    "euclideanM" : 873.5991130290662
+  }, {
+    "sourceX" : 184999.6259,
+    "sourceY" : 506134.953,
+    "destinationX" : 187045.6643,
+    "destinationY" : 506576.2606,
+    "euclideanM" : 2093.089948399801
+  }, {
+    "sourceX" : 186286.1013,
+    "sourceY" : 506379.2596,
+    "destinationX" : 187123.228,
+    "destinationY" : 506126.384,
+    "euclideanM" : 874.4868100367346
+  }, {
+    "sourceX" : 185983.8378,
+    "sourceY" : 506646.2581,
+    "destinationX" : 185587.129,
+    "destinationY" : 506514.996,
+    "euclideanM" : 417.8607553885213
+  }, {
+    "sourceX" : 187669.2084,
+    "sourceY" : 506081.6041,
+    "destinationX" : 186647.7627,
+    "destinationY" : 506394.7444,
+    "euclideanM" : 1068.3670556192849
+  }, {
+    "sourceX" : 186688.138,
+    "sourceY" : 506347.878,
+    "destinationX" : 186654.3985,
+    "destinationY" : 506445.5454,
+    "euclideanM" : 103.33089994287849
+  }, {
+    "sourceX" : 187113.592,
+    "sourceY" : 506198.11,
+    "destinationX" : 186482.717,
+    "destinationY" : 506623.71,
+    "euclideanM" : 761.011580480238
+  }, {
+    "sourceX" : 186662.8276,
+    "sourceY" : 506459.0708,
+    "destinationX" : 186540.0574,
+    "destinationY" : 506447.4217,
+    "euclideanM" : 123.32162640368196
+  }, {
+    "sourceX" : 186657.559,
+    "sourceY" : 506456.069,
+    "destinationX" : 186104.525,
+    "destinationY" : 506626.473,
+    "euclideanM" : 578.6917386415751
+  }, {
+    "sourceX" : 187155.7127,
+    "sourceY" : 506177.7726,
+    "destinationX" : 184927.402,
+    "destinationY" : 506176.441,
+    "euclideanM" : 2228.3110978705504
+  }, {
+    "sourceX" : 187448.4054,
+    "sourceY" : 506727.7427,
+    "destinationX" : 186075.4227,
+    "destinationY" : 506525.1518,
+    "euclideanM" : 1387.8488992905839
+  }, {
+    "sourceX" : 186654.1714,
+    "sourceY" : 506448.4125,
+    "destinationX" : 186403.4617,
+    "destinationY" : 506472.7619,
+    "euclideanM" : 251.88935458736458
+  }, {
+    "sourceX" : 187386.0,
+    "sourceY" : 506190.5814,
+    "destinationX" : 186611.361,
+    "destinationY" : 506547.868,
+    "euclideanM" : 853.0646486993512
+  }, {
+    "sourceX" : 186654.2998,
+    "sourceY" : 506387.8276,
+    "destinationX" : 186442.4709,
+    "destinationY" : 506449.5136,
+    "euclideanM" : 220.62784382579144
+  }, {
+    "sourceX" : 186671.3269,
+    "sourceY" : 506178.7847,
+    "destinationX" : 188329.0,
+    "destinationY" : 506699.5557,
+    "euclideanM" : 1737.5507304549892
+  }, {
+    "sourceX" : 186639.1756,
+    "sourceY" : 506582.8827,
+    "destinationX" : 186730.905,
+    "destinationY" : 506162.633,
+    "euclideanM" : 430.1442701867467
+  }, {
+    "sourceX" : 187739.3179,
+    "sourceY" : 505801.0,
+    "destinationX" : 186660.3955,
+    "destinationY" : 506437.6263,
+    "euclideanM" : 1252.7436254371498
+  }, {
+    "sourceX" : 187074.522,
+    "sourceY" : 506559.472,
+    "destinationX" : 186955.113,
+    "destinationY" : 506768.132,
+    "euclideanM" : 240.41111638396788
+  }, {
+    "sourceX" : 187259.1434,
+    "sourceY" : 506200.11,
+    "destinationX" : 187072.4153,
+    "destinationY" : 506531.6737,
+    "euclideanM" : 380.52840956662095
+  }, {
+    "sourceX" : 186651.4766,
+    "sourceY" : 506443.0171,
+    "destinationX" : 185188.3956,
+    "destinationY" : 506408.7129,
+    "euclideanM" : 1463.4831022935173
+  }, {
+    "sourceX" : 186764.0817,
+    "sourceY" : 505847.792,
+    "destinationX" : 186532.2644,
+    "destinationY" : 506543.5462,
+    "euclideanM" : 733.3574622221382
+  }, {
+    "sourceX" : 185100.052,
+    "sourceY" : 506582.195,
+    "destinationX" : 186639.1131,
+    "destinationY" : 506582.9155,
+    "euclideanM" : 1539.061268648339
+  }, {
+    "sourceX" : 186673.4029,
+    "sourceY" : 506439.2608,
+    "destinationX" : 186440.915,
+    "destinationY" : 506271.192,
+    "euclideanM" : 286.8758358242162
+  }, {
+    "sourceX" : 185966.3281,
+    "sourceY" : 506449.8084,
+    "destinationX" : 188171.049,
+    "destinationY" : 506377.9505,
+    "euclideanM" : 2205.891612180698
+  }, {
+    "sourceX" : 186922.5106,
+    "sourceY" : 506545.5719,
+    "destinationX" : 185210.1004,
+    "destinationY" : 505801.0,
+    "euclideanM" : 1867.2803772689483
+  }, {
+    "sourceX" : 187293.5789,
+    "sourceY" : 505904.0147,
+    "destinationX" : 184919.2692,
+    "destinationY" : 506550.8464,
+    "euclideanM" : 2460.8408724740566
+  }, {
+    "sourceX" : 186397.087,
+    "sourceY" : 506731.76,
+    "destinationX" : 186758.604,
+    "destinationY" : 506355.433,
+    "euclideanM" : 521.8395847556865
+  }, {
+    "sourceX" : 186726.3004,
+    "sourceY" : 506050.9989,
+    "destinationX" : 186320.575,
+    "destinationY" : 506692.449,
+    "euclideanM" : 758.9936304048853
+  }, {
+    "sourceX" : 186632.3414,
+    "sourceY" : 506368.0272,
+    "destinationX" : 186774.926,
+    "destinationY" : 506585.731,
+    "euclideanM" : 260.24087436759083
+  }, {
+    "sourceX" : 188329.0,
+    "sourceY" : 505934.9648,
+    "destinationX" : 186059.83,
+    "destinationY" : 506462.41,
+    "euclideanM" : 2329.6632649168537
+  }, {
+    "sourceX" : 187962.4914,
+    "sourceY" : 506364.614,
+    "destinationX" : 187918.861,
+    "destinationY" : 505979.45,
+    "euclideanM" : 387.62729354387784
+  }, {
+    "sourceX" : 185150.88,
+    "sourceY" : 506356.21,
+    "destinationX" : 186353.175,
+    "destinationY" : 506327.572,
+    "euclideanM" : 1202.636022273141
+  }, {
+    "sourceX" : 186923.514,
+    "sourceY" : 506399.012,
+    "destinationX" : 186411.4667,
+    "destinationY" : 506475.6003,
+    "euclideanM" : 517.7433776825989
+  }, {
+    "sourceX" : 186455.5257,
+    "sourceY" : 506532.3528,
+    "destinationX" : 186419.229,
+    "destinationY" : 506478.51,
+    "euclideanM" : 64.93456354460795
+  }, {
+    "sourceX" : 186699.6644,
+    "sourceY" : 506451.7265,
+    "destinationX" : 184999.103,
+    "destinationY" : 506135.5522,
+    "euclideanM" : 1729.7038079250674
+  }, {
+    "sourceX" : 187405.8388,
+    "sourceY" : 506780.8058,
+    "destinationX" : 186272.5218,
+    "destinationY" : 506613.0852,
+    "euclideanM" : 1145.660343275171
+  }, {
+    "sourceX" : 187165.5268,
+    "sourceY" : 506170.3039,
+    "destinationX" : 186426.596,
+    "destinationY" : 506492.997,
+    "euclideanM" : 806.3185251352202
+  }, {
+    "sourceX" : 186644.988,
+    "sourceY" : 506430.15,
+    "destinationX" : 186671.4032,
+    "destinationY" : 506437.8235,
+    "euclideanM" : 27.50718802947724
+  }, {
+    "sourceX" : 187094.619,
+    "sourceY" : 506610.16,
+    "destinationX" : 186360.303,
+    "destinationY" : 506520.59,
+    "euclideanM" : 739.7585908632481
+  }, {
+    "sourceX" : 186192.509,
+    "sourceY" : 506713.701,
+    "destinationX" : 187006.6461,
+    "destinationY" : 506496.9506,
+    "euclideanM" : 842.496263194451
+  }, {
+    "sourceX" : 186385.4491,
+    "sourceY" : 506456.6962,
+    "destinationX" : 186044.854,
+    "destinationY" : 506466.819,
+    "euclideanM" : 340.74549626349324
+  }, {
+    "sourceX" : 186470.692,
+    "sourceY" : 506747.485,
+    "destinationX" : 187057.6153,
+    "destinationY" : 506207.2802,
+    "euclideanM" : 797.6842646222448
+  }, {
+    "sourceX" : 186296.1957,
+    "sourceY" : 506413.1796,
+    "destinationX" : 185228.8051,
+    "destinationY" : 506255.2693,
+    "euclideanM" : 1079.0080425161227
+  }, {
+    "sourceX" : 186632.0287,
+    "sourceY" : 506444.4233,
+    "destinationX" : 186706.0177,
+    "destinationY" : 506286.872,
+    "euclideanM" : 174.05971461744386
+  }, {
+    "sourceX" : 186340.223,
+    "sourceY" : 506696.767,
+    "destinationX" : 185076.8192,
+    "destinationY" : 506441.7705,
+    "euclideanM" : 1288.8802802691546
+  }, {
+    "sourceX" : 186479.3077,
+    "sourceY" : 506684.3414,
+    "destinationX" : 187290.8258,
+    "destinationY" : 506127.9953,
+    "euclideanM" : 983.9118911837382
+  }, {
+    "sourceX" : 185170.9554,
+    "sourceY" : 506401.4236,
+    "destinationX" : 188237.237,
+    "destinationY" : 506645.336,
+    "euclideanM" : 3075.9675078537903
+  }, {
+    "sourceX" : 187050.561,
+    "sourceY" : 506053.465,
+    "destinationX" : 185003.086,
+    "destinationY" : 506618.998,
+    "euclideanM" : 2124.1425210455864
+  }, {
+    "sourceX" : 186278.562,
+    "sourceY" : 506535.077,
+    "destinationX" : 187588.527,
+    "destinationY" : 505938.663,
+    "euclideanM" : 1439.346365758075
+  }, {
+    "sourceX" : 186653.1388,
+    "sourceY" : 506456.1439,
+    "destinationX" : 184967.599,
+    "destinationY" : 506625.329,
+    "euclideanM" : 1694.0094496330432
+  }, {
+    "sourceX" : 186447.8543,
+    "sourceY" : 506513.3402,
+    "destinationX" : 185307.0829,
+    "destinationY" : 506421.9217,
+    "euclideanM" : 1144.4285601120762
+  }, {
+    "sourceX" : 188202.234,
+    "sourceY" : 506727.255,
+    "destinationX" : 185933.65,
+    "destinationY" : 506606.05,
+    "euclideanM" : 2271.819538845684
+  }, {
+    "sourceX" : 186866.729,
+    "sourceY" : 506580.508,
+    "destinationX" : 188080.935,
+    "destinationY" : 506446.592,
+    "euclideanM" : 1221.5685431002246
+  }, {
+    "sourceX" : 187237.4747,
+    "sourceY" : 506092.802,
+    "destinationX" : 187388.4953,
+    "destinationY" : 506544.664,
+    "euclideanM" : 476.43099045751995
+  }, {
+    "sourceX" : 186467.8797,
+    "sourceY" : 506400.6546,
+    "destinationX" : 187955.7418,
+    "destinationY" : 506332.0493,
+    "euclideanM" : 1489.4429548675218
+  }, {
+    "sourceX" : 186303.513,
+    "sourceY" : 506265.767,
+    "destinationX" : 187157.2656,
+    "destinationY" : 506176.4156,
+    "euclideanM" : 858.4155023581118
+  }, {
+    "sourceX" : 187330.9894,
+    "sourceY" : 506153.3622,
+    "destinationX" : 187013.05,
+    "destinationY" : 506470.656,
+    "euclideanM" : 449.17793533390443
+  }, {
+    "sourceX" : 187504.8715,
+    "sourceY" : 505981.428,
+    "destinationX" : 185198.2738,
+    "destinationY" : 506784.0,
+    "euclideanM" : 2442.235607968512
+  }, {
+    "sourceX" : 186533.7549,
+    "sourceY" : 506661.6056,
+    "destinationX" : 187468.597,
+    "destinationY" : 506646.531,
+    "euclideanM" : 934.9636332486876
+  }, {
+    "sourceX" : 187857.738,
+    "sourceY" : 506485.389,
+    "destinationX" : 187434.914,
+    "destinationY" : 506743.137,
+    "euclideanM" : 495.19104038744473
+  }, {
+    "sourceX" : 186744.0634,
+    "sourceY" : 506054.4743,
+    "destinationX" : 185040.3367,
+    "destinationY" : 506784.0,
+    "euclideanM" : 1853.3462750531469
+  }, {
+    "sourceX" : 186551.0956,
+    "sourceY" : 506578.8312,
+    "destinationX" : 185570.748,
+    "destinationY" : 506472.256,
+    "euclideanM" : 986.1235673488494
+  }, {
+    "sourceX" : 186699.305,
+    "sourceY" : 506436.171,
+    "destinationX" : 186724.7479,
+    "destinationY" : 506091.7378,
+    "euclideanM" : 345.3716410225792
+  }, {
+    "sourceX" : 186429.4764,
+    "sourceY" : 506479.1866,
+    "destinationX" : 185305.2521,
+    "destinationY" : 506423.5405,
+    "euclideanM" : 1125.6006241805774
+  }, {
+    "sourceX" : 186429.6676,
+    "sourceY" : 506479.9004,
+    "destinationX" : 186193.0517,
+    "destinationY" : 506365.996,
+    "euclideanM" : 262.6048294913065
+  }, {
+    "sourceX" : 184911.0,
+    "sourceY" : 506615.8979,
+    "destinationX" : 187047.51,
+    "destinationY" : 506532.242,
+    "euclideanM" : 2138.147162780159
+  }, {
+    "sourceX" : 185040.3367,
+    "sourceY" : 506784.0,
+    "destinationX" : 185954.7717,
+    "destinationY" : 506647.2636,
+    "euclideanM" : 924.601650609577
+  }, {
+    "sourceX" : 187222.0046,
+    "sourceY" : 506172.5785,
+    "destinationX" : 185583.191,
+    "destinationY" : 506520.758,
+    "euclideanM" : 1675.392186852132
+  }, {
+    "sourceX" : 186638.1784,
+    "sourceY" : 506390.656,
+    "destinationX" : 186253.493,
+    "destinationY" : 506480.668,
+    "euclideanM" : 395.0759637299777
+  }, {
+    "sourceX" : 186214.8538,
+    "sourceY" : 506430.4239,
+    "destinationX" : 187301.0909,
+    "destinationY" : 506132.607,
+    "euclideanM" : 1126.324084507653
+  }, {
+    "sourceX" : 186006.6806,
+    "sourceY" : 506660.0939,
+    "destinationX" : 186661.2962,
+    "destinationY" : 506458.5582,
+    "euclideanM" : 684.9366555659398
+  }, {
+    "sourceX" : 186741.46,
+    "sourceY" : 506112.207,
+    "destinationX" : 185906.3787,
+    "destinationY" : 506716.7526,
+    "euclideanM" : 1030.9394551034748
+  }, {
+    "sourceX" : 186605.6575,
+    "sourceY" : 506435.5593,
+    "destinationX" : 186571.85,
+    "destinationY" : 506645.02,
+    "euclideanM" : 212.1714681589822
+  }, {
+    "sourceX" : 186327.864,
+    "sourceY" : 506402.026,
+    "destinationX" : 187387.9933,
+    "destinationY" : 506194.2015,
+    "euclideanM" : 1080.307898480214
+  }, {
+    "sourceX" : 186545.0687,
+    "sourceY" : 506502.2451,
+    "destinationX" : 187208.397,
+    "destinationY" : 506554.559,
+    "euclideanM" : 665.3879903590781
+  }, {
+    "sourceX" : 186208.4921,
+    "sourceY" : 506426.3697,
+    "destinationX" : 186705.498,
+    "destinationY" : 506516.279,
+    "euclideanM" : 505.07281342524186
+  }, {
+    "sourceX" : 186659.706,
+    "sourceY" : 506438.014,
+    "destinationX" : 186297.158,
+    "destinationY" : 506739.263,
+    "euclideanM" : 471.37247724594454
+  }, {
+    "sourceX" : 187011.315,
+    "sourceY" : 506496.458,
+    "destinationX" : 186605.8893,
+    "destinationY" : 506435.7813,
+    "euclideanM" : 409.9410447166461
+  }, {
+    "sourceX" : 184928.4549,
+    "sourceY" : 506182.5808,
+    "destinationX" : 186684.4844,
+    "destinationY" : 506362.7442,
+    "euclideanM" : 1765.2474204965517
+  }, {
+    "sourceX" : 186612.9317,
+    "sourceY" : 506784.0,
+    "destinationX" : 187505.0852,
+    "destinationY" : 506417.1352,
+    "euclideanM" : 964.638610590154
+  }, {
+    "sourceX" : 187345.705,
+    "sourceY" : 506663.118,
+    "destinationX" : 187337.264,
+    "destinationY" : 506164.648,
+    "euclideanM" : 498.541464053924
+  }, {
+    "sourceX" : 187920.7145,
+    "sourceY" : 505968.0524,
+    "destinationX" : 187908.5078,
+    "destinationY" : 506348.3437,
+    "euclideanM" : 380.4871566565832
+  }, {
+    "sourceX" : 185135.214,
+    "sourceY" : 506386.087,
+    "destinationX" : 187288.079,
+    "destinationY" : 506029.425,
+    "euclideanM" : 2182.2088558313953
+  }, {
+    "sourceX" : 186752.1678,
+    "sourceY" : 506278.9893,
+    "destinationX" : 186923.514,
+    "destinationY" : 506399.012,
+    "euclideanM" : 209.2007857770217
+  }, {
+    "sourceX" : 186949.094,
+    "sourceY" : 506205.715,
+    "destinationX" : 186706.3228,
+    "destinationY" : 506287.2977,
+    "euclideanM" : 256.1124606276187
+  }, {
+    "sourceX" : 186146.596,
+    "sourceY" : 506723.055,
+    "destinationX" : 186647.9655,
+    "destinationY" : 506606.3219,
+    "euclideanM" : 514.7795568647454
+  }, {
+    "sourceX" : 185311.2204,
+    "sourceY" : 506417.1981,
+    "destinationX" : 186661.2345,
+    "destinationY" : 506458.5343,
+    "euclideanM" : 1350.6467901080773
+  }, {
+    "sourceX" : 186238.427,
+    "sourceY" : 506548.634,
+    "destinationX" : 186728.9977,
+    "destinationY" : 506149.45,
+    "euclideanM" : 632.4614435319418
+  }, {
+    "sourceX" : 186660.425,
+    "sourceY" : 506437.6111,
+    "destinationX" : 187002.876,
+    "destinationY" : 506485.806,
+    "euclideanM" : 345.82573037154253
+  }, {
+    "sourceX" : 187069.03,
+    "sourceY" : 506566.521,
+    "destinationX" : 186127.523,
+    "destinationY" : 506519.244,
+    "euclideanM" : 942.6932405496623
+  }, {
+    "sourceX" : 184913.1293,
+    "sourceY" : 506408.8425,
+    "destinationX" : 186430.6705,
+    "destinationY" : 506476.1841,
+    "euclideanM" : 1519.034622642953
+  }, {
+    "sourceX" : 186409.9188,
+    "sourceY" : 506475.2547,
+    "destinationX" : 186655.8111,
+    "destinationY" : 506459.2094,
+    "euclideanM" : 246.41524882070297
+  }, {
+    "sourceX" : 186281.15,
+    "sourceY" : 506373.07,
+    "destinationX" : 187430.903,
+    "destinationY" : 505818.645,
+    "euclideanM" : 1276.4478217435997
+  }, {
+    "sourceX" : 185773.6123,
+    "sourceY" : 506504.3393,
+    "destinationX" : 187912.866,
+    "destinationY" : 505966.717,
+    "euclideanM" : 2205.775176762349
+  }, {
+    "sourceX" : 186480.0205,
+    "sourceY" : 506451.8808,
+    "destinationX" : 187007.089,
+    "destinationY" : 506497.583,
+    "euclideanM" : 529.0462123265638
+  }, {
+    "sourceX" : 186429.8415,
+    "sourceY" : 506477.1619,
+    "destinationX" : 186072.65,
+    "destinationY" : 506680.201,
+    "euclideanM" : 410.86572478252396
+  }, {
+    "sourceX" : 185710.495,
+    "sourceY" : 506512.231,
+    "destinationX" : 186677.039,
+    "destinationY" : 506445.597,
+    "euclideanM" : 968.8381670289377
+  }, {
+    "sourceX" : 186957.869,
+    "sourceY" : 506574.2,
+    "destinationX" : 186479.487,
+    "destinationY" : 506508.655,
+    "euclideanM" : 482.85141083878966
+  }, {
+    "sourceX" : 187959.123,
+    "sourceY" : 506038.514,
+    "destinationX" : 187556.334,
+    "destinationY" : 506057.05,
+    "euclideanM" : 403.2152797414681
+  }, {
+    "sourceX" : 186656.2145,
+    "sourceY" : 506441.3078,
+    "destinationX" : 186073.448,
+    "destinationY" : 506640.263,
+    "euclideanM" : 615.7921444199127
+  }, {
+    "sourceX" : 185573.9255,
+    "sourceY" : 506474.7967,
+    "destinationX" : 186501.7269,
+    "destinationY" : 506784.0,
+    "euclideanM" : 977.968362766833
+  }, {
+    "sourceX" : 187911.8631,
+    "sourceY" : 506230.2236,
+    "destinationX" : 187147.4426,
+    "destinationY" : 506191.3626,
+    "euclideanM" : 765.407654874982
+  }, {
+    "sourceX" : 186429.4438,
+    "sourceY" : 506478.6039,
+    "destinationX" : 186188.8028,
+    "destinationY" : 506377.1397,
+    "euclideanM" : 261.1571840149894
+  }, {
+    "sourceX" : 186699.2553,
+    "sourceY" : 506434.674,
+    "destinationX" : 188301.262,
+    "destinationY" : 506678.589,
+    "euclideanM" : 1620.4690660638585
+  }, {
+    "sourceX" : 186071.959,
+    "sourceY" : 506607.514,
+    "destinationX" : 186721.5623,
+    "destinationY" : 506301.5428,
+    "euclideanM" : 718.0548882922058
+  }, {
+    "sourceX" : 187248.3029,
+    "sourceY" : 506260.763,
+    "destinationX" : 186387.915,
+    "destinationY" : 506762.698,
+    "euclideanM" : 996.0954184672321
+  }, {
+    "sourceX" : 184932.639,
+    "sourceY" : 506545.869,
+    "destinationX" : 186545.8699,
+    "destinationY" : 506579.2886,
+    "euclideanM" : 1613.5770221402372
+  }, {
+    "sourceX" : 185913.705,
+    "sourceY" : 506673.014,
+    "destinationX" : 186403.0773,
+    "destinationY" : 506472.7992,
+    "euclideanM" : 528.7449424309923
+  }, {
+    "sourceX" : 186319.903,
+    "sourceY" : 506704.445,
+    "destinationX" : 185182.2297,
+    "destinationY" : 506406.9028,
+    "euclideanM" : 1175.9387306801887
+  }, {
+    "sourceX" : 186217.34,
+    "sourceY" : 506339.361,
+    "destinationX" : 188329.0,
+    "destinationY" : 506474.5428,
+    "euclideanM" : 2115.9825317453024
+  }, {
+    "sourceX" : 187593.8652,
+    "sourceY" : 505916.8676,
+    "destinationX" : 187647.893,
+    "destinationY" : 506500.628,
+    "euclideanM" : 586.255241154426
+  }, {
+    "sourceX" : 186886.475,
+    "sourceY" : 506615.47,
+    "destinationX" : 185161.279,
+    "destinationY" : 506309.5732,
+    "euclideanM" : 1752.1056162989203
+  }, {
+    "sourceX" : 186385.5309,
+    "sourceY" : 506457.5219,
+    "destinationX" : 187007.177,
+    "destinationY" : 506518.683,
+    "euclideanM" : 624.647543658344
+  }, {
+    "sourceX" : 185988.9233,
+    "sourceY" : 506456.967,
+    "destinationX" : 186644.0335,
+    "destinationY" : 506445.6264,
+    "euclideanM" : 655.2083511009258
+  }, {
+    "sourceX" : 186450.692,
+    "sourceY" : 506592.871,
+    "destinationX" : 187092.236,
+    "destinationY" : 506175.207,
+    "euclideanM" : 765.5206860901828
+  }, {
+    "sourceX" : 185234.077,
+    "sourceY" : 506567.603,
+    "destinationX" : 186187.2688,
+    "destinationY" : 506380.0938,
+    "euclideanM" : 971.4598847466075
+  }, {
+    "sourceX" : 185007.579,
+    "sourceY" : 506552.971,
+    "destinationX" : 187283.2752,
+    "destinationY" : 506125.7668,
+    "euclideanM" : 2315.4473915837816
+  }, {
+    "sourceX" : 186537.7626,
+    "sourceY" : 506519.3296,
+    "destinationX" : 184915.2883,
+    "destinationY" : 506238.5087,
+    "euclideanM" : 1646.597471162063
+  }, {
+    "sourceX" : 187370.4311,
+    "sourceY" : 506640.7388,
+    "destinationX" : 186433.7756,
+    "destinationY" : 506503.6779,
+    "euclideanM" : 946.6304537616793
+  }, {
+    "sourceX" : 186457.6247,
+    "sourceY" : 506510.7652,
+    "destinationX" : 187327.1773,
+    "destinationY" : 506622.8615,
+    "euclideanM" : 876.7481420798605
+  }, {
+    "sourceX" : 186549.8422,
+    "sourceY" : 506523.0892,
+    "destinationX" : 186094.647,
+    "destinationY" : 506611.583,
+    "euclideanM" : 463.71739534062596
+  }, {
+    "sourceX" : 186647.813,
+    "sourceY" : 506605.053,
+    "destinationX" : 186077.4231,
+    "destinationY" : 506408.6464,
+    "euclideanM" : 603.2579800927149
+  }, {
+    "sourceX" : 186187.034,
+    "sourceY" : 506402.8338,
+    "destinationX" : 186665.2773,
+    "destinationY" : 506784.0,
+    "euclideanM" : 611.5589309439338
+  }, {
+    "sourceX" : 186532.7161,
+    "sourceY" : 506661.9111,
+    "destinationX" : 186457.6247,
+    "destinationY" : 506510.7652,
+    "euclideanM" : 168.77144735046767
+  }, {
+    "sourceX" : 185316.6992,
+    "sourceY" : 506405.1668,
+    "destinationX" : 187275.108,
+    "destinationY" : 505944.337,
+    "euclideanM" : 2011.8968990695087
+  }, {
+    "sourceX" : 186884.9188,
+    "sourceY" : 506390.6872,
+    "destinationX" : 187316.401,
+    "destinationY" : 506709.188,
+    "euclideanM" : 536.3018259501854
+  }, {
+    "sourceX" : 186051.26,
+    "sourceY" : 506463.59,
+    "destinationX" : 186675.5943,
+    "destinationY" : 506415.8943,
+    "euclideanM" : 626.1534939253861
+  }, {
+    "sourceX" : 186384.468,
+    "sourceY" : 506459.521,
+    "destinationX" : 186250.896,
+    "destinationY" : 506784.0,
+    "euclideanM" : 350.89613937031424
+  }, {
+    "sourceX" : 184919.7388,
+    "sourceY" : 506223.8538,
+    "destinationX" : 187119.671,
+    "destinationY" : 506110.93,
+    "euclideanM" : 2202.8285156142597
+  }, {
+    "sourceX" : 185982.4685,
+    "sourceY" : 506649.3881,
+    "destinationX" : 186878.0471,
+    "destinationY" : 506574.5769,
+    "euclideanM" : 898.6978048395432
+  }, {
+    "sourceX" : 185943.7254,
+    "sourceY" : 506658.1947,
+    "destinationX" : 186441.732,
+    "destinationY" : 506623.719,
+    "euclideanM" : 499.1985051400335
+  }, {
+    "sourceX" : 184980.0935,
+    "sourceY" : 506158.2578,
+    "destinationX" : 187215.1242,
+    "destinationY" : 506057.075,
+    "euclideanM" : 2237.3198673766665
+  }, {
+    "sourceX" : 186738.9614,
+    "sourceY" : 506018.656,
+    "destinationX" : 186422.1755,
+    "destinationY" : 506446.1932,
+    "euclideanM" : 532.110292911733
+  }, {
+    "sourceX" : 186593.351,
+    "sourceY" : 506642.806,
+    "destinationX" : 185166.7945,
+    "destinationY" : 506303.3141,
+    "euclideanM" : 1466.3963304161168
+  }, {
+    "sourceX" : 187495.906,
+    "sourceY" : 505842.601,
+    "destinationX" : 187672.8355,
+    "destinationY" : 505963.5371,
+    "euclideanM" : 214.31189480161248
+  }, {
+    "sourceX" : 187311.3458,
+    "sourceY" : 506196.9457,
+    "destinationX" : 186658.8186,
+    "destinationY" : 506461.2566,
+    "euclideanM" : 704.0255667223216
+  }, {
+    "sourceX" : 186659.7988,
+    "sourceY" : 506457.8093,
+    "destinationX" : 187175.636,
+    "destinationY" : 505958.314,
+    "euclideanM" : 718.0414832208156
+  }, {
+    "sourceX" : 187286.896,
+    "sourceY" : 505815.9579,
+    "destinationX" : 185783.2976,
+    "destinationY" : 506784.0,
+    "euclideanM" : 1788.2711360012108
+  }, {
+    "sourceX" : 187513.8219,
+    "sourceY" : 506422.5391,
+    "destinationX" : 186427.141,
+    "destinationY" : 506645.796,
+    "euclideanM" : 1109.3777633531442
+  }, {
+    "sourceX" : 187061.2456,
+    "sourceY" : 505801.0,
+    "destinationX" : 187454.198,
+    "destinationY" : 506731.472,
+    "euclideanM" : 1010.0444205329703
+  }, {
+    "sourceX" : 187385.5101,
+    "sourceY" : 506542.8367,
+    "destinationX" : 186153.2635,
+    "destinationY" : 506521.0003,
+    "euclideanM" : 1232.4400640909687
+  }, {
+    "sourceX" : 187169.985,
+    "sourceY" : 506167.7649,
+    "destinationX" : 186286.55,
+    "destinationY" : 506383.82,
+    "euclideanM" : 909.4708381586541
+  }, {
+    "sourceX" : 186680.0247,
+    "sourceY" : 506476.0945,
+    "destinationX" : 186636.6392,
+    "destinationY" : 506582.9063,
+    "euclideanM" : 115.28686928476824
+  }, {
+    "sourceX" : 186645.4723,
+    "sourceY" : 506395.0042,
+    "destinationX" : 184911.0,
+    "destinationY" : 506538.5244,
+    "euclideanM" : 1740.4000135817344
+  }, {
+    "sourceX" : 187167.948,
+    "sourceY" : 506238.152,
+    "destinationX" : 187113.0666,
+    "destinationY" : 506217.756,
+    "euclideanM" : 58.54882477011596
+  }, {
+    "sourceX" : 188115.193,
+    "sourceY" : 506028.333,
+    "destinationX" : 186914.0061,
+    "destinationY" : 506551.0354,
+    "euclideanM" : 1309.9876975366528
+  }, {
+    "sourceX" : 186531.5101,
+    "sourceY" : 506658.5942,
+    "destinationX" : 186742.8433,
+    "destinationY" : 506089.954,
+    "euclideanM" : 606.6410787922606
+  }, {
+    "sourceX" : 184954.876,
+    "sourceY" : 506150.494,
+    "destinationX" : 187124.3706,
+    "destinationY" : 506140.3166,
+    "euclideanM" : 2169.5184716659924
+  }, {
+    "sourceX" : 186672.6561,
+    "sourceY" : 506457.1168,
+    "destinationX" : 186660.313,
+    "destinationY" : 506598.449,
+    "euclideanM" : 141.87016203011538
+  }, {
+    "sourceX" : 186986.29,
+    "sourceY" : 506610.672,
+    "destinationX" : 186835.847,
+    "destinationY" : 506584.029,
+    "euclideanM" : 152.78398377448443
+  }, {
+    "sourceX" : 185782.0183,
+    "sourceY" : 506498.9789,
+    "destinationX" : 188037.2659,
+    "destinationY" : 506001.3116,
+    "euclideanM" : 2309.505245457354
+  }, {
+    "sourceX" : 187239.0476,
+    "sourceY" : 506093.4736,
+    "destinationX" : 185930.4134,
+    "destinationY" : 506645.0791,
+    "euclideanM" : 1420.1380556269282
+  }, {
+    "sourceX" : 186705.922,
+    "sourceY" : 506286.7259,
+    "destinationX" : 185780.2651,
+    "destinationY" : 506502.8203,
+    "euclideanM" : 950.5458885445637
+  }, {
+    "sourceX" : 186382.908,
+    "sourceY" : 506652.803,
+    "destinationX" : 185931.385,
+    "destinationY" : 506637.6082,
+    "euclideanM" : 451.7785978507921
+  }, {
+    "sourceX" : 187346.721,
+    "sourceY" : 506524.165,
+    "destinationX" : 186882.413,
+    "destinationY" : 506566.724,
+    "euclideanM" : 466.2544234052814
+  }, {
+    "sourceX" : 186071.69,
+    "sourceY" : 506705.602,
+    "destinationX" : 184999.6259,
+    "destinationY" : 506134.953,
+    "euclideanM" : 1214.4800186540017
+  }, {
+    "sourceX" : 186474.162,
+    "sourceY" : 506739.334,
+    "destinationX" : 184911.416,
+    "destinationY" : 506425.52,
+    "euclideanM" : 1593.9429999570293
+  }, {
+    "sourceX" : 185159.0503,
+    "sourceY" : 506306.842,
+    "destinationX" : 187384.899,
+    "destinationY" : 506341.806,
+    "euclideanM" : 2226.1232932134953
+  }, {
+    "sourceX" : 186639.293,
+    "sourceY" : 506582.817,
+    "destinationX" : 187321.5729,
+    "destinationY" : 505801.0,
+    "euclideanM" : 1037.6626057794374
+  }, {
+    "sourceX" : 187757.504,
+    "sourceY" : 506769.948,
+    "destinationX" : 186666.3765,
+    "destinationY" : 506389.0279,
+    "euclideanM" : 1155.7072915925523
+  }, {
+    "sourceX" : 186285.195,
+    "sourceY" : 506679.221,
+    "destinationX" : 186411.8872,
+    "destinationY" : 506502.8219,
+    "euclideanM" : 217.18092923104743
+  }, {
+    "sourceX" : 186932.5534,
+    "sourceY" : 506558.0923,
+    "destinationX" : 185001.25,
+    "destinationY" : 506525.001,
+    "euclideanM" : 1931.5868753403945
+  }, {
+    "sourceX" : 186392.006,
+    "sourceY" : 506624.759,
+    "destinationX" : 187478.2725,
+    "destinationY" : 506784.0,
+    "euclideanM" : 1097.8764070255081
+  }, {
+    "sourceX" : 184930.863,
+    "sourceY" : 506170.429,
+    "destinationX" : 185289.8842,
+    "destinationY" : 505801.0,
+    "euclideanM" : 515.1446477354049
+  }, {
+    "sourceX" : 186830.3186,
+    "sourceY" : 506603.6698,
+    "destinationX" : 186461.6563,
+    "destinationY" : 506691.5214,
+    "euclideanM" : 378.9852174740547
+  }, {
+    "sourceX" : 186686.7817,
+    "sourceY" : 506450.4443,
+    "destinationX" : 186838.328,
+    "destinationY" : 506604.72,
+    "euclideanM" : 216.25742219444038
+  }, {
+    "sourceX" : 186315.2812,
+    "sourceY" : 506424.0522,
+    "destinationX" : 186917.9059,
+    "destinationY" : 506574.733,
+    "euclideanM" : 621.1772955757134
+  }, {
+    "sourceX" : 185159.845,
+    "sourceY" : 506398.523,
+    "destinationX" : 186535.2336,
+    "destinationY" : 506566.7811,
+    "euclideanM" : 1385.6423020482587
+  }, {
+    "sourceX" : 187167.8865,
+    "sourceY" : 506415.0636,
+    "destinationX" : 184912.6235,
+    "destinationY" : 506234.8238,
+    "euclideanM" : 2262.4538856456415
+  }, {
+    "sourceX" : 187971.456,
+    "sourceY" : 506257.443,
+    "destinationX" : 186185.988,
+    "destinationY" : 506753.543,
+    "euclideanM" : 1853.1085205739987
+  }, {
+    "sourceX" : 186700.4489,
+    "sourceY" : 506453.0944,
+    "destinationX" : 185933.14,
+    "destinationY" : 506638.58,
+    "euclideanM" : 789.4098148785182
+  }, {
+    "sourceX" : 185781.0825,
+    "sourceY" : 506501.9687,
+    "destinationX" : 186467.4722,
+    "destinationY" : 506784.0,
+    "euclideanM" : 742.0730923876465
+  }, {
+    "sourceX" : 186058.715,
+    "sourceY" : 506625.114,
+    "destinationX" : 186193.06,
+    "destinationY" : 506365.994,
+    "euclideanM" : 291.8762638944762
+  }, {
+    "sourceX" : 187009.211,
+    "sourceY" : 506497.038,
+    "destinationX" : 187002.772,
+    "destinationY" : 506569.549,
+    "euclideanM" : 72.79633123997367
+  }, {
+    "sourceX" : 186429.5828,
+    "sourceY" : 506479.6576,
+    "destinationX" : 186757.79,
+    "destinationY" : 506544.924,
+    "euclideanM" : 334.63363414457575
+  }, {
+    "sourceX" : 187309.172,
+    "sourceY" : 505921.068,
+    "destinationX" : 186857.796,
+    "destinationY" : 506577.127,
+    "euclideanM" : 796.337682680485
+  }, {
+    "sourceX" : 186454.0901,
+    "sourceY" : 506469.1234,
+    "destinationX" : 186261.718,
+    "destinationY" : 506313.316,
+    "euclideanM" : 247.55397543398502
+  }, {
+    "sourceX" : 187290.6008,
+    "sourceY" : 506127.876,
+    "destinationX" : 186545.4288,
+    "destinationY" : 506579.1524,
+    "euclideanM" : 871.1668604698963
+  }, {
+    "sourceX" : 186327.9517,
+    "sourceY" : 506232.2574,
+    "destinationX" : 185312.44,
+    "destinationY" : 506415.4,
+    "euclideanM" : 1031.8939988059158
+  }, {
+    "sourceX" : 185199.2628,
+    "sourceY" : 506272.5767,
+    "destinationX" : 187902.253,
+    "destinationY" : 506311.169,
+    "euclideanM" : 2703.265689294216
+  }, {
+    "sourceX" : 187506.175,
+    "sourceY" : 506205.211,
+    "destinationX" : 186658.7562,
+    "destinationY" : 506438.6606,
+    "euclideanM" : 878.9865404734995
+  }, {
+    "sourceX" : 186563.6597,
+    "sourceY" : 506466.3528,
+    "destinationX" : 185300.6553,
+    "destinationY" : 506247.3355,
+    "euclideanM" : 1281.8536157138196
+  }, {
+    "sourceX" : 185664.838,
+    "sourceY" : 506517.5465,
+    "destinationX" : 185167.3605,
+    "destinationY" : 506403.3029,
+    "euclideanM" : 510.42674611268774
+  }, {
+    "sourceX" : 185985.7823,
+    "sourceY" : 506455.9068,
+    "destinationX" : 186094.668,
+    "destinationY" : 506564.718,
+    "euclideanM" : 153.93496324724984
+  }, {
+    "sourceX" : 185199.9173,
+    "sourceY" : 506272.0353,
+    "destinationX" : 185936.737,
+    "destinationY" : 506686.808,
+    "euclideanM" : 845.541047479893
+  }, {
+    "sourceX" : 186659.3931,
+    "sourceY" : 506457.5543,
+    "destinationX" : 185294.766,
+    "destinationY" : 506425.554,
+    "euclideanM" : 1365.002249541903
+  }, {
+    "sourceX" : 186428.2087,
+    "sourceY" : 506262.1256,
+    "destinationX" : 186634.2354,
+    "destinationY" : 506459.3951,
+    "euclideanM" : 285.24069966108425
+  }, {
+    "sourceX" : 186535.5695,
+    "sourceY" : 506567.356,
+    "destinationX" : 184967.7129,
+    "destinationY" : 506625.4317,
+    "euclideanM" : 1568.9318357067161
+  }, {
+    "sourceX" : 187916.802,
+    "sourceY" : 506129.435,
+    "destinationX" : 186643.822,
+    "destinationY" : 506590.622,
+    "euclideanM" : 1353.946649380619
+  }, {
+    "sourceX" : 186281.07,
+    "sourceY" : 506367.41,
+    "destinationX" : 187156.2773,
+    "destinationY" : 506177.2492,
+    "euclideanM" : 895.6276837111935
+  }, {
+    "sourceX" : 186657.817,
+    "sourceY" : 506439.449,
+    "destinationX" : 186728.0295,
+    "destinationY" : 506134.78,
+    "euclideanM" : 312.6547532298938
+  }, {
+    "sourceX" : 186490.701,
+    "sourceY" : 506706.505,
+    "destinationX" : 187089.6886,
+    "destinationY" : 506204.1119,
+    "euclideanM" : 781.7832000505948
+  }, {
+    "sourceX" : 186197.647,
+    "sourceY" : 506396.515,
+    "destinationX" : 186674.4238,
+    "destinationY" : 506386.0143,
+    "euclideanM" : 476.8924215362658
+  }, {
+    "sourceX" : 186906.078,
+    "sourceY" : 506557.054,
+    "destinationX" : 186736.061,
+    "destinationY" : 506112.356,
+    "euclideanM" : 476.0904236518363
+  }, {
+    "sourceX" : 184959.158,
+    "sourceY" : 506534.522,
+    "destinationX" : 187352.8402,
+    "destinationY" : 506784.0,
+    "euclideanM" : 2406.6478236503344
+  }, {
+    "sourceX" : 186969.0496,
+    "sourceY" : 506784.0,
+    "destinationX" : 187291.5147,
+    "destinationY" : 506081.685,
+    "euclideanM" : 772.8066381333781
+  }, {
+    "sourceX" : 187727.4906,
+    "sourceY" : 505882.9017,
+    "destinationX" : 186716.4169,
+    "destinationY" : 505801.0,
+    "euclideanM" : 1014.3854865358314
+  }, {
+    "sourceX" : 186662.336,
+    "sourceY" : 506610.0,
+    "destinationX" : 185292.708,
+    "destinationY" : 506426.171,
+    "euclideanM" : 1381.9095338063926
+  }, {
+    "sourceX" : 187040.4649,
+    "sourceY" : 506554.1319,
+    "destinationX" : 186649.7968,
+    "destinationY" : 506590.2915,
+    "euclideanM" : 392.33796786667995
+  }, {
+    "sourceX" : 186645.9284,
+    "sourceY" : 506591.7971,
+    "destinationX" : 186649.7331,
+    "destinationY" : 506475.5301,
+    "euclideanM" : 116.32923549607753
+  }, {
+    "sourceX" : 186654.474,
+    "sourceY" : 506450.561,
+    "destinationX" : 187513.008,
+    "destinationY" : 505834.271,
+    "euclideanM" : 1056.8320553692524
+  }, {
+    "sourceX" : 186265.76,
+    "sourceY" : 506523.054,
+    "destinationX" : 186927.325,
+    "destinationY" : 506540.658,
+    "euclideanM" : 661.7991765188309
+  }, {
+    "sourceX" : 186161.6055,
+    "sourceY" : 506436.4345,
+    "destinationX" : 187371.0767,
+    "destinationY" : 506784.0,
+    "euclideanM" : 1258.4205816894876
+  }, {
+    "sourceX" : 186299.573,
+    "sourceY" : 506659.756,
+    "destinationX" : 185906.5502,
+    "destinationY" : 506720.8859,
+    "euclideanM" : 397.74839533787537
+  }, {
+    "sourceX" : 185985.7823,
+    "sourceY" : 506455.9068,
+    "destinationX" : 186670.3678,
+    "destinationY" : 506458.4576,
+    "euclideanM" : 684.5902521880599
+  }, {
+    "sourceX" : 186582.316,
+    "sourceY" : 506413.549,
+    "destinationX" : 186897.3037,
+    "destinationY" : 506784.0,
+    "euclideanM" : 486.26247495801005
+  }, {
+    "sourceX" : 185082.7575,
+    "sourceY" : 506437.2523,
+    "destinationX" : 186635.8907,
+    "destinationY" : 506582.4085,
+    "euclideanM" : 1559.901618481317
+  }, {
+    "sourceX" : 187387.8445,
+    "sourceY" : 506756.5122,
+    "destinationX" : 187214.2766,
+    "destinationY" : 506058.1099,
+    "euclideanM" : 719.6468498893889
+  }, {
+    "sourceX" : 187791.12,
+    "sourceY" : 506150.504,
+    "destinationX" : 186639.967,
+    "destinationY" : 506582.3195,
+    "euclideanM" : 1229.478692555996
+  }, {
+    "sourceX" : 185147.426,
+    "sourceY" : 506540.354,
+    "destinationX" : 187172.843,
+    "destinationY" : 506562.853,
+    "euclideanM" : 2025.54195930125
+  }, {
+    "sourceX" : 186184.0367,
+    "sourceY" : 506426.8814,
+    "destinationX" : 185293.8232,
+    "destinationY" : 506429.5314,
+    "euclideanM" : 890.2174442697809
+  }, {
+    "sourceX" : 186937.255,
+    "sourceY" : 506230.672,
+    "destinationX" : 186673.4168,
+    "destinationY" : 506439.2729,
+    "euclideanM" : 336.340498988797
+  }, {
+    "sourceX" : 186945.118,
+    "sourceY" : 506774.122,
+    "destinationX" : 186627.8151,
+    "destinationY" : 506455.5255,
+    "euclideanM" : 449.64970828483604
+  }, {
+    "sourceX" : 185624.2579,
+    "sourceY" : 506522.4089,
+    "destinationX" : 186465.3135,
+    "destinationY" : 506523.9733,
+    "euclideanM" : 841.057054924758
+  }, {
+    "sourceX" : 187216.967,
+    "sourceY" : 506245.574,
+    "destinationX" : 186665.3859,
+    "destinationY" : 506459.4318,
+    "euclideanM" : 591.5884282996587
+  }, {
+    "sourceX" : 186664.6418,
+    "sourceY" : 506459.3869,
+    "destinationX" : 187041.099,
+    "destinationY" : 506707.511,
+    "euclideanM" : 450.87203554072755
+  }, {
+    "sourceX" : 187250.115,
+    "sourceY" : 506205.5608,
+    "destinationX" : 186322.428,
+    "destinationY" : 506283.67,
+    "euclideanM" : 930.9695038472511
+  }, {
+    "sourceX" : 186739.0362,
+    "sourceY" : 506023.6793,
+    "destinationX" : 186422.292,
+    "destinationY" : 506628.267,
+    "euclideanM" : 682.534376588395
+  }, {
+    "sourceX" : 187828.875,
+    "sourceY" : 506054.121,
+    "destinationX" : 186476.7024,
+    "destinationY" : 506441.177,
+    "euclideanM" : 1406.4789679646
+  }, {
+    "sourceX" : 187883.224,
+    "sourceY" : 506086.553,
+    "destinationX" : 186617.27,
+    "destinationY" : 506645.37,
+    "euclideanM" : 1383.8048885608741
+  }, {
+    "sourceX" : 186184.0609,
+    "sourceY" : 506375.4194,
+    "destinationX" : 186681.8607,
+    "destinationY" : 506370.1361,
+    "euclideanM" : 497.8278358417788
+  }, {
+    "sourceX" : 186006.965,
+    "sourceY" : 506662.728,
+    "destinationX" : 186827.122,
+    "destinationY" : 506437.804,
+    "euclideanM" : 850.4400686850369
+  }, {
+    "sourceX" : 186465.7809,
+    "sourceY" : 506784.0,
+    "destinationX" : 184911.1942,
+    "destinationY" : 506407.451,
+    "euclideanM" : 1599.5402330725958
+  }, {
+    "sourceX" : 185694.524,
+    "sourceY" : 506508.81,
+    "destinationX" : 187191.8248,
+    "destinationY" : 506566.875,
+    "euclideanM" : 1498.4262510733158
+  }, {
+    "sourceX" : 187714.4501,
+    "sourceY" : 505801.0,
+    "destinationX" : 186469.4286,
+    "destinationY" : 506400.2963,
+    "euclideanM" : 1381.7505529783075
+  }, {
+    "sourceX" : 186675.2608,
+    "sourceY" : 506414.9441,
+    "destinationX" : 185926.9725,
+    "destinationY" : 506647.6449,
+    "euclideanM" : 783.6357841736839
+  }, {
+    "sourceX" : 187145.635,
+    "sourceY" : 506551.775,
+    "destinationX" : 186635.128,
+    "destinationY" : 506449.394,
+    "euclideanM" : 520.6719372215323
+  }, {
+    "sourceX" : 187216.1732,
+    "sourceY" : 506093.4945,
+    "destinationX" : 186987.705,
+    "destinationY" : 506632.891,
+    "euclideanM" : 585.7869088871187
+  }, {
+    "sourceX" : 186674.555,
+    "sourceY" : 506455.3186,
+    "destinationX" : 187742.242,
+    "destinationY" : 506327.005,
+    "euclideanM" : 1075.3696619832504
+  }, {
+    "sourceX" : 186675.587,
+    "sourceY" : 506416.0278,
+    "destinationX" : 187322.2521,
+    "destinationY" : 506609.2704,
+    "euclideanM" : 674.9210724320184
+  }, {
+    "sourceX" : 186268.67,
+    "sourceY" : 506657.511,
+    "destinationX" : 186686.9354,
+    "destinationY" : 506450.2606,
+    "euclideanM" : 466.79617943735013
+  }, {
+    "sourceX" : 186661.0943,
+    "sourceY" : 506433.5654,
+    "destinationX" : 185427.99,
+    "destinationY" : 506538.145,
+    "euclideanM" : 1237.5310531112605
+  }, {
+    "sourceX" : 186271.6,
+    "sourceY" : 506370.51,
+    "destinationX" : 187110.515,
+    "destinationY" : 506590.334,
+    "euclideanM" : 867.237550040932
+  }, {
+    "sourceX" : 186660.7468,
+    "sourceY" : 506437.4516,
+    "destinationX" : 186641.0821,
+    "destinationY" : 506580.4005,
+    "euclideanM" : 144.2951434986805
+  }, {
+    "sourceX" : 187420.231,
+    "sourceY" : 506070.16,
+    "destinationX" : 184911.0,
+    "destinationY" : 506573.8344,
+    "euclideanM" : 2559.2827340050526
+  }, {
+    "sourceX" : 184996.6139,
+    "sourceY" : 506138.4224,
+    "destinationX" : 186443.6872,
+    "destinationY" : 506508.67,
+    "euclideanM" : 1493.688193994523
+  }, {
+    "sourceX" : 187163.2103,
+    "sourceY" : 506173.3388,
+    "destinationX" : 186721.3385,
+    "destinationY" : 506301.2044,
+    "euclideanM" : 460.0003253244331
+  }, {
+    "sourceX" : 187218.2236,
+    "sourceY" : 506048.173,
+    "destinationX" : 186548.625,
+    "destinationY" : 506441.452,
+    "euclideanM" : 776.5504857785753
+  }, {
+    "sourceX" : 185321.8273,
+    "sourceY" : 506249.2815,
+    "destinationX" : 186645.6038,
+    "destinationY" : 506434.2613,
+    "euclideanM" : 1336.6382264323881
+  }, {
+    "sourceX" : 186652.4676,
+    "sourceY" : 506478.6646,
+    "destinationX" : 186744.22,
+    "destinationY" : 506035.337,
+    "euclideanM" : 452.7227228972897
+  }, {
+    "sourceX" : 185049.587,
+    "sourceY" : 506040.71,
+    "destinationX" : 186277.071,
+    "destinationY" : 506672.029,
+    "euclideanM" : 1380.3190392141016
+  }, {
+    "sourceX" : 186560.614,
+    "sourceY" : 506487.755,
+    "destinationX" : 186847.3696,
+    "destinationY" : 506469.1767,
+    "euclideanM" : 287.35679452947005
+  }, {
+    "sourceX" : 186182.328,
+    "sourceY" : 506642.151,
+    "destinationX" : 186710.2879,
+    "destinationY" : 506290.1585,
+    "euclideanM" : 634.5394992151721
+  }, {
+    "sourceX" : 187091.019,
+    "sourceY" : 506174.924,
+    "destinationX" : 185316.8763,
+    "destinationY" : 506404.491,
+    "euclideanM" : 1788.933572677384
+  }, {
+    "sourceX" : 186012.882,
+    "sourceY" : 506659.349,
+    "destinationX" : 187883.218,
+    "destinationY" : 506481.309,
+    "euclideanM" : 1878.7908330881119
+  }, {
+    "sourceX" : 186439.374,
+    "sourceY" : 506670.194,
+    "destinationX" : 186944.6333,
+    "destinationY" : 506313.1435,
+    "euclideanM" : 618.6857197210264
+  }, {
+    "sourceX" : 186363.0291,
+    "sourceY" : 506428.9283,
+    "destinationX" : 186325.565,
+    "destinationY" : 506633.059,
+    "euclideanM" : 207.54012014859345
+  }, {
+    "sourceX" : 186701.1421,
+    "sourceY" : 506461.0787,
+    "destinationX" : 186187.246,
+    "destinationY" : 506402.126,
+    "euclideanM" : 517.2664907303448
+  }, {
+    "sourceX" : 186228.095,
+    "sourceY" : 506457.064,
+    "destinationX" : 186662.293,
+    "destinationY" : 506481.328,
+    "euclideanM" : 434.87543607336784
+  }, {
+    "sourceX" : 185003.9823,
+    "sourceY" : 506585.5766,
+    "destinationX" : 185575.1439,
+    "destinationY" : 506526.8614,
+    "euclideanM" : 574.1716189656089
+  }, {
+    "sourceX" : 186640.5116,
+    "sourceY" : 506430.2783,
+    "destinationX" : 187029.537,
+    "destinationY" : 506560.886,
+    "euclideanM" : 410.36463437345384
+  }, {
+    "sourceX" : 187915.4308,
+    "sourceY" : 505920.7583,
+    "destinationX" : 186577.7896,
+    "destinationY" : 506417.8195,
+    "euclideanM" : 1427.008695307394
+  }, {
+    "sourceX" : 187454.198,
+    "sourceY" : 506731.472,
+    "destinationX" : 186922.5106,
+    "destinationY" : 506545.5719,
+    "euclideanM" : 563.2498011528946
+  }, {
+    "sourceX" : 186644.5141,
+    "sourceY" : 506443.4343,
+    "destinationX" : 185514.586,
+    "destinationY" : 506530.99,
+    "euclideanM" : 1133.3152746575297
+  }, {
+    "sourceX" : 187155.2517,
+    "sourceY" : 506178.2286,
+    "destinationX" : 185505.415,
+    "destinationY" : 506499.511,
+    "euclideanM" : 1680.828223589971
+  }, {
+    "sourceX" : 186752.949,
+    "sourceY" : 505821.9315,
+    "destinationX" : 186450.1797,
+    "destinationY" : 506522.5755,
+    "euclideanM" : 763.2635611362832
+  }, {
+    "sourceX" : 186064.122,
+    "sourceY" : 506691.378,
+    "destinationX" : 186640.539,
+    "destinationY" : 506581.6505,
+    "euclideanM" : 586.767996865237
+  }, {
+    "sourceX" : 186716.8046,
+    "sourceY" : 506296.7403,
+    "destinationX" : 186665.5458,
+    "destinationY" : 506400.4644,
+    "euclideanM" : 115.69854579142063
+  }, {
+    "sourceX" : 187920.7145,
+    "sourceY" : 505968.0524,
+    "destinationX" : 186920.5768,
+    "destinationY" : 506478.9034,
+    "euclideanM" : 1123.0512736123399
+  }, {
+    "sourceX" : 186402.6555,
+    "sourceY" : 506443.8355,
+    "destinationX" : 186297.1919,
+    "destinationY" : 506413.3982,
+    "euclideanM" : 109.76793774252542
+  }, {
+    "sourceX" : 185641.048,
+    "sourceY" : 506472.603,
+    "destinationX" : 186674.3311,
+    "destinationY" : 506455.5782,
+    "euclideanM" : 1033.4233443079615
+  }, {
+    "sourceX" : 186651.4766,
+    "sourceY" : 506443.0171,
+    "destinationX" : 186686.8053,
+    "destinationY" : 506452.2026,
+    "euclideanM" : 36.503293740994046
+  }, {
+    "sourceX" : 186193.4333,
+    "sourceY" : 506398.7351,
+    "destinationX" : 186722.0933,
+    "destinationY" : 506304.2347,
+    "euclideanM" : 537.0397761806543
+  }, {
+    "sourceX" : 186714.3667,
+    "sourceY" : 506295.4253,
+    "destinationX" : 186631.7091,
+    "destinationY" : 506441.8863,
+    "euclideanM" : 168.17581086102714
+  }, {
+    "sourceX" : 186605.7015,
+    "sourceY" : 506435.6285,
+    "destinationX" : 186045.779,
+    "destinationY" : 506659.395,
+    "euclideanM" : 602.9798110455246
+  }, {
+    "sourceX" : 187979.1585,
+    "sourceY" : 506327.1433,
+    "destinationX" : 185950.3776,
+    "destinationY" : 506689.2505,
+    "euclideanM" : 2060.8429257215607
+  }, {
+    "sourceX" : 186633.3889,
+    "sourceY" : 506436.0396,
+    "destinationX" : 186657.6886,
+    "destinationY" : 506395.3649,
+    "euclideanM" : 47.380445757535725
+  }, {
+    "sourceX" : 186977.8297,
+    "sourceY" : 506405.0754,
+    "destinationX" : 187965.835,
+    "destinationY" : 505956.643,
+    "euclideanM" : 1085.0097189416422
+  }, {
+    "sourceX" : 187062.437,
+    "sourceY" : 506029.053,
+    "destinationX" : 185178.9428,
+    "destinationY" : 506409.3689,
+    "euclideanM" : 1921.5073731907714
+  }, {
+    "sourceX" : 187386.368,
+    "sourceY" : 506191.9824,
+    "destinationX" : 188302.413,
+    "destinationY" : 506677.616,
+    "euclideanM" : 1036.8116682763484
+  }, {
+    "sourceX" : 187915.264,
+    "sourceY" : 506747.593,
+    "destinationX" : 184985.5415,
+    "destinationY" : 506151.5612,
+    "euclideanM" : 2989.737084363357
+  }, {
+    "sourceX" : 186429.6587,
+    "sourceY" : 506477.5541,
+    "destinationX" : 186050.593,
+    "destinationY" : 506638.699,
+    "euclideanM" : 411.8962050231944
+  }, {
+    "sourceX" : 186319.84,
+    "sourceY" : 506775.287,
+    "destinationX" : 185193.4828,
+    "destinationY" : 506409.9423,
+    "euclideanM" : 1184.1272278813365
+  }, {
+    "sourceX" : 186329.9051,
+    "sourceY" : 506346.9628,
+    "destinationX" : 187450.193,
+    "destinationY" : 506767.106,
+    "euclideanM" : 1196.480374846442
+  }, {
+    "sourceX" : 186630.8,
+    "sourceY" : 506410.241,
+    "destinationX" : 186536.1003,
+    "destinationY" : 506446.9823,
+    "euclideanM" : 101.57734149789057
+  }, {
+    "sourceX" : 188242.5,
+    "sourceY" : 506422.882,
+    "destinationX" : 187741.6605,
+    "destinationY" : 506332.6066,
+    "euclideanM" : 508.9104563726403
+  } ]
+}

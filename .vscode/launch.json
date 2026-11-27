@@ -1,0 +1,110 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "WRP: single route",
+      "mainClass": "com.graduation.experiment.SingleQuery",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "shortenCommandLine": "argfile",
+      "vmArgs": "-Xmx4g -Dwrp.ch.threads=4",
+      "args": [
+        "--region",
+        "${input:region}",
+        "--graph",
+        "${input:graph}",
+        "--source-x",
+        "${input:sx}",
+        "--source-y",
+        "${input:sy}",
+        "--destination-x",
+        "${input:dx}",
+        "--destination-y",
+        "${input:dy}"
+      ]
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "WRP: full five-dataset experiment",
+      "mainClass": "com.graduation.experiment.FullExperiment",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "shortenCommandLine": "argfile",
+      "vmArgs": "-Xmx256m",
+      "args": []
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "WRP: prepare one graph for benchmarking",
+      "mainClass": "com.graduation.experiment.PrepareExperiments",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "shortenCommandLine": "argfile",
+      "vmArgs": "-Xmx4g -Dwrp.ch.threads=4",
+      "args": [
+        "--region",
+        "${input:region}",
+        "--graph",
+        "${input:graph}"
+      ]
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "WRP: benchmark one prepared graph",
+      "mainClass": "com.graduation.experiment.SingleGraphExperiment",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "shortenCommandLine": "argfile",
+      "vmArgs": "-Xmx4g -Dwrp.ch.threads=4",
+      "args": [
+        "--region",
+        "${input:region}",
+        "--graph",
+        "${input:graph}"
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "id": "region",
+      "type": "promptString",
+      "description": "Dataset",
+      "default": "test1"
+    },
+    {
+      "id": "graph",
+      "type": "promptString",
+      "description": "Graph ID",
+      "default": "tri_t3_max400_min50_normal"
+    },
+    {
+      "id": "sx",
+      "type": "promptString",
+      "description": "Source easting in metres",
+      "default": "160444.19"
+    },
+    {
+      "id": "sy",
+      "type": "promptString",
+      "description": "Source northing in metres",
+      "default": "375169.031"
+    },
+    {
+      "id": "dx",
+      "type": "promptString",
+      "description": "Destination easting in metres",
+      "default": "160100.35"
+    },
+    {
+      "id": "dy",
+      "type": "promptString",
+      "description": "Destination northing in metres",
+      "default": "374412.226"
+    }
+  ]
+}

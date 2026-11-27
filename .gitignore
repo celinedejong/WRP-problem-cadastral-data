@@ -1,0 +1,10 @@
+/target/
+/Data/*/results/
+/Data/*/experiments/*/graphs/
+/Data/*/experiments/*/maps/
+/Data/*/experiments/*/preparation.lock
+/Data/*/map_*.geojson
+/Data/*/cache*/
+/analysis-output*/
+__pycache__/
+.venv/

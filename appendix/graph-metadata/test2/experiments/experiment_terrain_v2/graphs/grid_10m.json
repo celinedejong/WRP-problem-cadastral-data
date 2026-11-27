@@ -1,0 +1,27 @@
+{
+  "version" : "experiment_terrain_v2",
+  "variant" : {
+    "id" : "grid_10m",
+    "kind" : "grid",
+    "tolerance" : 3,
+    "maxSpacing" : 0,
+    "minSpacing" : 0,
+    "weights" : "normal",
+    "grid" : 10
+  },
+  "mapHash" : "f1aade91c24601c407478338689c3dd40d27157694df6fd58c03edaa98c4649d",
+  "graphHash" : "56cf5c7a1e329832c118902862f085cc135b18f1c077534a72c8b3c0491c75bc",
+  "baseId" : null,
+  "baseHash" : null,
+  "vertices" : 42225,
+  "edges" : 167449,
+  "sampledVertices" : null,
+  "addedVertices" : 42225,
+  "removedVertices" : 140824,
+  "shortcuts" : null,
+  "buildMs" : 8186.2982,
+  "baseBuildMs" : 0.0,
+  "coverageMs" : 18558.4559,
+  "simplificationMs" : 612.8265,
+  "sampling" : null
+}
