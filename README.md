@@ -106,7 +106,7 @@ For a quick timing check, run five saved pairs once each. This command prepares 
 - For cone routing, benchmark the `ch_cone` hierarchy. Its `tri_cone` base also supports single routes.
 
 
-##AI Statement
+## AI Statement
 While writing the code, I used AI as a supporting tool in the following ways:
 - Generating small pieces of code. These were thoroughly checked. In the code, I indicated
 which parts were written by AI in comments. The AI tools I used here were Copilot and
